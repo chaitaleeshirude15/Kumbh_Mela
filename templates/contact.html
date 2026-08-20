@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Contact | AI Travel Assistant{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="contact-hero">
+    <div class="container">
+        <span class="kb-eyebrow">Contact</span>
+        <h1>Get in Touch</h1>
+        <p>
+            Questions about your Kumbh Mela trip, or something wrong on the
+            site? Send us a message and we will get back to you.
+        </p>
+    </div>
+</section>
+
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="row gy-4 justify-content-center">
+
+            <div class="col-lg-7">
+
+                <div class="panel">
+
+                    <h2 class="mb-4"><i class="fa-solid fa-paper-plane"></i> Send a message</h2>
+
+                    <form method="post" novalidate>
+
+                        {% csrf_token %}
+
+                        <div class="mb-3">
+                            <label class="form-label" for="{{ form.name.id_for_label }}">
+                                Name <span style="color:#C62828">*</span>
+                            </label>
+                            {{ form.name }}
+                            {% for error in form.name.errors %}
+                                <div class="field-error">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label" for="{{ form.email.id_for_label }}">
+                                Email <span style="color:#C62828">*</span>
+                            </label>
+                            {{ form.email }}
+                            {% for error in form.email.errors %}
+                                <div class="field-error">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label" for="{{ form.subject.id_for_label }}">
+                                Subject <span style="color:#C62828">*</span>
+                            </label>
+                            {{ form.subject }}
+                            {% for error in form.subject.errors %}
+                                <div class="field-error">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label" for="{{ form.message.id_for_label }}">
+                                Message <span style="color:#C62828">*</span>
+                            </label>
+                            {{ form.message }}
+                            {% for error in form.message.errors %}
+                                <div class="field-error">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <button type="submit" class="btn btn-accent">
+                            <i class="fa-solid fa-paper-plane"></i> Send message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="panel">
+
+                    <h3 class="mb-4">Other ways to get help</h3>
+
+                    <div class="result-meta mb-3">
+                        <i class="fa-solid fa-robot"></i>
+                        <span>
+                            Ask the <a href="{% url 'chatbot' %}">AI assistant</a> —
+                            it answers instantly from our database.
+                        </span>
+                    </div>
+
+                    <div class="result-meta mb-3">
+                        <i class="fa-solid fa-kit-medical"></i>
+                        <span>
+                            For urgent help, use
+                            <a href="{% url 'emergency' %}">Emergency Services</a>.
+                        </span>
+                    </div>
+
+                    <div class="result-meta mb-3">
+                        <i class="fa-solid fa-comment-dots"></i>
+                        <span>
+                            Suggestions about the site go on the
+                            <a href="{% url 'feedback' %}">feedback page</a>.
+                        </span>
+                    </div>
+
+                    <hr>
+
+                    <p class="text-muted mb-0" style="font-size:14px">
+                        Every message is stored and reviewed. We do not share
+                        your email with anyone.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

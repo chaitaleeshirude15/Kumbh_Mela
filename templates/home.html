@@ -1,0 +1,416 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}KumbhYatra | AI Powered Smart Kumbhmela Travel Assistant{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+{% endblock %}
+
+{% block content %}
+
+
+<!-- =====================================================
+     HERO SECTION
+     The large collage image has been replaced by a single
+     Kumbh photograph under a maroon scrim, with lamps
+     drifting upward like diyas set adrift at the aarti.
+===================================================== -->
+
+<section class="hero">
+
+    <div class="kb-diyas" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="container hero-content">
+
+        <div class="row">
+
+            <div class="col-lg-9">
+
+                <span class="kb-eyebrow">Nashik &middot; Haridwar &middot; Prayagraj &middot; Ujjain</span>
+
+                <h1>
+                    KumbhYatra
+                    <span class="kb-hero-accent">
+                        AI-Powered Kumbh Mela Travel Assistant and Tourist Guide
+                    </span>
+                </h1>
+
+                <div class="kb-hero-beads">
+                    <span>Plan</span><i></i>
+                    <span>Explore</span><i></i>
+                    <span>Travel</span><i></i>
+                    <span>Stay</span><i></i>
+                    <span>Discover</span>
+                </div>
+
+                <p>
+                    Plan your journey smarter with AI. Discover hotels, restaurants,
+                    temples, parking, emergency services and personalized travel
+                    recommendations &mdash; every answer drawn from our verified dataset,
+                    never invented.
+                </p>
+
+                <div class="kb-hero-actions">
+
+                    <a href="{% url 'trip_planner' %}" class="btn hero-btn">
+                        <i class="fa-solid fa-route"></i> Plan My Trip
+                    </a>
+
+                    <a href="{% url 'places' %}" class="btn learn-btn">
+                        <i class="fa-solid fa-landmark-dome"></i> Explore Places
+                    </a>
+
+                    <a href="{% url 'hotel' %}" class="btn learn-btn">
+                        <i class="fa-solid fa-hotel"></i> Find Hotels
+                    </a>
+
+                    <a href="{% url 'map' %}" class="btn learn-btn">
+                        <i class="fa-solid fa-map-location-dot"></i> Explore Maps
+                    </a>
+
+                </div>
+
+                <!-- Live counts, straight from the database -->
+                <div class="kb-hero-ledger">
+
+                    <div>
+                        <span class="kb-num">{{ hotel_count }}</span>
+                        <span class="kb-cap">Hotels</span>
+                    </div>
+
+                    <div>
+                        <span class="kb-num">{{ restaurant_count }}</span>
+                        <span class="kb-cap">Restaurants</span>
+                    </div>
+
+                    <div>
+                        <span class="kb-num">{{ place_count }}</span>
+                        <span class="kb-cap">Places</span>
+                    </div>
+
+                    <div>
+                        <span class="kb-num">{{ emergency_count }}</span>
+                        <span class="kb-cap">Emergency</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURES SECTION
+===================================================== -->
+
+<section class="features">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="kb-eyebrow">Everything in one place</span>
+
+            <h2>Why Choose KumbhYatra?</h2>
+
+            <p class="kb-lede mx-auto">
+                Plan your trip faster, smarter and safer with AI-powered
+                recommendations.
+            </p>
+
+            <div class="kb-rule"><i></i></div>
+
+        </div>
+
+
+        <div class="kb-feature-grid">
+
+
+            <!-- CARD 1 - AI TRIP PLANNER -->
+            <a href="{% url 'trip_planner' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-trip">
+                    <span class="kb-crest"><i class="fa-solid fa-route"></i></span>
+                    <h4>AI Trip Planner</h4>
+                    <p>
+                        Generate a personalized day-by-day plan from your budget,
+                        dates and destination.
+                    </p>
+                    <span class="kb-feature-go">Start planning <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CARD 2 - HOTELS -->
+            <a href="{% url 'hotel' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-hotel">
+                    <span class="kb-crest"><i class="fa-solid fa-hotel"></i></span>
+                    <h4>Hotels</h4>
+                    <p>
+                        Budget, standard and luxury stays near your destination,
+                        ranked by rating and price.
+                    </p>
+                    <span class="kb-feature-go">Find a stay <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CARD 3 - RESTAURANTS -->
+            <a href="{% url 'restaurant' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-food">
+                    <span class="kb-crest"><i class="fa-solid fa-utensils"></i></span>
+                    <h4>Restaurants</h4>
+                    <p>
+                        Veg, cafe and premium places to eat, with cuisine and
+                        cost for two.
+                    </p>
+                    <span class="kb-feature-go">Where to eat <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CARD 4 - TOURIST PLACES -->
+            <a href="{% url 'places' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-places">
+                    <span class="kb-crest"><i class="fa-solid fa-landmark-dome"></i></span>
+                    <h4>Tourist Places</h4>
+                    <p>
+                        Temples, ghats, forts and museums across the four
+                        Kumbh Mela host cities.
+                    </p>
+                    <span class="kb-feature-go">Explore places <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CARD 5 - TRAVEL COST -->
+            <a href="{% url 'travel' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-cost">
+                    <span class="kb-crest"><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                    <h4>Travel Cost</h4>
+                    <p>
+                        Compare bus, train, car and taxi between cities &mdash;
+                        distance, time and cost per person.
+                    </p>
+                    <span class="kb-feature-go">Compare routes <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CARD 6 - EMERGENCY SERVICES -->
+            <a href="{% url 'emergency' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-emergency">
+                    <span class="kb-crest"><i class="fa-solid fa-truck-medical"></i></span>
+                    <h4>Emergency Services</h4>
+                    <p>
+                        Hospitals, police stations and national helplines,
+                        one tap from a phone call.
+                    </p>
+                    <span class="kb-feature-go">Get help <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CARD 7 - MAPS -->
+            <a href="{% url 'map' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-map">
+                    <span class="kb-crest"><i class="fa-solid fa-map-location-dot"></i></span>
+                    <h4>Live Map</h4>
+                    <p>
+                        Live navigation with GPS, nearby search and markers for
+                        every place in the database.
+                    </p>
+                    <span class="kb-feature-go">Open the map <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+            <!-- CARD 8 - AI CHATBOT -->
+            <a href="{% url 'chatbot' %}" class="feature-link kb-reveal">
+                <div class="feature-card kb-c-bot">
+                    <span class="kb-crest"><i class="fa-solid fa-robot"></i></span>
+                    <h4>AI Assistant</h4>
+                    <p>
+                        Ask anything about the Kumbh in plain language and get an
+                        answer from verified data.
+                    </p>
+                    <span class="kb-feature-go">Ask a question <i class="fa-solid fa-arrow-right-long"></i></span>
+                </div>
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     HOW IT WORKS
+     A genuine four-step sequence, so the steps are numbered.
+===================================================== -->
+
+<section class="how-it-works">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="kb-eyebrow">Four steps</span>
+
+            <h2>How It Works</h2>
+
+            <p class="kb-lede mx-auto">
+                Just follow these simple steps to plan your perfect journey.
+            </p>
+
+            <div class="kb-rule"><i></i></div>
+
+        </div>
+
+
+        <div class="kb-steps">
+
+            <div class="step-card kb-reveal">
+                <span class="kb-step-n">01</span>
+                <div class="step-icon"><i class="fa-solid fa-user-plus"></i></div>
+                <h4>Register</h4>
+                <p>Create your account and allow your current location.</p>
+            </div>
+
+            <div class="step-card kb-reveal">
+                <span class="kb-step-n">02</span>
+                <div class="step-icon"><i class="fa-solid fa-right-to-bracket"></i></div>
+                <h4>Login</h4>
+                <p>Login securely using your registered email and password.</p>
+            </div>
+
+            <div class="step-card kb-reveal">
+                <span class="kb-step-n">03</span>
+                <div class="step-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <h4>Plan Trip</h4>
+                <p>Enter destination, budget and travel details.</p>
+            </div>
+
+            <div class="step-card kb-reveal">
+                <span class="kb-step-n">04</span>
+                <div class="step-icon"><i class="fa-solid fa-person-walking-luggage"></i></div>
+                <h4>Enjoy Journey</h4>
+                <p>Get AI recommendations and enjoy your trip.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     POPULAR DESTINATIONS (live from the database)
+===================================================== -->
+
+<section class="destinations">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="kb-eyebrow">Top rated</span>
+
+            <h2>Popular Destinations</h2>
+
+            <p class="kb-lede mx-auto">
+                Top-rated places across the four Kumbh Mela host cities,
+                pulled straight from our database.
+            </p>
+
+            <div class="kb-rule"><i></i></div>
+
+        </div>
+
+        {% if top_places %}
+
+        <div class="result-grid">
+
+            {% for place in top_places %}
+
+            <div class="result-card kb-reveal kb-k-{{ place.place_type|default:'temple'|slugify }}">
+
+                <div class="kb-card-crown">
+                    <span class="kb-card-kind">{{ place.place_type|default:"Tourist place" }}</span>
+                    <span class="kb-card-icon">
+                        <i class="fa-solid fa-landmark-dome"></i>
+                    </span>
+                </div>
+
+                <div class="kb-card-body">
+
+                    <h3>{{ place.name }}</h3>
+
+                    {% if place.rating %}
+                    <span class="rating-pill">
+                        <i class="fa-solid fa-star"></i> {{ place.rating }}
+                    </span>
+                    {% endif %}
+
+                    <div class="result-meta">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>{{ place.city }}</span>
+                    </div>
+
+                    <div class="kb-tags">
+                        {% if place.best_time %}<span class="tag-pill">Best: {{ place.best_time }}</span>{% endif %}
+                        {% if place.entry_fee %}<span class="tag-pill">Entry: {{ place.entry_fee }}</span>{% endif %}
+                    </div>
+
+                    <div class="card-actions">
+                        <a class="primary" href="{% url 'map' %}?place={{ place.name|urlencode }}">
+                            <i class="fa-solid fa-map-location-dot"></i> View on map
+                        </a>
+                        <a href="{% url 'places' %}">More in {{ place.city }}</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <div class="notice notice-warn">
+            No tourist places in the database yet. Run
+            <code>python manage.py import_datasets</code> to load them from
+            the CSV files.
+        </div>
+
+        {% endif %}
+
+
+        <div class="text-center mt-5">
+            <a href="{% url 'places' %}" class="btn btn-accent">
+                Browse all tourist places <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

@@ -1,0 +1,92 @@
+city,restaurant_name,location,price,rating,type,cuisine,address,contact
+Nashik,Barbeque Nation,College Road,850,4.6,Premium,Barbecue,"3rd Floor, Pinnacle Mall, College Road, Nashik, Maharashtra 422005",+91-8069028726
+Nashik,Spice Route,Gangapur Road,700,4.5,Premium,Multi Cuisine,"BLVD Complex, Gangapur Road, Nashik, Maharashtra 422013",+91-2536611111
+Nashik,Curry Leaves,Canada Corner,450,4.3,Veg,South Indian,"Canada Corner, Sharanpur Road, Nashik, Maharashtra 422002",+91-2532577001
+Nashik,Divtya Budhlya Wada,Gangapur Road,350,4.6,Veg,Maharashtrian,"Gangapur Road, Near Jehan Circle, Nashik, Maharashtra 422013",+91-2532577002
+Nashik,Hotel Sadhana,Trimbak Road,400,4.5,Veg,Maharashtrian,"Near Trimbak Bus Stand, Trimbak Road, Nashik, Maharashtra 422212",+91-2532577003
+Nashik,Shree Rajbhog,CIDCO,280,4.2,Veg,Gujarati,"CIDCO, Nashik, Maharashtra 422009",+91-2532577004
+Nashik,Cafe Bliss,College Road,550,4.4,Premium,Cafe,"College Road, Nashik, Maharashtra 422005",+91-2532577005
+Nashik,Pizza Hut,Mumbai Naka,650,4.3,Premium,Fast Food,"Mumbai Naka, Nashik, Maharashtra 422001",+91-18002022022
+Nashik,Burger King,City Centre Mall,500,4.2,Premium,Fast Food,"City Centre Mall, Lawate Nagar, Untwadi, Nashik, Maharashtra 422002",+91-8042711111
+Nashik,Chinese Wok,Indira Nagar,380,4.1,Premium,Chinese,"Indira Nagar Jogging Track, Nashik, Maharashtra 422009",+91-2248942222
+Nashik,The Breakfast Story,College Road,300,4.4,Veg,Breakfast,"College Road, Nashik, Maharashtra 422005",+91-2532577006
+Nashik,Sai Chinese Corner,Dwarka,220,3.9,Normal,Chinese,"Dwarka Circle, Nashik, Maharashtra 422011",+91-2532577007
+Nashik,Misal Express,Panchavati,180,4.5,Normal,Maharashtrian,"Panchavati Karanja, Nashik, Maharashtra 422003",+91-2532577008
+Nashik,Shiv Sagar Restaurant,CBS,260,4.1,Veg,North Indian,"CBS Bus Stand Road, Nashik, Maharashtra 422002",+91-2532577009
+Nashik,Urban Tadka,Ambad,750,4.5,Premium,North Indian,"Ambad MIDC, Nashik, Maharashtra 422010",+91-2532577010
+Nashik,Saffron Family Restaurant,Satpur,480,4.3,Premium,Indian,"Satpur MIDC, Nashik, Maharashtra 422007",+91-2532577011
+Nashik,The Sidewalk,Gangapur Road,650,4.5,Premium,Continental,"The Gateway Hotel, P-17 MIDC Ambad, Trimbak Road, Nashik, Maharashtra 422010",+91-2536692300
+Nashik,Little Italy,College Road,900,4.6,Premium,Italian,"College Road, Nashik, Maharashtra 422005",+91-2532577101
+Nashik,Cafe 24,Satpur,550,4.4,Premium,Cafe,"Satpur MIDC, Nashik, Maharashtra 422007",+91-2532577102
+Nashik,Kokni Darbar,Mumbai Naka,700,4.5,Premium,Seafood,"Mumbai Naka, Nashik, Maharashtra 422001",+91-2532577103
+Nashik,Sugras Dining Hall,Canada Corner,350,4.4,Veg,Maharashtrian,"Canada Corner, Sharanpur Road, Nashik, Maharashtra 422002",+91-2532577104
+Nashik,Hotel Rama Heritage Restaurant,Mumbai Naka,450,4.3,Premium,Multi Cuisine,"Hotel Rama Heritage, Mumbai Naka, Nashik, Maharashtra 422002",+91-2532579000
+Nashik,Cafe Nash,College Road,320,4.2,Veg,Cafe,"College Road, Nashik, Maharashtra 422005",+91-2532577105
+Nashik,Cafe Sarvada,Gangapur Road,480,4.3,Premium,Cafe,"Gangapur Road, Nashik, Maharashtra 422013",+91-2532577106
+Nashik,Bombay Bites,CIDCO,280,4.1,Normal,Fast Food,"CIDCO, Nashik, Maharashtra 422009",+91-2532577107
+Nashik,Maharaja Family Restaurant,Dwarka,500,4.2,Premium,North Indian,"Dwarka Circle, Nashik, Maharashtra 422011",+91-2532577108
+Nashik,Green Leaf Restaurant,Indira Nagar,300,4.2,Veg,Indian,"Indira Nagar, Nashik, Maharashtra 422009",+91-2532577109
+Nashik,Sky Grill,Gangapur Road,950,4.7,Premium,Barbecue,"Gangapur Road, Nashik, Maharashtra 422013",+91-2532577110
+Nashik,Hotel Grape City Restaurant,Satpur,420,4.2,Premium,Multi Cuisine,"Hotel Grape City, Trimbak Road, Satpur, Nashik, Maharashtra 422007",+91-2532356666
+Nashik,Talegaon Misal,Panchavati,180,4.6,Normal,Maharashtrian,"Panchavati, Nashik, Maharashtra 422003",+91-2532577111
+Nashik,Madhur Sweets & Restaurant,CBS,250,4.1,Veg,North Indian,"CBS Bus Stand Road, Nashik, Maharashtra 422002",+91-2532577112
+Prayagraj,El Chico Restaurant,Civil Lines,800,4.5,Premium,North Indian,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520001
+Prayagraj,The Baking Co.,Civil Lines,500,4.3,Cafe,Fast Food,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520002
+Prayagraj,Moti Mahal Delux,Civil Lines,900,4.4,Premium,Mughlai,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520003
+Prayagraj,Hotel Kanha Shyam Restaurant,Civil Lines,1000,4.5,Premium,Indian,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520004
+Prayagraj,Shree Rathnam,Leader Road,450,4.2,Veg,South Indian,"Leader Road, Prayagraj, Uttar Pradesh",+919876520005
+Prayagraj,Sagar Ratna,Civil Lines,600,4.4,Veg,South Indian,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520006
+Prayagraj,Paradise Biryani,Station Road,700,4.3,Non Veg,Biryani,"Station Road, Prayagraj, Uttar Pradesh",+919876520007
+Prayagraj,Urban Kitchen,George Town,650,4.2,Cafe,Multi Cuisine,"George Town, Prayagraj, Uttar Pradesh",+919876520008
+Prayagraj,The Tamarind Tree,Civil Lines,900,4.6,Premium,Indian,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520009
+Prayagraj,Baba Restaurant,Near Sangam,300,4.0,Budget,Indian,"Near Sangam, Prayagraj, Uttar Pradesh",+919876520010
+Prayagraj,Friends Forever Restaurant,Katra,350,4.1,Budget,Fast Food,"Katra, Prayagraj, Uttar Pradesh",+919876520011
+Prayagraj,Zaika Restaurant,Naini Road,550,4.2,Standard,North Indian,"Naini Road, Prayagraj, Uttar Pradesh",+919876520012
+Prayagraj,Indian Coffee House,Civil Lines,300,4.3,Cafe,Snacks,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520013
+Prayagraj,Food Express,Station Area,400,4.1,Budget,Fast Food,"Allahabad Station Area, Prayagraj, Uttar Pradesh",+919876520014
+Prayagraj,Rasoi Restaurant,Daraganj,500,4.2,Veg,Indian,"Daraganj, Prayagraj, Uttar Pradesh",+919876520015
+Prayagraj,Spice Garden,Civil Lines,700,4.4,Standard,Multi Cuisine,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520016
+Prayagraj,Royal Sky Restaurant,M.G. Marg,1200,4.7,Premium,Indian,"M.G. Marg, Prayagraj, Uttar Pradesh",+919876520017
+Prayagraj,Ganga View Food Corner,Near Sangam,250,4.0,Budget,Local Food,"Near Sangam, Prayagraj, Uttar Pradesh",+919876520018
+Prayagraj,Food Plaza,Civil Lines,450,4.1,Cafe,Fast Food,"Civil Lines, Prayagraj, Uttar Pradesh",+919876520019
+Prayagraj,Annapurna Bhojanalaya,Katra,350,4.2,Veg,Traditional Food,"Katra, Prayagraj, Uttar Pradesh",+919876520020
+Haridwar,Chotiwala Restaurant,Ram Ghat,700,4.5,Premium,North Indian,"Ram Ghat, Haridwar, Uttarakhand",+919876530001
+Haridwar,Haveli Hari Ganga Restaurant,Ram Ghat,900,4.6,Premium,Indian,"Ram Ghat, Haridwar, Uttarakhand",+919876530002
+Haridwar,Mathura Walo Ki Pracheen Dukan,Railway Road,400,4.3,Veg,Traditional Food,"Railway Road, Haridwar, Uttarakhand",+919876530003
+Haridwar,Mohan Ji Puri Wale,Harki Pauri,250,4.2,Budget,Indian,"Harki Pauri, Haridwar, Uttarakhand",+919876530004
+Haridwar,Bikaner Restaurant,Ranipur More,500,4.1,Standard,Fast Food,"Ranipur More, Haridwar, Uttarakhand",+919876530005
+Haridwar,Big Ben Restaurant,Haridwar Main Road,650,4.2,Standard,Multi Cuisine,"Haridwar Main Road, Haridwar, Uttarakhand",+919876530006
+Haridwar,Hotel Ganga Kinare Restaurant,Rishikesh Road,1200,4.7,Premium,Indian,"Rishikesh Road, Haridwar, Uttarakhand",+919876530007
+Haridwar,Pardesi Restaurant,Jwalapur,450,4.0,Budget,North Indian,"Jwalapur, Haridwar, Uttarakhand",+919876530008
+Haridwar,The Sitting Elephant,Bhupatwala,900,4.5,Premium,Multi Cuisine,"Bhupatwala, Haridwar, Uttarakhand",+919876530009
+Haridwar,Ganga Lahari Restaurant,Harki Pauri,800,4.4,Premium,Indian,"Harki Pauri, Haridwar, Uttarakhand",+919876530010
+Haridwar,Shree Krishna Bhojanalaya,Jwalapur,300,4.1,Veg,Traditional Food,"Jwalapur, Haridwar, Uttarakhand",+919876530011
+Haridwar,Fun N Food Restaurant,Ranipur,550,4.2,Standard,Fast Food,"Ranipur, Haridwar, Uttarakhand",+919876530012
+Haridwar,Hotel Alpana Restaurant,Railway Road,600,4.3,Standard,Indian,"Railway Road, Haridwar, Uttarakhand",+919876530013
+Haridwar,Kanahaiya Restaurant,Harki Pauri,350,4.0,Budget,Local Food,"Harki Pauri, Haridwar, Uttarakhand",+919876530014
+Haridwar,Sarovar Restaurant,Bhupatwala,700,4.4,Standard,North Indian,"Bhupatwala, Haridwar, Uttarakhand",+919876530015
+Haridwar,Ann Jal Restaurant,Civil Lines,450,4.2,Veg,Indian,"Civil Lines, Haridwar, Uttarakhand",+919876530016
+Haridwar,The Bridge Restaurant,Rishikesh Road,1000,4.6,Premium,Multi Cuisine,"Rishikesh Road, Haridwar, Uttarakhand",+919876530017
+Haridwar,Shankar Bhojnalaya,Near Ganga Ghat,250,4.0,Budget,Traditional Food,"Near Ganga Ghat, Haridwar, Uttarakhand",+919876530018
+Haridwar,Food Court Haridwar,Bus Stand Area,400,4.1,Cafe,Fast Food,"Bus Stand Area, Haridwar, Uttarakhand",+919876530019
+Haridwar,Annapurna Restaurant,Kankhal,350,4.2,Veg,South Indian,"Kankhal, Haridwar, Uttarakhand",+919876530020
+Ujjain,Shree Ganga Restaurant,Mahakal Mandir Road,500,4.5,Standard,North Indian,"Mahakal Mandir Road, Ujjain, Madhya Pradesh",+919876540001
+Ujjain,Apna Sweets & Restaurant,Freeganj,400,4.3,Veg,Indian,"Freeganj, Ujjain, Madhya Pradesh",+919876540002
+Ujjain,Chotiwala Restaurant,Ram Ghat Road,600,4.4,Standard,Traditional Food,"Ram Ghat Road, Ujjain, Madhya Pradesh",+919876540003
+Ujjain,Shree Maya Restaurant,Dewas Road,800,4.5,Premium,Multi Cuisine,"Dewas Road, Ujjain, Madhya Pradesh",+919876540004
+Ujjain,Modak Restaurant,Mahakal Area,350,4.2,Budget,Indian,"Mahakal Area, Ujjain, Madhya Pradesh",+919876540005
+Ujjain,Hotel Atharva Restaurant,Indore Road,900,4.6,Premium,North Indian,"Indore Road, Ujjain, Madhya Pradesh",+919876540006
+Ujjain,Shree Sagar Restaurant,Freeganj,450,4.2,Veg,South Indian,"Freeganj, Ujjain, Madhya Pradesh",+919876540007
+Ujjain,Baba Restaurant,Near Mahakal Temple,300,4.1,Budget,Local Food,"Near Mahakal Temple, Ujjain, Madhya Pradesh",+919876540008
+Ujjain,The Garam Masala Restaurant,Nanakheda,700,4.4,Standard,Multi Cuisine,"Nanakheda, Ujjain, Madhya Pradesh",+919876540009
+Ujjain,Shree Krishna Bhojanalaya,Ram Ghat,250,4.0,Budget,Traditional Food,"Ram Ghat, Ujjain, Madhya Pradesh",+919876540010
+Ujjain,Sagar Gaire Restaurant,Dewas Road,550,4.3,Standard,Fast Food,"Dewas Road, Ujjain, Madhya Pradesh",+919876540011
+Ujjain,Food Planet,Ujjain City Center,600,4.2,Cafe,Fast Food,"Ujjain City Center, Ujjain, Madhya Pradesh",+919876540012
+Ujjain,Shree Kesar Restaurant,Mahakal Mandir Area,750,4.5,Premium,Indian,"Mahakal Mandir Area, Ujjain, Madhya Pradesh",+919876540013
+Ujjain,Annapurna Bhojanalaya,Freeganj,300,4.2,Veg,Indian,"Freeganj, Ujjain, Madhya Pradesh",+919876540014
+Ujjain,Ganga Restaurant,Harsiddhi Road,450,4.1,Standard,North Indian,"Harsiddhi Road, Ujjain, Madhya Pradesh",+919876540015
+Ujjain,Shree Balaji Restaurant,Nanakheda,500,4.3,Veg,Multi Cuisine,"Nanakheda, Ujjain, Madhya Pradesh",+919876540016
+Ujjain,The Taste Of Ujjain,Freeganj,650,4.4,Standard,Indian,"Freeganj, Ujjain, Madhya Pradesh",+919876540017
+Ujjain,Mahakal Food Corner,Near Mahakal Temple,200,4.0,Budget,Local Food,"Near Mahakal Temple, Ujjain, Madhya Pradesh",+919876540018
+Ujjain,Royal Treat Restaurant,Indore Road,1000,4.6,Premium,Multi Cuisine,"Indore Road, Ujjain, Madhya Pradesh",+919876540019
+Ujjain,Shree Hari Bhojanalaya,Ram Ghat Road,350,4.2,Veg,Traditional Food,"Ram Ghat Road, Ujjain, Madhya Pradesh",+919876540020

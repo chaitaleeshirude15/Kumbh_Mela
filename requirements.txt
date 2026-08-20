@@ -1,0 +1,22 @@
+# Kumbh Mela Travel Assistant -- Django application
+#
+# Flask, flask-cors and the old ai_model dependencies are deliberately
+# gone: the project runs entirely on Django now.
+
+Django>=5.0,<5.3
+
+# Reads .env into the environment at startup (settings.py)
+python-dotenv>=1.0
+
+# Chatbot: calls the Groq API server-side
+groq>=0.11
+
+# Used by the dataset importer to read the CSV seed files.
+# (The recommendation logic itself is pure Django ORM -- pandas is no
+# longer needed at request time.)
+pandas>=2.0
+
+# --- optional ---
+# Uncomment if you set DATABASE_URL to a Postgres/MySQL URL:
+# dj-database-url>=2.1
+# psycopg[binary]>=3.1

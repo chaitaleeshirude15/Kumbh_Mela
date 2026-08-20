@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Create Account | AI Travel Assistant{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/register.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="kb-auth">
+
+    <div class="moving-bg" aria-hidden="true"></div>
+
+    <div class="register-card">
+
+        <span class="kb-auth-mark" aria-hidden="true">
+            <i class="fa-solid fa-om"></i>
+        </span>
+
+        <h2>Create Account</h2>
+
+        <p>Create your account to plan your journey.</p>
+
+        <form method="post" novalidate>
+
+            {% csrf_token %}
+
+            {% if form.non_field_errors %}
+                <div class="field-error mb-3">
+                    {% for error in form.non_field_errors %}{{ error }}{% endfor %}
+                </div>
+            {% endif %}
+
+            <div class="mb-3">
+                <label for="{{ form.username.id_for_label }}">Username</label>
+                {{ form.username }}
+                {% for error in form.username.errors %}
+                    <div class="field-error">{{ error }}</div>
+                {% endfor %}
+            </div>
+
+            <div class="mb-3">
+                <label for="{{ form.email.id_for_label }}">Email</label>
+                {{ form.email }}
+                {% for error in form.email.errors %}
+                    <div class="field-error">{{ error }}</div>
+                {% endfor %}
+            </div>
+
+            <div class="mb-3">
+                <label for="{{ form.password1.id_for_label }}">Password</label>
+                {{ form.password1 }}
+                {% for error in form.password1.errors %}
+                    <div class="field-error">{{ error }}</div>
+                {% endfor %}
+                <small class="text-muted d-block mt-1">
+                    At least 8 characters, not entirely numeric, and not a
+                    commonly used password.
+                </small>
+            </div>
+
+            <div class="mb-3">
+                <label for="{{ form.password2.id_for_label }}">Confirm password</label>
+                {{ form.password2 }}
+                {% for error in form.password2.errors %}
+                    <div class="field-error">{{ error }}</div>
+                {% endfor %}
+            </div>
+
+            <button type="submit" class="btn register-btn w-100">
+                <i class="fa-solid fa-user-plus"></i> Create Account
+            </button>
+
+            <p class="text-center mt-3">
+                Already have an account?
+                <a href="{% url 'login' %}">Login</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

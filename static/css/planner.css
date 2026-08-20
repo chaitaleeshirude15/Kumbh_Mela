@@ -1,0 +1,260 @@
+/* ==========================
+   Trip Planner CSS
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#fff8f0;
+}
+/* Navbar */
+
+.custom-navbar{
+
+    background:white;
+    padding:15px 0;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.navbar-brand{
+
+    color:#F57C00;
+    font-size:25px;
+    font-weight:700;
+
+}
+
+
+.nav-link{
+
+    color:#333;
+    margin-left:20px;
+
+}
+.nav-link:hover{
+
+    color:#F57C00;
+
+}
+/* Hero */
+.planner-hero{
+
+    margin-top:70px;
+    padding:90px 20px;
+
+    text-align:center;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("../images/back.jpeg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    color:white;
+
+}
+.planner-hero h1{
+
+    font-size:45px;
+    font-weight:700;
+
+}
+.planner-hero p{
+
+    font-size:18px;
+
+}
+/* Planner Section */
+.planner-section{
+
+    padding:50px 0;
+
+}
+.planner-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.1);
+
+}
+.planner-card h2{
+
+    color:#F57C00;
+    font-weight:700;
+
+}
+.planner-card h4{
+
+    color:#F57C00;
+
+    margin-top:25px;
+
+}/* Inputs */
+.form-control{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    border:1px solid #ddd;
+
+}
+.form-control:focus{
+
+    border-color:#F57C00;
+
+    box-shadow:none;
+
+}
+/* Location Button */
+
+
+.location-btn{
+
+    background:#F57C00;
+
+    color:white;
+
+    border:none;
+
+}
+.location-btn:hover{
+
+    background:#E65100;
+
+}
+/* Counter */
+
+
+.counter{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+.counter button{
+
+    width:40px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#F57C00;
+
+    color:white;
+
+    font-size:20px;
+
+}
+.counter span{
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+/* Options */
+
+
+.options{
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.options label{
+
+    background:#fff3e0;
+
+    padding:10px 20px;
+
+    border-radius:20px;
+}
+
+/* Generate Button */
+.generate-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#F57C00;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+
+.generate-btn:hover{
+
+    background:#E65100;
+
+    transform:translateY(-3px);
+
+}
+/* Mobile */
+
+
+@media(max-width:768px){
+
+
+.planner-hero h1{
+
+font-size:32px;
+
+}
+
+
+.planner-card{
+
+padding:20px;
+
+}
+
+
+.options{
+
+gap:10px;
+
+}
+
+
+}

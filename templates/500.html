@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Something went wrong | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="empty-state" style="padding-top:40px">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+            <h1 class="kb-display" style="font-size:76px;color:var(--kb-maroon);margin-bottom:8px">
+                500
+            </h1>
+
+            <h2 style="font-size:24px;font-weight:600;color:var(--kb-ink);margin-bottom:12px">
+                Something broke on our side
+            </h2>
+
+            <p>
+                This isn't your fault. Try again in a moment, and if it keeps
+                happening let us know what you were doing.
+            </p>
+
+            <div class="mt-4">
+                <a href="{% url 'home' %}" class="btn btn-accent">Go home</a>
+                <a href="{% url 'contact' %}" class="btn btn-outline-accent ms-2">
+                    Report the problem
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

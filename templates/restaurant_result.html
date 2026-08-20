@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Restaurants in {{ city }} | KumbhYatra{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner city-{{ city|slugify }}">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Where to eat</span>
+            <h1>Restaurants in <span>{{ city }}</span></h1>
+            <p>
+                Budget Rs.{{ budget }} for two &middot;
+                {{ restaurants|length }} result{{ restaurants|length|pluralize }} from our dataset
+            </p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        {% if over_budget %}
+        <div class="notice notice-warn">
+            <strong>Nothing in {{ city }} matched Rs.{{ budget }} for two.</strong>
+            Showing the best-rated options in the city instead.
+        </div>
+        {% endif %}
+
+        {% if restaurants %}
+
+        <div class="result-grid">
+
+            {% for restaurant in restaurants %}
+
+            <div class="result-card kb-reveal kb-k-restaurant">
+
+                <div class="kb-card-crown">
+                    <span class="kb-card-kind">{{ restaurant.restaurant_type|default:"Restaurant" }}</span>
+                    <span class="kb-card-icon">
+                        {% include "partials/icon_restaurant.html" with t=restaurant.restaurant_type %}
+                    </span>
+                </div>
+
+                <div class="kb-card-body">
+
+                    <h3>{{ restaurant.name }}</h3>
+
+                    {% if restaurant.rating %}
+                    <span class="rating-pill">
+                        <i class="fa-solid fa-star"></i> {{ restaurant.rating }}
+                    </span>
+                    {% endif %}
+
+                    <div class="result-price">
+                        Rs.{{ restaurant.price }}<small> for two</small>
+                    </div>
+
+                    {% if restaurant.cuisine %}
+                    <div class="result-meta">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>{{ restaurant.cuisine }}</span>
+                    </div>
+                    {% endif %}
+
+                    {% if restaurant.location %}
+                    <div class="result-meta">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>{{ restaurant.location }}{% if restaurant.address %} &mdash; {{ restaurant.address }}{% endif %}</span>
+                    </div>
+                    {% endif %}
+
+                    {% if restaurant.contact %}
+                    <div class="result-meta">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>{{ restaurant.contact }}</span>
+                    </div>
+                    {% endif %}
+
+                    <div class="card-actions">
+                        <a class="primary" href="{% url 'map' %}?city={{ restaurant.city|urlencode }}&category=restaurant">
+                            <i class="fa-solid fa-map-location-dot"></i> Show on map
+                        </a>
+                        {% if restaurant.contact %}
+                        <a class="kb-call" href="tel:{{ restaurant.contact }}">
+                            <i class="fa-solid fa-phone"></i> Call
+                        </a>
+                        {% endif %}
+                    </div>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            <i class="fa-solid fa-utensils"></i>
+            <p>No restaurants in the database for {{ city }} yet.</p>
+        </div>
+
+        {% endif %}
+
+        <div class="text-center mt-5">
+            <a href="{% url 'restaurant' %}" class="btn btn-outline-accent">
+                <i class="fa-solid fa-magnifying-glass"></i> New search
+            </a>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

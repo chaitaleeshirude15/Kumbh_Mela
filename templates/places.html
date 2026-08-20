@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Tourist Places | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Sightseeing</span>
+            <h1>Places to <span>visit</span></h1>
+            <p>Temples, ghats and landmarks across the four Kumbh Mela host cities.</p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="panel panel-narrow">
+
+            <form method="post" novalidate>
+
+                {% csrf_token %}
+
+                <div class="mb-4">
+                    <label class="form-label" for="{{ form.city.id_for_label }}">City</label>
+                    {{ form.city }}
+                    {% for error in form.city.errors %}
+                        <div class="field-error">{{ error }}</div>
+                    {% endfor %}
+                </div>
+
+                <button type="submit" class="btn btn-accent w-100">
+                    Show places
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

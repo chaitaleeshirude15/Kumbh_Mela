@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About KumbhYatra | AI Travel Assistant{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+
+
+<!-- Hero -->
+<section class="about-hero">
+    <div class="container">
+        <span class="kb-eyebrow">About the project</span>
+        <h1>KumbhYatra</h1>
+        <p>
+            AI Powered Smart Kumbhmela Travel Assistant and Tourist Guide
+        </p>
+    </div>
+</section>
+
+
+<!-- Introduction -->
+<section class="container about-section">
+
+    <div class="about-card">
+
+        <h2>Project Overview</h2>
+
+        <p>
+            AI Powered Smart Kumbh Mela Travel Assistant is an intelligent travel
+            planning system that helps users create personalized travel plans
+            according to their budget, location and preferences.
+        </p>
+
+        <p>
+            The system provides smart recommendations for hotels, restaurants,
+            famous places, parking facilities and emergency support.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Features -->
+<section class="container">
+
+    <h2 class="title">Key Features</h2>
+
+    <div class="kb-rule mb-5"><i></i></div>
+
+    <div class="kb-feature-grid">
+
+        <div class="feature-card kb-c-trip kb-reveal">
+            <span class="kb-crest"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+            <h4>AI Planner</h4>
+            <p>Creates personalized trips based on the user's budget and preferences.</p>
+        </div>
+
+        <div class="feature-card kb-c-map kb-reveal">
+            <span class="kb-crest"><i class="fa-solid fa-location-crosshairs"></i></span>
+            <h4>Location Tracking</h4>
+            <p>Uses your current location for better travel assistance.</p>
+        </div>
+
+        <div class="feature-card kb-c-hotel kb-reveal">
+            <span class="kb-crest"><i class="fa-solid fa-hotel"></i></span>
+            <h4>Smart Recommendations</h4>
+            <p>Suggests hotels, restaurants and tourist places.</p>
+        </div>
+
+        <div class="feature-card kb-c-emergency kb-reveal">
+            <span class="kb-crest"><i class="fa-solid fa-truck-medical"></i></span>
+            <h4>Emergency Support</h4>
+            <p>Hospitals, police stations and national helplines, one tap away.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Team -->
+<section class="container team-section">
+
+    <h2 class="title">Our Team Work</h2>
+
+    <div class="kb-rule mb-5"><i></i></div>
+
+    <div class="row g-4">
+
+        <div class="col-md-3 col-sm-6">
+            <div class="team-card kb-reveal">
+                <span class="kb-crest mx-auto"><i class="fa-solid fa-code"></i></span>
+                <h4>Frontend Developer</h4>
+                <p>HTML, CSS, JavaScript, Bootstrap</p>
+                <p>Chaitalee Shirude</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="team-card kb-reveal">
+                <span class="kb-crest mx-auto"><i class="fa-solid fa-database"></i></span>
+                <h4>Backend Developer and Database Management</h4>
+                <p>Django and MySQL</p>
+                <p>Hitesh Chaudhari</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="team-card kb-reveal">
+                <span class="kb-crest mx-auto"><i class="fa-solid fa-brain"></i></span>
+                <h4>AI/ML Developer</h4>
+                <p>Prediction &amp; Recommendation Model</p>
+                <p>Yash Sawale</p>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="team-card kb-reveal">
+                <span class="kb-crest mx-auto"><i class="fa-solid fa-chart-line"></i></span>
+                <h4>GPS &amp; Dashboard</h4>
+                <p>Location and Analytics</p>
+                <p>Shrushti Gaikwad</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

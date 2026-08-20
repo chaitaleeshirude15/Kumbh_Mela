@@ -1,0 +1,11 @@
+{% comment %}Category icon for a tourist place. Presentation only.{% endcomment %}
+{% if t == "Ghat" %}<i class="fa-solid fa-water"></i>
+{% elif t == "Temple" %}<i class="fa-solid fa-place-of-worship"></i>
+{% elif t == "Religious" %}<i class="fa-solid fa-hands-praying"></i>
+{% elif t == "Ashram" %}<i class="fa-solid fa-om"></i>
+{% elif t == "Historical" %}<i class="fa-solid fa-chess-rook"></i>
+{% elif t == "Museum" %}<i class="fa-solid fa-landmark"></i>
+{% elif t == "Nature" %}<i class="fa-solid fa-mountain-sun"></i>
+{% elif t == "Park" %}<i class="fa-solid fa-tree"></i>
+{% elif t == "Winery" %}<i class="fa-solid fa-wine-glass"></i>
+{% else %}<i class="fa-solid fa-landmark-dome"></i>{% endif %}

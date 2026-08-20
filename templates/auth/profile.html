@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}My Profile | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="page-head">
+            <span class="kb-eyebrow">Your account</span>
+            <h1>Hello, <span>{{ user.username }}</span></h1>
+            <p>Your trips, saved places and account details.</p>
+        </div>
+
+        <div class="summary-grid">
+            <div class="summary-tile">
+                <i class="fa-solid fa-suitcase-rolling"></i>
+                <div class="label">Trips planned</div>
+                <div class="value">{{ trip_count }}</div>
+            </div>
+            <div class="summary-tile">
+                <i class="fa-solid fa-bookmark"></i>
+                <div class="label">Saved places</div>
+                <div class="value">{{ saved_count }}</div>
+            </div>
+            <div class="summary-tile">
+                <i class="fa-solid fa-robot"></i>
+                <div class="label">Chat sessions</div>
+                <div class="value">{{ conversation_count }}</div>
+            </div>
+            <div class="summary-tile">
+                <i class="fa-solid fa-envelope"></i>
+                <div class="label">Email</div>
+                <div class="value" style="font-size:15px">
+                    {{ user.email|default:"Not set" }}
+                </div>
+            </div>
+        </div>
+
+        <div class="row gy-4">
+
+            <div class="col-lg-6">
+                <div class="panel">
+                    <h3 class="mb-4">Recent trips</h3>
+
+                    {% if trips %}
+                        {% for trip in trips %}
+                        <div class="day-card">
+                            <div class="day-body">
+                                <strong>{{ trip.source }} &rarr; {{ trip.destination }}</strong>
+                                <span>
+                                    {{ trip.days }} day{{ trip.days|pluralize }} ·
+                                    {{ trip.people }} people ·
+                                    Rs.{{ trip.total_cost }}
+                                </span>
+                            </div>
+                            <a class="btn btn-outline-accent btn-sm"
+                               href="{% url 'trip_detail' trip.pk %}">View</a>
+                        </div>
+                        {% endfor %}
+
+                        <a href="{% url 'my_trips' %}" class="btn btn-accent mt-3">
+                            All trips
+                        </a>
+                    {% else %}
+                        <p class="text-muted">
+                            No trips yet.
+                            <a href="{% url 'trip_planner' %}">Plan your first one</a>.
+                        </p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="panel">
+                    <h3 class="mb-4">Saved places</h3>
+
+                    {% if saved_places %}
+                        {% for place in saved_places %}
+                        <div class="day-card">
+                            <div class="day-body">
+                                <strong>{{ place.name }}</strong>
+                                <span>{{ place.get_kind_display }}{% if place.city %} · {{ place.city }}{% endif %}</span>
+                            </div>
+                        </div>
+                        {% endfor %}
+
+                        <a href="{% url 'saved_places' %}" class="btn btn-accent mt-3">
+                            Manage saved places
+                        </a>
+                    {% else %}
+                        <p class="text-muted">
+                            Nothing saved yet. Open the
+                            <a href="{% url 'map' %}">live map</a> and save a place.
+                        </p>
+                    {% endif %}
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

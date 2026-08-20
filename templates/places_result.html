@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Places in {{ city }} | KumbhYatra{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner city-{{ city|slugify }}">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">What to see</span>
+            <h1>Places in <span>{{ city }}</span></h1>
+            <p>{{ places|length }} place{{ places|length|pluralize }} to explore</p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        {% if places %}
+
+        <div class="result-grid">
+
+            {% for place in places %}
+
+            <div class="result-card kb-reveal kb-k-{{ place.place_type|default:'temple'|slugify }}">
+
+                <div class="kb-card-crown">
+                    <span class="kb-card-kind">{{ place.place_type|default:"Tourist place" }}</span>
+                    <span class="kb-card-icon">
+                        {% include "partials/icon_place.html" with t=place.place_type %}
+                    </span>
+                </div>
+
+                <div class="kb-card-body">
+
+                    <h3>{{ place.name }}</h3>
+
+                    {% if place.rating %}
+                    <span class="rating-pill">
+                        <i class="fa-solid fa-star"></i> {{ place.rating }}
+                    </span>
+                    {% endif %}
+
+                    {% if place.address %}
+                    <div class="result-meta">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>{{ place.address }}</span>
+                    </div>
+                    {% endif %}
+
+                    {% if place.timing %}
+                    <div class="result-meta">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>{{ place.timing }}</span>
+                    </div>
+                    {% endif %}
+
+                    {% if place.entry_fee %}
+                    <div class="result-meta">
+                        <i class="fa-solid fa-ticket"></i>
+                        <span>Entry: {{ place.entry_fee }}</span>
+                    </div>
+                    {% endif %}
+
+                    <div class="kb-tags">
+                        {% if place.best_time %}<span class="tag-pill">Best: {{ place.best_time }}</span>{% endif %}
+                        {% if place.duration %}<span class="tag-pill">{{ place.duration }}</span>{% endif %}
+                    </div>
+
+                    <div class="card-actions">
+                        <a class="primary" href="{% url 'map' %}?city={{ place.city|urlencode }}&category=place">
+                            <i class="fa-solid fa-map-location-dot"></i> Show on map
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            <i class="fa-solid fa-place-of-worship"></i>
+            <p>No tourist places in the database for {{ city }} yet.</p>
+        </div>
+
+        {% endif %}
+
+        <div class="text-center mt-5">
+            <a href="{% url 'places' %}" class="btn btn-outline-accent">
+                <i class="fa-solid fa-city"></i> Another city
+            </a>
+            <a href="{% url 'trip_planner' %}" class="btn btn-accent ms-2">
+                <i class="fa-solid fa-route"></i> Build an itinerary
+            </a>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

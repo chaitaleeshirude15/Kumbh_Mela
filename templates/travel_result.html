@@ -1,0 +1,195 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ source }} to {{ destination }} | Travel Cost{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner city-{{ destination|slugify }}">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Travel cost</span>
+            <h1>{{ source }} &rarr; <span>{{ destination }}</span></h1>
+            <p>{{ routes|length }} route option{{ routes|length|pluralize }} in our dataset</p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        <!-- ROUTE VISUALISATION -->
+        <div class="kb-route-strip">
+
+            <div class="kb-route-node">
+                <span class="kb-route-label">From</span>
+                <strong>{{ source }}</strong>
+            </div>
+
+            <div class="kb-route-line">
+                {% if travel %}
+                    {% include "partials/icon_transport.html" with t=travel.transport %}
+                {% else %}
+                    <i class="fa-solid fa-route"></i>
+                {% endif %}
+            </div>
+
+            <div class="kb-route-node">
+                <span class="kb-route-label">To</span>
+                <strong>{{ destination }}</strong>
+            </div>
+
+        </div>
+
+        {% if travel %}
+
+        <div class="summary-grid">
+
+            <div class="summary-tile">
+                {% include "partials/icon_transport.html" with t=travel.transport %}
+                <div class="label">Your choice</div>
+                <div class="value" style="font-size:19px">{{ travel.transport }}</div>
+            </div>
+
+            <div class="summary-tile">
+                <i class="fa-solid fa-road"></i>
+                <div class="label">Distance</div>
+                <div class="value">{{ travel.distance_km }} km</div>
+            </div>
+
+            <div class="summary-tile">
+                <i class="fa-regular fa-clock"></i>
+                <div class="label">Time</div>
+                <div class="value" style="font-size:18px">{{ travel.duration_text }}</div>
+            </div>
+
+            <div class="summary-tile">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <div class="label">Cost / person</div>
+                <div class="value">Rs.{{ travel.cost }}</div>
+            </div>
+
+        </div>
+
+        {% else %}
+
+        <div class="notice notice-warn">
+            We have no <strong>{{ transport }}</strong> route from {{ source }}
+            to {{ destination }} in the dataset. The other options below are
+            what we do have.
+        </div>
+
+        {% endif %}
+
+
+        <div class="row gy-3 mb-5">
+
+            {% if cheapest %}
+            <div class="col-md-6">
+                <div class="result-card kb-best kb-best-cheap h-100">
+
+                    <div class="kb-card-crown">
+                        <span class="kb-card-kind">Cheapest option</span>
+                        <span class="kb-card-icon">
+                            {% include "partials/icon_transport.html" with t=cheapest.transport %}
+                        </span>
+                    </div>
+
+                    <div class="kb-card-body">
+                        <span class="kb-best-flag"><i class="fa-solid fa-piggy-bank"></i> Cheapest</span>
+                        <h3 class="mt-3">{{ cheapest.transport }}</h3>
+                        <div class="result-price">Rs.{{ cheapest.cost }}<small> / person</small></div>
+                        <div class="result-meta">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>{{ cheapest.duration_text }} &middot; {{ cheapest.distance_km }} km</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            {% endif %}
+
+            {% if fastest %}
+            <div class="col-md-6">
+                <div class="result-card kb-best kb-best-fast h-100">
+
+                    <div class="kb-card-crown">
+                        <span class="kb-card-kind">Fastest option</span>
+                        <span class="kb-card-icon">
+                            {% include "partials/icon_transport.html" with t=fastest.transport %}
+                        </span>
+                    </div>
+
+                    <div class="kb-card-body">
+                        <span class="kb-best-flag"><i class="fa-solid fa-gauge-high"></i> Fastest</span>
+                        <h3 class="mt-3">{{ fastest.transport }}</h3>
+                        <div class="result-price">Rs.{{ fastest.cost }}<small> / person</small></div>
+                        <div class="result-meta">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>{{ fastest.duration_text }} &middot; {{ fastest.distance_km }} km</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            {% endif %}
+
+        </div>
+
+
+        {% if routes %}
+
+        <div class="kb-group-head">
+            <span class="kb-crest"><i class="fa-solid fa-list-check"></i></span>
+            <span>All options</span>
+        </div>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Transport</th>
+                        <th>Distance</th>
+                        <th>Time</th>
+                        <th>Cost per person</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for route in routes %}
+                    <tr {% if travel and route.pk == travel.pk %}class="highlight"{% endif %}>
+                        <td>
+                            {% include "partials/icon_transport.html" with t=route.transport %}
+                            {{ route.transport }}
+                        </td>
+                        <td>{{ route.distance_km }} km</td>
+                        <td>{{ route.duration_text }}</td>
+                        <td>Rs.{{ route.cost }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            <i class="fa-solid fa-route"></i>
+            <p>No routes between {{ source }} and {{ destination }} in the dataset.</p>
+        </div>
+
+        {% endif %}
+
+
+        <div class="text-center mt-5">
+            <a href="{% url 'travel' %}" class="btn btn-outline-accent">
+                <i class="fa-solid fa-magnifying-glass"></i> New search
+            </a>
+            <a href="{% url 'trip_planner' %}" class="btn btn-accent ms-2">
+                <i class="fa-solid fa-route"></i> Plan the full trip
+            </a>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

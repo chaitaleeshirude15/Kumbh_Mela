@@ -1,0 +1,6 @@
+{% comment %}Category icon for a restaurant. Presentation only.{% endcomment %}
+{% if t == "Veg" %}<i class="fa-solid fa-leaf"></i>
+{% elif t == "Non Veg" %}<i class="fa-solid fa-drumstick-bite"></i>
+{% elif t == "Cafe" %}<i class="fa-solid fa-mug-saucer"></i>
+{% elif t == "Premium" %}<i class="fa-solid fa-champagne-glasses"></i>
+{% else %}<i class="fa-solid fa-utensils"></i>{% endif %}

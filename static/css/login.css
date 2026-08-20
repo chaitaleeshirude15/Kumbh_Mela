@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    position:relative;
+}
+
+/* Moving Background */
+
+.moving-bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:200%;
+    height:100%;
+    background:url("../images/back.jpeg") repeat-x;
+    background-size:cover;
+    animation:moveBg 30s linear infinite;
+    z-index:-2;
+}
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    z-index:-1;
+
+}
+
+@keyframes moveBg{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+/* Login Card */
+
+.login-box{
+    width:420px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:20px;
+    color:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.login-box h2{
+    text-align:center;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.login-box p{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.form-control{
+    border-radius:12px;
+    padding:12px;
+    margin-bottom:15px;
+}
+
+.login-btn{
+    background:#F57C00;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.login-btn:hover{
+    background:#E65100;
+    color:white;
+}
+
+a{
+    color:#FFD54F;
+    text-decoration:none;
+    font-weight:600;
+}
+
+a:hover{
+    color:white;
+}
+
+@media(max-width:768px){
+    .login-box{
+        width:90%;
+    }
+}
+/* ==========================
+   AI Chatbot css 
+========================== */
+
+
+.chatbot-container{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+z-index:999;
+
+}
+
+
+
+.chat-icon{
+
+width:65px;
+
+height:65px;
+
+border-radius:50%;
+
+border:none;
+
+background:#F57C00;
+
+color:white;
+
+font-size:30px;
+
+cursor:pointer;
+
+}
+
+
+
+.chatbot-box{
+
+display:none;
+
+width:330px;
+
+height:430px;
+
+background:white;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+overflow:hidden;
+
+margin-bottom:15px;
+
+}
+
+
+
+
+.chat-header{
+
+background:#F57C00;
+
+color:white;
+
+padding:15px;
+
+font-weight:600;
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+
+
+
+.chat-body{
+
+height:310px;
+
+padding:15px;
+
+overflow-y:auto;
+
+background:#fff8f0;
+
+}
+
+
+
+.bot-message,
+.user-message{
+
+padding:10px 15px;
+
+border-radius:15px;
+
+margin-bottom:10px;
+
+max-width:80%;
+
+}
+
+
+
+.bot-message{
+
+background:#ffe0b2;
+
+}
+
+
+
+
+.user-message{
+
+background:#F57C00;
+
+color:white;
+
+margin-left:auto;
+
+}
+
+
+
+
+
+.chat-input{
+
+display:flex;
+
+padding:10px;
+
+}
+
+
+
+.chat-input input{
+
+flex:1;
+
+padding:10px;
+
+border:1px solid #ddd;
+
+border-radius:20px;
+
+}
+
+
+
+.chat-input button{
+
+margin-left:5px;
+
+background:#F57C00;
+
+color:white;
+
+border:none;
+
+padding:10px 15px;
+
+border-radius:20px;
+
+}

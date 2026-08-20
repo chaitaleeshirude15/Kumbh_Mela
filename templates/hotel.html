@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Find Hotels | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Stays</span>
+            <h1>Find your <span>stay</span></h1>
+            <p>Pick a city and a budget. We rank the best-rated hotels that fit &mdash; and if nothing fits, we say so rather than showing you nothing.</p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="panel panel-narrow">
+
+            <form method="post" novalidate>
+
+                {% csrf_token %}
+
+                <div class="mb-3">
+                    <label class="form-label" for="{{ form.city.id_for_label }}">City</label>
+                    {{ form.city }}
+                    {% for error in form.city.errors %}
+                        <div class="field-error">{{ error }}</div>
+                    {% endfor %}
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label" for="{{ form.budget.id_for_label }}">
+                        Budget per night (Rs.)
+                    </label>
+                    {{ form.budget }}
+                    {% for error in form.budget.errors %}
+                        <div class="field-error">{{ error }}</div>
+                    {% endfor %}
+                </div>
+
+                <button type="submit" class="btn btn-accent w-100">
+                    Search hotels
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

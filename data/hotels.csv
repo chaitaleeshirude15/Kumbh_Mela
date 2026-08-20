@@ -1,0 +1,101 @@
+city,name,type,price,rating,location,parking,wifi,contact
+Nashik,Hotel Panchavati Yatri,Budget,1800,4.3,"430, Vakilwadi Road, Near CBS Bus Stand, Panchavati, Nashik, Maharashtra 422001",Yes,Yes,+91-253-2505555
+Nashik,Hotel Rahi,Budget,1500,4.0,"Shalimar Chowk, Near CBS Bus Stand, Nashik, Maharashtra 422001",Yes,Yes,+91-253-2311111
+Nashik,Hotel Rama Heritage,Budget,2200,4.2,"Old Agra Road, Canada Corner, Nashik, Maharashtra 422002",Yes,Yes,+91-253-2579000
+Nashik,Hotel City Palace,Budget,2000,4.1,"Near Mumbai Naka, Mumbai Agra Highway, Nashik, Maharashtra 422001",Yes,Yes,+91-253-2504500
+Nashik,Hotel Royale Heritage,Standard,3500,4.4,"Gangapur Road, Near Dongre Vasatigruh, Nashik, Maharashtra 422005",Yes,Yes,+91-253-2335678
+Nashik,Hotel Express Inn,Standard,4800,4.6,"Pathardi Phata, Mumbai Agra Highway, Ambad, Nashik, Maharashtra 422010",Yes,Yes,+91-253-2223333
+Nashik,The Gateway Hotel,Standard,5500,4.7,"P-17, MIDC Ambad, Trimbak Road, Nashik, Maharashtra 422010",Yes,Yes,+91-253-6692300
+Nashik,Hotel Seven Heaven,Standard,4200,4.5,"904, Mumbai Agra Highway, Trimbak Road, Nashik, Maharashtra 422011",Yes,Yes,+91-253-2577777
+Nashik,Courtyard by Marriott,Luxury,8500,4.8,"Near Mumbai Naka, Renuka Nagar, Nashik, Maharashtra 422002",Yes,Yes,+91-253-6649999
+Nashik,Radisson Blu Hotel & Spa Nashik,Luxury,9800,4.9,"Trimbak Road, Satpur MIDC, Nashik, Maharashtra 422007",Yes,Yes,+91-253-6699999
+Nashik,The Source at Sula,Luxury,12000,4.8,"Gat No. 36/2, Sula Vineyards, Off Gangapur-Savargaon Road, Govardhan, Nashik, Maharashtra 422222",Yes,Yes,+91-7875555735
+Nashik,IRA By Orchid Hotels Nashik,Standard,4500,4.5,"Near Nasardi Bridge, Nashik Pune Road, Nashik, Maharashtra 422011",Yes,Yes,+91-8652636363
+Nashik,Holiday Inn Express Nashik Indira Nagar,Standard,3800,4.4,"Survey No. 882, Mumbai Agra Highway, Near Lekhanagar, Indira Nagar, Nashik, Maharashtra 422009",Yes,Yes,+91-2536644666
+Nashik,7 Apple Hotel Nashik,Standard,3600,4.3,"Plot No. 1 & 2, Near Rane Nagar, Mumbai Agra Highway, Nashik, Maharashtra 422009",Yes,Yes,+91-7391000748
+Nashik,Kyriad Hotel Nashik,Standard,3900,4.2,"Survey No. 903, Plot No. 2/1, Mumbai Agra Highway, Rane Nagar, Nashik, Maharashtra 422009",Yes,Yes,+91-7796677200
+Nashik,The SSK Solitaire Hotel & Banquets,Standard,4200,4.3,"Ahilyabai Holkar Marg, Mumbai Naka, Tidke Colony, Nashik, Maharashtra 422002",Yes,Yes,+91-8552924448
+Nashik,Hotel MBC Citadel,Budget,3000,4.2,"G-7, Trimbak Road, Satpur MIDC, Nashik, Maharashtra 422005",Yes,Yes,+91-7796800800
+Nashik,Itsy Hotels Flowers Park,Budget,2200,4.1,"Plot No.1, Pune Road, Shingada Talav Chowk, Nashik, Maharashtra 422001",Yes,Yes,+91-9322800100
+Nashik,The Emerald Park,Standard,3500,4.1,"1363, Trimbak Road, Holaram Colony, Sharanpur, Nashik, Maharashtra 422002",Yes,Yes,+91-7350020777
+Nashik,ibis Nashik,Standard,4100,4.4,"Satpur MIDC Area, Trimbak Road, Nashik, Maharashtra",Yes,Yes,+91-2530000000
+Nashik,Hotel Panchavati Yatri,Budget,2400,4.2,"Vakilwadi, Near CBS Bus Stand, Nashik, Maharashtra 422001",Yes,Yes,+91-2532505555
+Nashik,Hotel Grape City,Standard,3400,4.3,"Trimbak Road, Satpur, Nashik, Maharashtra 422007",Yes,Yes,+91-2532356666
+Nashik,Hotel Happy Times,Budget,2100,4.1,"Mumbai Naka, Nashik, Maharashtra 422001",Yes,Yes,+91-2532598888
+Nashik,Hotel Sai Saya,Standard,3600,4.2,"Indira Nagar, Nashik, Maharashtra 422009",Yes,Yes,+91-2532399999
+Nashik,Hotel New Holiday Plaza,Budget,2500,4.0,"Shalimar, Nashik, Maharashtra 422001",Yes,Yes,+91-2532314545
+Nashik,Hotel Prestige Point,Standard,3900,4.3,"CBS Road, Nashik, Maharashtra 422002",Yes,Yes,+91-2532578787
+Nashik,Hotel Samrat,Budget,2000,4.0,"Old Agra Road, Nashik, Maharashtra 422001",Yes,Yes,+91-2532502020
+Nashik,Hotel Rahi Plaza,Budget,2300,4.1,"Shalimar Chowk, Nashik, Maharashtra 422001",Yes,Yes,+91-2532316767
+Nashik,Hotel Shivam Residency,Standard,3700,4.3,"College Road, Nashik, Maharashtra 422005",Yes,Yes,+91-2532585656
+Nashik,Hotel Balaji Inn,Budget,2200,4.0,"Dwarka Circle, Nashik, Maharashtra 422011",Yes,Yes,+91-2532596060
+Nashik,Enrise by Sayaji,Standard,3800,4.2,"Opposite Jogging Track, Shri Ram Nagar, Nashik, Maharashtra 422009",Yes,Yes,+91-2532953777
+Nashik,The Vern at BLVD,Luxury,7200,4.7,"BLVD Complex, Trimbak Road, Nashik, Maharashtra 422007",Yes,Yes,+91-2532456789
+Nashik,Aria Resort & Spa,Luxury,10500,4.8,"Gangapur-Savargaon Road, Gangapur, Nashik, Maharashtra 422222",Yes,Yes,+91-2532477777
+Nashik,Grape County Eco Resort & Spa,Luxury,11000,4.7,"Girnare Village, Trimbakeshwar Road, Nashik, Maharashtra 422203",Yes,Yes,+91-2532401111
+Nashik,Viveda Wellness Resort,Luxury,9800,4.7,"Trimbakeshwar Road, Nashik, Maharashtra 422212",Yes,Yes,+91-2532402222
+Nashik,Hotel Panchavati Elite Inn,Budget,2400,4.1,"Panchavati Karanja, Nashik, Maharashtra 422003",Yes,Yes,+91-2532508080
+Nashik,Hotel Sai Palace,Budget,2200,4.0,"Dwarka Circle, Nashik, Maharashtra 422011",Yes,Yes,+91-2532596060
+Nashik,Hotel Midtown Inn,Standard,3300,4.2,"College Road, Nashik, Maharashtra 422005",Yes,Yes,+91-2532575050
+Nashik,Hotel Blue Stone,Standard,3600,4.3,"CIDCO, Nashik, Maharashtra 422009",Yes,Yes,+91-2532354040
+Nashik,Hotel Green View,Budget,2100,4.0,"Indira Nagar, Nashik, Maharashtra 422009",Yes,Yes,+91-2532383030
+Prayagraj,Hotel Kanha Shyam,Standard,4500,4.5,"Civil Lines, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543210
+Prayagraj,Hotel Milan Palace,Budget,2200,4.1,"Leader Road, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543211
+Prayagraj,The Legend Hotel,Standard,5000,4.4,"Civil Lines, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543212
+Prayagraj,Hotel Ilavart,Budget,2800,4.2,"Near Sangam, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543213
+Prayagraj,Hotel Yatrik,Standard,3500,4.3,"Tashkand Marg, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543214
+Prayagraj,Hotel Harsh Ananda,Budget,2500,4.0,"Allahabad Station Road, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543215
+Prayagraj,Grand Continental Hotel,Standard,4200,4.5,"M.G. Marg, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543216
+Prayagraj,Hotel Prayag Inn,Budget,2000,4.1,"Near Civil Lines, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543217
+Prayagraj,Hotel Saket,Standard,3800,4.2,"Civil Lines, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543218
+Prayagraj,Hotel Ajay International,Budget,1800,4.0,"Station Road, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543219
+Prayagraj,The Solitaire Hotel,Standard,5200,4.6,"Civil Lines, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543220
+Prayagraj,Hotel Galaxy,Budget,2300,4.1,"Naini Road, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543221
+Prayagraj,Hotel Vitthal International,Standard,4000,4.3,"Near Sangam Area, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543222
+Prayagraj,Hotel Crown Palace,Luxury,7500,4.7,"Civil Lines, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543223
+Prayagraj,Hotel Urvashi,Budget,2100,4.0,"Katra Area, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543224
+Prayagraj,Hotel Prayag Residency,Standard,3600,4.2,"Daraganj, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543225
+Prayagraj,Hotel Sangam View,Standard,4800,4.4,"Near Triveni Sangam, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543226
+Prayagraj,Hotel Ranjit,Budget,1900,4.0,"Johnstonganj, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543227
+Prayagraj,Hotel Imperial House,Luxury,8000,4.8,"Civil Lines, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543228
+Prayagraj,Hotel Royal Stay,Standard,3300,4.2,"George Town, Prayagraj, Uttar Pradesh",Yes,Yes,+919876543229
+Haridwar,Hotel Ganga View,Budget,2500,4.2,"Near Har Ki Pauri, Haridwar, Uttarakhand",Yes,Yes,+919876540001
+Haridwar,Hotel Alpana,Budget,2200,4.1,"Ram Ghat, Haridwar, Uttarakhand",Yes,Yes,+919876540002
+Haridwar,Hotel Le Roi Haridwar,Standard,3500,4.3,"Near Railway Station, Haridwar, Uttarakhand",Yes,Yes,+919876540003
+Haridwar,Hotel Hari Heritage,Standard,4200,4.5,"Shantikunj Road, Haridwar, Uttarakhand",Yes,Yes,+919876540004
+Haridwar,Ambrosia Sarovar Portico,Standard,5000,4.4,"Haridwar Bypass Road, Uttarakhand",Yes,Yes,+919876540005
+Haridwar,Hotel Krishna Ji,Budget,2800,4.2,"Birla Ghat, Haridwar, Uttarakhand",Yes,Yes,+919876540006
+Haridwar,Hotel Ganga Azure,Budget,3000,4.1,"Near Ganga Ghat, Haridwar, Uttarakhand",Yes,Yes,+919876540007
+Haridwar,The Haveli Hari Ganga,Luxury,7000,4.7,"Ram Ghat, Haridwar, Uttarakhand",Yes,Yes,+919876540008
+Haridwar,Aalia Resort,Luxury,9000,4.8,"Rajaji National Park Road, Haridwar, Uttarakhand",Yes,Yes,+919876540009
+Haridwar,Hotel Suryodaya,Budget,2000,4.0,"Jwalapur, Haridwar, Uttarakhand",Yes,Yes,+919876540010
+Haridwar,Hotel Aditya,Budget,2300,4.1,"Near Har Ki Pauri, Haridwar, Uttarakhand",Yes,Yes,+919876540011
+Haridwar,Hotel Vinayak Grand,Standard,3800,4.3,"Ranipur More, Haridwar, Uttarakhand",Yes,Yes,+919876540012
+Haridwar,Hotel Park Grand,Standard,4500,4.4,"Haridwar Main Road, Uttarakhand",Yes,Yes,+919876540013
+Haridwar,Hotel Ganga Exotica,Standard,4000,4.3,"Near Ganga Ghat, Haridwar, Uttarakhand",Yes,Yes,+919876540014
+Haridwar,Hotel Fortune Park,Luxury,8500,4.6,"Haridwar Delhi Highway, Uttarakhand",Yes,Yes,+919876540015
+Haridwar,Hotel Lakshya,Budget,2600,4.2,"Shivalik Nagar, Haridwar, Uttarakhand",Yes,Yes,+919876540016
+Haridwar,Hotel Modi Inn Ramakrishna,Budget,2400,4.1,"Near Railway Station, Haridwar, Uttarakhand",Yes,Yes,+919876540017
+Haridwar,Hotel Regenta Central,Standard,5200,4.5,"Haridwar Bypass Road, Uttarakhand",Yes,Yes,+919876540018
+Haridwar,Hotel Divine Ganga Cottage,Budget,2100,4.0,"Bhoopatwala, Haridwar, Uttarakhand",Yes,Yes,+919876540019
+Haridwar,Hotel Trishul Grand,Standard,3600,4.3,"Near Shantikunj, Haridwar, Uttarakhand",Yes,Yes,+919876540020
+Ujjain,Hotel Mahakal Palace,Budget,2500,4.4,"Near Mahakaleshwar Temple, Ujjain, Madhya Pradesh",Yes,Yes,+919876530001
+Ujjain,Hotel Anjushree,Standard,4500,4.5,"72, Goyala Buzurg, Ujjain, Madhya Pradesh",Yes,Yes,+919876530002
+Ujjain,Hotel Abika Elite,Standard,4000,4.3,"Near Tower Chowk, Ujjain, Madhya Pradesh",Yes,Yes,+919876530003
+Ujjain,Hotel Mittal Avenue,Standard,3500,4.2,"Dewas Road, Ujjain, Madhya Pradesh",Yes,Yes,+919876530004
+Ujjain,Hotel Imperial,Luxury,6500,4.6,"Nanakheda, Ujjain, Madhya Pradesh",Yes,Yes,+919876530005
+Ujjain,Hotel Atharva,Budget,2800,4.2,"Near Mahakal Lok, Ujjain, Madhya Pradesh",Yes,Yes,+919876530006
+Ujjain,Hotel Rama Krishna,Budget,2200,4.1,"Freeganj, Ujjain, Madhya Pradesh",Yes,Yes,+919876530007
+Ujjain,Hotel Satyam Inn,Standard,3800,4.3,"Near Railway Station, Ujjain, Madhya Pradesh",Yes,Yes,+919876530008
+Ujjain,Hotel Surana Palace,Budget,2600,4.0,"Dewas Road, Ujjain, Madhya Pradesh",Yes,Yes,+919876530009
+Ujjain,Hotel Royal Palace,Standard,4200,4.4,"Hari Phatak Road, Ujjain, Madhya Pradesh",Yes,Yes,+919876530010
+Ujjain,Hotel Shree Palace,Budget,2000,4.0,"Near Ram Ghat, Ujjain, Madhya Pradesh",Yes,Yes,+919876530011
+Ujjain,Hotel Kalpana Palace,Budget,2300,4.1,"Station Road, Ujjain, Madhya Pradesh",Yes,Yes,+919876530012
+Ujjain,Hotel Kshipra Residency,Standard,3600,4.2,"Near Kshipra River, Ujjain, Madhya Pradesh",Yes,Yes,+919876530013
+Ujjain,Hotel Vikram Palace,Standard,5000,4.5,"Nanakheda Area, Ujjain, Madhya Pradesh",Yes,Yes,+919876530014
+Ujjain,Hotel Shri Radhe,Budget,2400,4.1,"Mahakal Area, Ujjain, Madhya Pradesh",Yes,Yes,+919876530015
+Ujjain,Hotel Paradise Inn,Standard,3900,4.3,"Freeganj, Ujjain, Madhya Pradesh",Yes,Yes,+919876530016
+Ujjain,Hotel Royal Heritage,Luxury,7500,4.7,"Near Mahakaleshwar Temple, Ujjain, Madhya Pradesh",Yes,Yes,+919876530017
+Ujjain,Hotel Grand Tower,Standard,4600,4.4,"Tower Chowk, Ujjain, Madhya Pradesh",Yes,Yes,+919876530018
+Ujjain,Hotel Green Park,Budget,2100,4.0,"Dewas Road, Ujjain, Madhya Pradesh",Yes,Yes,+919876530019
+Ujjain,Hotel Divine Residency,Standard,3400,4.2,"Near Mahakal Lok Corridor, Ujjain, Madhya Pradesh",Yes,Yes,+919876530020

@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}My Trips | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="page-head">
+            <span class="kb-eyebrow">Your travel history</span>
+            <h1>My <span>Trips</span></h1>
+            <p>
+                Every plan you've generated, newest first.
+                {% if saved_count %}{{ saved_count }} saved.{% endif %}
+            </p>
+        </div>
+
+        {% if not user.is_authenticated and trips %}
+        <div class="notice">
+            These trips are stored against this browser session.
+            <a href="{% url 'login' %}">Log in</a> or
+            <a href="{% url 'register' %}">create an account</a> to keep them
+            permanently.
+        </div>
+        {% endif %}
+
+        {% if trips %}
+
+        <div class="result-grid">
+
+            {% for trip in trips %}
+
+            <div class="result-card kb-reveal kb-k-trip">
+
+                <div class="kb-card-crown">
+                    <span class="kb-card-kind">
+                        {% if trip.is_saved %}<i class="fa-solid fa-bookmark"></i> Saved trip{% else %}Trip plan{% endif %}
+                    </span>
+                    <span class="kb-card-icon">
+                        {% include "partials/icon_transport.html" with t=trip.transport %}
+                    </span>
+                </div>
+
+                <div class="kb-card-body">
+
+                <h3>{{ trip.source }} &rarr; {{ trip.destination }}</h3>
+
+                <div class="result-meta">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span>
+                        {% if trip.start_date %}
+                            {{ trip.start_date|date:"d M" }} – {{ trip.end_date|date:"d M Y" }}
+                        {% else %}
+                            {{ trip.days }} day{{ trip.days|pluralize }}
+                        {% endif %}
+                    </span>
+                </div>
+
+                <div class="result-meta">
+                    <i class="fa-solid fa-users"></i>
+                    <span>{{ trip.people }} traveller{{ trip.people|pluralize }} · {{ trip.transport }}</span>
+                </div>
+
+                <div class="result-price">Rs.{{ trip.total_cost }}</div>
+
+                <div class="kb-tags">
+                    <span class="tag-pill">Budget Rs.{{ trip.budget }}</span>
+                    <span class="tag-pill"
+                          style="{% if trip.budget_status == 'within' %}background:#EDF6EE;border-color:#C4E0CB;color:#1F5730{% else %}background:#FCEDEC;border-color:#F2C9C6;color:#8E1E17{% endif %}">
+                        {{ trip.get_budget_status_display }}
+                    </span>
+                </div>
+
+                {% if trip.recommended_hotel %}
+                <div class="result-meta">
+                    <i class="fa-solid fa-bed"></i>
+                    <span>{{ trip.recommended_hotel.name }}</span>
+                </div>
+                {% endif %}
+
+                <div class="card-actions">
+
+                    <a class="primary" href="{% url 'trip_detail' trip.pk %}">
+                        <i class="fa-solid fa-eye"></i> View plan
+                    </a>
+
+                    <form method="post" action="{% url 'save_trip' trip.pk %}"
+                          style="display:inline">
+                        {% csrf_token %}
+                        <input type="hidden" name="next" value="{% url 'my_trips' %}">
+                        <button type="submit">
+                            {% if trip.is_saved %}<i class="fa-solid fa-bookmark"></i> Unsave{% else %}<i class="fa-regular fa-bookmark"></i> Save{% endif %}
+                        </button>
+                    </form>
+
+                    <form method="post" action="{% url 'delete_trip' trip.pk %}"
+                          style="display:inline"
+                          onsubmit="return confirm('Delete this trip plan permanently?')">
+                        {% csrf_token %}
+                        <button type="submit" style="color:#B3261E">
+                            <i class="fa-regular fa-trash-can"></i> Delete
+                        </button>
+                    </form>
+
+                </div>
+
+                <small class="text-muted mt-3 d-block">
+                    Created {{ trip.created_at|date:"d M Y, H:i" }}
+                </small>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            <i class="fa-solid fa-suitcase-rolling"></i>
+            <p>You haven't planned any trips yet.</p>
+            <a href="{% url 'trip_planner' %}" class="btn btn-accent mt-3">
+                Plan your first trip
+            </a>
+        </div>
+
+        {% endif %}
+
+    </div>
+</div>
+
+{% endblock %}

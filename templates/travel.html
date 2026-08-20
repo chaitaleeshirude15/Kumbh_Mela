@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Travel Cost | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Fares</span>
+            <h1>Travel <span>cost</span></h1>
+            <p>Compare bus, train, car and taxi between any two cities in our route dataset.</p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="panel panel-narrow">
+
+            <form method="post" novalidate>
+
+                {% csrf_token %}
+
+                {% if form.non_field_errors %}
+                    <div class="field-error mb-3">
+                        {% for error in form.non_field_errors %}{{ error }}{% endfor %}
+                    </div>
+                {% endif %}
+
+                <div class="mb-3">
+                    <label class="form-label" for="{{ form.source.id_for_label }}">From</label>
+                    {{ form.source }}
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="{{ form.destination.id_for_label }}">To</label>
+                    {{ form.destination }}
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label" for="{{ form.transport.id_for_label }}">Transport</label>
+                    {{ form.transport }}
+                </div>
+
+                <button type="submit" class="btn btn-accent w-100">
+                    Calculate cost
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

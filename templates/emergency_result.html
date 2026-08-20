@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Emergency Services in {{ city }} | KumbhYatra{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner city-{{ city|slugify }}">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Urgent help</span>
+            <h1>Emergency services in <span>{{ city }}</span></h1>
+            <p>{{ services|length }} service{{ services|length|pluralize }} from our dataset</p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="kb-emergency-bar">
+
+            <span class="kb-eyebrow kb-eyebrow-start">
+                National helplines &middot; available everywhere in India
+            </span>
+
+            <div class="kb-helplines">
+                {% for label, number in national_numbers %}
+                <a class="kb-helpline" href="tel:{{ number }}">
+                    <span class="kb-hl-label">{{ label }}</span>
+                    <span class="kb-hl-number">{{ number }}</span>
+                </a>
+                {% endfor %}
+            </div>
+
+        </div>
+
+        {% if services %}
+
+            {% for service_type, items in grouped %}
+
+            <div class="kb-group-head kb-k-{{ service_type|slugify }}">
+                <span class="kb-crest">
+                    {% include "partials/icon_emergency.html" with t=service_type %}
+                </span>
+                <span>{{ service_type }}</span>
+            </div>
+
+            <div class="result-grid">
+
+                {% for service in items %}
+
+                <div class="result-card kb-reveal kb-k-{{ service.service_type|default:service_type|slugify }}">
+
+                    <div class="kb-card-crown">
+                        <span class="kb-card-kind">{{ service_type }}</span>
+                        <span class="kb-card-icon">
+                            {% include "partials/icon_emergency.html" with t=service_type %}
+                        </span>
+                    </div>
+
+                    <div class="kb-card-body">
+
+                        <h3>{{ service.name }}</h3>
+
+                        {% if service.address %}
+                        <div class="result-meta">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>{{ service.address }}</span>
+                        </div>
+                        {% endif %}
+
+                        {% if service.contact %}
+                        <div class="result-meta">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>{{ service.contact }}</span>
+                        </div>
+                        {% endif %}
+
+                        <div class="card-actions">
+                            {% if service.contact %}
+                            <a class="kb-call" href="tel:{{ service.contact }}">
+                                <i class="fa-solid fa-phone-volume"></i> Call now
+                            </a>
+                            {% endif %}
+                            <a href="{% url 'map' %}?city={{ service.city|urlencode }}&category=emergency">
+                                <i class="fa-solid fa-map-location-dot"></i> Show on map
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+            {% endfor %}
+
+        {% else %}
+
+        <div class="empty-state">
+            <i class="fa-solid fa-kit-medical"></i>
+            <p>
+                No emergency services in the dataset for {{ city }}.
+                Use the national helplines above.
+            </p>
+        </div>
+
+        {% endif %}
+
+        <div class="text-center mt-5">
+            <a href="{% url 'emergency' %}" class="btn btn-outline-accent">
+                <i class="fa-solid fa-city"></i> Another city
+            </a>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

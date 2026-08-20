@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Feedback | AI Travel Assistant{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/feedback.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="page-head">
+            <span class="kb-eyebrow">Tell us how it went</span>
+            <h1>Your <span>Feedback</span></h1>
+            <p>
+                Tell us what worked and what didn't. Every response is stored
+                and read.
+            </p>
+
+            {% if feedback_count %}
+            <div class="mt-3">
+                <span class="rating-pill">
+                    <i class="fa-solid fa-star"></i>
+                    {{ average_rating|floatformat:1 }} average
+                </span>
+                <span class="tag-pill">{{ feedback_count }} response{{ feedback_count|pluralize }}</span>
+            </div>
+            {% endif %}
+        </div>
+
+
+        <div class="row gy-4">
+
+            <div class="col-lg-6">
+
+                <div class="panel">
+
+                    <h2 class="mb-4">Share your experience</h2>
+
+                    <form method="post" novalidate>
+
+                        {% csrf_token %}
+
+                        <div class="row">
+                            <div class="col-sm-6 mb-3">
+                                <label class="form-label" for="{{ form.name.id_for_label }}">Name</label>
+                                {{ form.name }}
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <label class="form-label" for="{{ form.email.id_for_label }}">Email</label>
+                                {{ form.email }}
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-sm-6 mb-3">
+                                <label class="form-label" for="{{ form.rating.id_for_label }}">
+                                    Rating <span style="color:#C62828">*</span>
+                                </label>
+                                {{ form.rating }}
+                                {% for error in form.rating.errors %}
+                                    <div class="field-error">{{ error }}</div>
+                                {% endfor %}
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <label class="form-label" for="{{ form.category.id_for_label }}">
+                                    What is this about?
+                                </label>
+                                {{ form.category }}
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label" for="{{ form.comment.id_for_label }}">
+                                Your feedback <span style="color:#C62828">*</span>
+                            </label>
+                            {{ form.comment }}
+                            {% for error in form.comment.errors %}
+                                <div class="field-error">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <button type="submit" class="btn btn-accent">
+                            <i class="fa-solid fa-star"></i> Submit feedback
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="kb-group-head" style="margin-top:0">
+                    <span class="kb-crest"><i class="fa-solid fa-comments"></i></span>
+                    <span>What others said</span>
+                </div>
+
+                {% if recent_feedback %}
+
+                    <div class="row gy-3">
+                        {% for entry in recent_feedback %}
+                        <div class="col-12">
+                            <div class="feedback-card">
+
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <strong>{{ entry.name|default:"Anonymous" }}</strong>
+                                    <span class="stars kb-stars-inline">
+                                        {% for _ in "12345"|make_list %}<i class="fa-solid fa-star{% if forloop.counter > entry.rating %} kb-star-off{% endif %}"></i>{% endfor %}
+                                        <span class="ms-1">{{ entry.rating }}/5</span>
+                                    </span>
+                                </div>
+
+                                <span class="tag-pill">{{ entry.get_category_display }}</span>
+
+                                <p>{{ entry.comment|truncatewords:40 }}</p>
+
+                                <small class="text-muted">
+                                    {{ entry.created_at|date:"d M Y" }}
+                                </small>
+
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+
+                {% else %}
+
+                    <div class="empty-state">
+                        <i class="fa-regular fa-comment-dots"></i>
+                        <p>No feedback yet. Be the first to share yours.</p>
+                    </div>
+
+                {% endif %}
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

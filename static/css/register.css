@@ -1,0 +1,277 @@
+/* ==========================
+   Register Page CSS
+========================== */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/*body{
+
+    font-family:'Poppins',sans-serif;
+
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #fff3e0,
+        #ffcc80
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}*/
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+/* Register Container */
+
+
+.register-container{
+
+    width:100%;
+
+    max-width:450px;
+
+    padding:20px;
+
+}
+.register-card{
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(15px);
+
+    -webkit-backdrop-filter:blur(15px);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    color:white;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+
+}
+
+
+
+
+/*.register-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.15);
+
+}*/
+
+
+
+
+
+/* Title */
+
+
+/*.register-card h2{
+
+    text-align:center;
+
+    color:#F57C00;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}*/
+.register-card h2{
+
+    color:white;
+
+}
+
+
+
+/*.register-card p{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:30px;
+
+}*/
+.register-card p{
+
+    color:#f1f1f1;
+
+}
+
+
+
+
+
+/* Input */
+
+
+.form-control{
+
+    height:50px;
+
+    border-radius:12px;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.form-control:focus{
+
+    border-color:#F57C00;
+
+    box-shadow:0 0 5px rgba(245,124,0,0.3);
+
+}
+
+
+
+
+
+/* Button */
+
+
+.register-btn{
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#F57C00;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+
+.register-btn:hover{
+
+    background:#E65100;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+
+/* Login Link */
+
+
+.login-link{
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
+
+
+
+/*.login-link a{
+
+    color:#F57C00;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}*/
+.login-link a{
+
+    color:#FFD54F;
+
+}
+
+
+
+
+
+/* Location Button (if used) */
+
+
+.location-btn{
+
+    background:#F57C00;
+
+    color:white;
+
+    border:none;
+
+}
+
+
+
+.location-btn:hover{
+
+    background:#E65100;
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:500px){
+
+
+.register-card{
+
+    padding:25px;
+
+}
+
+
+}

@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Saved Places | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="page-head">
+            <span class="kb-eyebrow">Bookmarks</span>
+            <h1>Saved <span>Places</span></h1>
+            <p>Locations you've bookmarked from the map or the result pages.</p>
+        </div>
+
+        {% if places %}
+
+        <div class="result-grid">
+
+            {% for place in places %}
+
+            <div class="result-card kb-reveal kb-k-{{ place.kind|default:'place'|slugify }}">
+
+                <div class="kb-card-crown">
+                    <span class="kb-card-kind">{{ place.get_kind_display }}</span>
+                    <span class="kb-card-icon"><i class="fa-solid fa-bookmark"></i></span>
+                </div>
+
+                <div class="kb-card-body">
+
+                <h3>{{ place.name }}</h3>
+
+                {% if place.city %}
+                <div class="result-meta">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>{{ place.city }}</span>
+                </div>
+                {% endif %}
+
+                {% if place.address %}
+                <div class="result-meta">
+                    <i class="fa-regular fa-map"></i>
+                    <span>{{ place.address }}</span>
+                </div>
+                {% endif %}
+
+                {% if place.contact %}
+                <div class="result-meta">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>{{ place.contact }}</span>
+                </div>
+                {% endif %}
+
+                {% if place.note %}
+                <p class="text-muted mt-2" style="font-size:14px">{{ place.note }}</p>
+                {% endif %}
+
+                <div class="card-actions">
+
+                    {% if place.latitude %}
+                    <a class="primary"
+                       href="{% url 'map' %}?lat={{ place.latitude }}&lng={{ place.longitude }}&name={{ place.name|urlencode }}">
+                        <i class="fa-solid fa-map-location-dot"></i> Open on map
+                    </a>
+                    {% endif %}
+
+                    <form method="post" action="{% url 'delete_saved_place' place.pk %}"
+                          style="display:inline"
+                          onsubmit="return confirm('Remove this saved place?')">
+                        {% csrf_token %}
+                        <button type="submit" style="color:#C62828">Remove</button>
+                    </form>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            <i class="fa-regular fa-bookmark"></i>
+            <p>Nothing saved yet.</p>
+            <a href="{% url 'map' %}" class="btn btn-accent mt-3">
+                Open the live map
+            </a>
+        </div>
+
+        {% endif %}
+
+    </div>
+</div>
+
+{% endblock %}

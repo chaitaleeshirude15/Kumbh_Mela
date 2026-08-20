@@ -1,0 +1,497 @@
+/* ==========================================
+        INDEX PAGE (Home)
+        File : index.css
+========================================== */
+
+/* ==========================
+   1. Global Styles
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+/* ==========================
+   2. Fixed Navbar
+========================== */
+
+.custom-navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:transparent;
+    backdrop-filter:blur(12px);
+    padding:15px 0;
+}
+
+.navbar-brand{
+    color:#F57C00 !important;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-link{
+    color:#333 !important;
+    margin-left:18px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#F57C00 !important;
+}
+
+.register-btn{
+    background:#F57C00;
+    color:#fff;
+    padding:10px 25px;
+    border-radius:30px;
+    font-weight:600;
+    border:none;
+}
+
+.register-btn:hover{
+    background:#E65100;
+    color:white;
+}
+
+/* ==========================
+   3. Hero Section
+========================== */
+
+.hero{
+
+   /* background-image:
+    linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("../images/back.jpeg");*/
+    
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+
+}
+/* Moving Background */
+
+/*.moving-bg{
+    position:relative;
+    top:0;
+    left:0;
+    width:200%;
+    height:100%;
+    background:url("../images/back.jpeg") repeat-x;
+    background-size:contain;
+    animation:moveBg 35s linear infinite;
+    z-index:-2;
+}*/
+/*.moving-bg{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+}*/
+/* Dark Overlay */
+
+/*.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}*/
+@keyframes moveBg{
+
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(-50%);
+    }
+
+}
+.hero .container{
+
+    width:100%;
+}
+.hero .col-lg-6{
+
+    width:50%;
+}
+
+.hero-content{
+    color:#212529;
+}
+
+.hero h1{
+    font-size:46px;   /* Space hatao, abhi 46 px likha hai */
+    color:#212529;
+}
+
+.hero p{
+    color:#555;
+}
+
+.hero-btn{
+    background:#F57C00;
+    color:white;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    margin-right:15px;
+}
+
+.hero-btn:hover{
+    background:#E65100;
+    color:white;
+}
+
+.learn-btn{
+    border:2px solid #F57C00;
+    color:#F57C00;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+}
+
+.learn-btn:hover{
+    background:#F57C00;
+    color:white;
+}
+
+/* ==========================
+   4. Responsive
+========================== */
+
+@media(max-width:992px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    text-align:center;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.nav-link{
+    margin-left:0;
+}
+
+}
+/* ==========================
+   Features Section
+========================== */
+
+.features{
+    padding:80px 0;
+    background:#F8F9FA;
+}
+
+.features h2{
+    font-size:42px;
+    font-weight:700;
+    color:#222;
+}
+
+.features p{
+    color:#666;
+}
+
+.feature-card{
+
+    background:rgba(255,255,255,0.85);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+
+.feature-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.feature-icon{
+    font-size:45px;
+    color:#F57C00;
+    margin-bottom:20px;
+}
+
+.feature-card h4{
+    font-weight:600;
+    margin-bottom:15px;
+}
+/* ==========================
+   How It Works
+========================== */
+
+.how-it-works{
+
+    padding:80px 0;
+
+    background:transparent;
+
+}
+
+.how-it-works h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+.how-it-works p{
+
+    color:#666;
+
+}
+
+.step-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.step-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.step-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#F57C00;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+}
+/* ==========================
+   Popular Destinations
+========================== 
+
+.destinations{
+    background:transparent;
+    padding:80px 0;
+}
+
+.destinations h2{
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.destination-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+    text-align:center;
+}
+
+.destination-card:hover{
+    transform:translateY(-10px);
+}
+
+.destination-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.destination-card h4{
+    padding:20px;
+    font-weight:600;
+}*/
+
+/* ==========================
+   Footer
+========================== */
+
+.footer{
+
+    background:#111;
+
+    color:white;
+
+    padding:60px 0 20px;
+
+}
+
+.footer h4{
+
+    color:#F57C00;
+
+    margin-bottom:20px;
+
+}
+
+.footer a{
+
+    color:white;
+
+    text-decoration:none;
+
+    line-height:2;
+
+}
+
+.footer a:hover{
+
+    color:#F57C00;
+
+}
+
+.footer hr{
+
+    border-color:#555;
+
+}
+/* ==========================
+   AI Chatbot
+========================== */
+
+.chatbot{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    width:65px;
+
+    height:65px;
+
+    background:#F57C00;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+    z-index:999;
+
+    transition:.3s;
+
+}
+
+.chatbot:hover{
+
+    transform:scale(1.1);
+
+    background:#E65100;
+
+}
+
+.chatbot a{
+
+    color:white;
+
+    font-size:28px;
+
+}
+/* =====================================
+   CLICKABLE FEATURE CARDS
+===================================== */
+
+.feature-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    height: 100%;
+}
+
+.feature-link:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+.feature-link .feature-card {
+    cursor: pointer;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.feature-link:hover .feature-card {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}

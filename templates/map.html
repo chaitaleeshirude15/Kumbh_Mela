@@ -1,0 +1,236 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Live Map | AI Travel Assistant{% endblock %}
+
+{% block body_class %}map-page{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css">
+    <link rel="stylesheet" href="{% static 'maps/map.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="map-shell">
+
+
+
+  <!-- ================= LOADER ================= -->
+  <div id="loader">
+    <div class="loader-box">
+      <div class="spinner-border text-warning"></div>
+      <h6>Loading Smart Navigation…</h6>
+    </div>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="{% url 'home' %}" style="text-decoration:none" title="Back to the site">
+        <i class="fa-solid fa-arrow-left"></i> AI Smart Kumbh Navigation
+      </a>
+      <button class="theme-btn" id="themeBtn" onclick="toggleDarkMode()" aria-label="Switch theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= SEARCH ================= -->
+  <div class="search-container">
+    <div class="search-box">
+      <input id="searchInput" type="text" autocomplete="off"
+             placeholder="Search temple, hotel, hospital, ghat…">
+      <button id="clearBtn" class="clear-btn" aria-label="Clear search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button id="searchBtn" aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+    <div id="suggestions" class="suggestions"></div>
+  </div>
+
+  <!-- ================= MAP ================= -->
+  <div id="map"></div>
+
+  <!-- ================= GPS STATUS ================= -->
+  <div id="gpsBanner" class="gps-banner">
+    <i class="fa-solid fa-satellite-dish"></i>
+    <span id="gpsBannerText">Finding your location…</span>
+    <button id="gpsRetry" class="gps-retry" hidden>Allow GPS</button>
+  </div>
+
+  <!-- ================= FLOATING BUTTONS ================= -->
+  <button id="locationBtn" class="floating-btn location" aria-label="Go to my location">
+    <i class="fa-solid fa-location-crosshairs"></i>
+  </button>
+
+  <button id="nearbyBtn" class="floating-btn nearby" aria-label="Find nearby places">
+    <i class="fa-solid fa-map-location-dot"></i>
+  </button>
+
+  <button class="floating-btn sos" onclick="openSheet('sosSheet')" aria-label="Emergency help">
+    <i class="fa-solid fa-triangle-exclamation"></i>
+  </button>
+
+  <!-- ================= TRIP INFO ================= -->
+  <div class="info-card">
+    <div>
+      <span>Distance</span>
+      <strong id="distance">--</strong>
+    </div>
+    <div>
+      <span>ETA</span>
+      <strong id="eta">--</strong>
+    </div>
+    <div>
+      <span>Speed</span>
+      <strong id="speed">0 km/h</strong>
+    </div>
+  </div>
+
+  <!-- ================= BOTTOM NAV ================= -->
+  <div class="bottom-nav">
+    <button class="active" onclick="closeAllSheets()">
+      <i class="fa-solid fa-map"></i><span>Map</span>
+    </button>
+    <button onclick="openSheet('weatherSheet')">
+      <i class="fa-solid fa-cloud-sun"></i><span>Weather</span>
+    </button>
+    <button onclick="openSheet('directionSheet')">
+      <i class="fa-solid fa-route"></i><span>Route</span>
+    </button>
+    <button onclick="openSheet('menuSheet')">
+      <i class="fa-solid fa-bars"></i><span>More</span>
+    </button>
+  </div>
+
+  <!-- ================= WEATHER SHEET ================= -->
+  <div id="weatherSheet" class="bottom-sheet">
+    <div class="sheet-header">
+      <h5><i class="fa-solid fa-cloud-sun"></i> Live weather</h5>
+      <button onclick="closeSheet('weatherSheet')">✕</button>
+    </div>
+    <div class="weather-grid">
+      <div><small>Temperature</small><h3 id="temperature">--</h3></div>
+      <div><small>Humidity</small><h3 id="humidity">--</h3></div>
+      <div><small>Wind</small><h3 id="wind">--</h3></div>
+      <div><small>Condition</small><h3 id="weatherStatus">--</h3></div>
+    </div>
+    <p class="sheet-note" id="weatherNote">Weather loads once GPS is on.</p>
+  </div>
+
+  <!-- ================= DIRECTIONS SHEET ================= -->
+  <div id="directionSheet" class="bottom-sheet">
+    <div class="sheet-header">
+      <h5><i class="fa-solid fa-route"></i> Navigation steps</h5>
+      <button onclick="closeSheet('directionSheet')">✕</button>
+    </div>
+    <div class="sheet-actions">
+      <button id="rerouteBtn" class="pill-btn"><i class="fa-solid fa-rotate"></i> Recalculate route</button>
+      <button id="resetBtn" class="pill-btn danger"><i class="fa-solid fa-xmark"></i> End navigation</button>
+    </div>
+    <div id="directionSteps" class="steps-list">
+      <p class="empty-state">Search a destination to start navigation.</p>
+    </div>
+  </div>
+
+  <!-- ================= SOS SHEET ================= -->
+  <div id="sosSheet" class="bottom-sheet">
+    <div class="sheet-header">
+      <h5><i class="fa-solid fa-triangle-exclamation"></i> Emergency help</h5>
+      <button onclick="closeSheet('sosSheet')">✕</button>
+    </div>
+    <div class="sos-grid">
+      <button onclick="callEmergency('police')"><i class="fa-solid fa-shield-halved"></i> Police · 100</button>
+      <button onclick="callEmergency('ambulance')"><i class="fa-solid fa-truck-medical"></i> Ambulance · 108</button>
+      <button onclick="callEmergency('fire')"><i class="fa-solid fa-fire-extinguisher"></i> Fire · 101</button>
+      <button onclick="callEmergency('disaster')"><i class="fa-solid fa-house-flood-water"></i> Disaster · 108</button>
+      <button onclick="shareLocation()"><i class="fa-solid fa-share-nodes"></i> Send my location</button>
+    </div>
+  </div>
+
+  <!-- ================= MORE SHEET ================= -->
+  <div id="menuSheet" class="bottom-sheet">
+    <div class="sheet-header">
+      <h5><i class="fa-solid fa-sliders"></i> Tools</h5>
+      <button onclick="closeSheet('menuSheet')">✕</button>
+    </div>
+    <div class="menu-content">
+      <button onclick="shareLocation()"><i class="fa-solid fa-share-nodes"></i> Share my location</button>
+      <button id="voiceBtn" onclick="toggleVoice()"><i class="fa-solid fa-volume-high"></i> Voice guidance: on</button>
+      <button onclick="getCurrentLocation(true)"><i class="fa-solid fa-satellite-dish"></i> Refresh GPS</button>
+      <button onclick="resetNavigation()"><i class="fa-solid fa-arrow-rotate-left"></i> Reset navigation</button>
+
+      <h6>Current address</h6>
+      <p id="currentAddress">Waiting for GPS…</p>
+    </div>
+  </div>
+
+  <!-- ================= NEARBY PANEL ================= -->
+  <div id="nearbyPanel" class="nearby-panel">
+    <div class="nearby-head">
+      <strong>Nearby places</strong>
+      <button class="close-nearby" onclick="closeNearby()">✕</button>
+    </div>
+
+    <div class="radius-chips" id="radiusChips">
+      <span>Within</span>
+      <button data-radius="2000">2 km</button>
+      <button data-radius="5000">5 km</button>
+      <button data-radius="10000" class="active">10 km</button>
+    </div>
+    <div class="nearby-types">
+      <button data-type="hospital">🏥 Hospitals</button>
+      <button data-type="hotel">🏨 Hotels</button>
+      <button data-type="temple">🛕 Temples</button>
+      <button data-type="restaurant">🍽️ Restaurants</button>
+      <button data-type="parking">🅿️ Parking</button>
+      <button data-type="police">👮 Police</button>
+      <button data-type="fuel">⛽ Fuel</button>
+      <button data-type="pharmacy">💊 Pharmacy</button>
+      <button data-type="toilets">🚻 Toilets</button>
+      <button data-type="water">🚰 Drinking water</button>
+    </div>
+    <div id="nearbyResults" class="nearby-results"></div>
+  </div>
+
+  <!-- ================= TOAST ================= -->
+  <div id="toast" class="toast-msg"></div>
+
+  
+
+</div>
+
+{% endblock %}
+
+
+{% block page_js %}
+
+<script>
+    // Injected by Django so the JS files stay static and cacheable.
+    window.KUMBH_MAP = {
+        dataUrl:  "{% url 'map_data_api' %}",
+        saveUrl:  "{% url 'save_place_api' %}",
+        isLoggedIn: {% if user.is_authenticated %}true{% else %}false{% endif %},
+        csrfToken: "{{ csrf_token }}",
+        defaultLat: {{ default_lat }},
+        defaultLng: {{ default_lng }},
+        focusCity: "{{ request.GET.city|escapejs }}",
+        focusCategory: "{{ request.GET.category|escapejs }}",
+        focusLat: "{{ request.GET.lat|escapejs }}",
+        focusLng: "{{ request.GET.lng|escapejs }}",
+        focusName: "{{ request.GET.name|escapejs }}"
+    };
+</script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+<script src="{% static 'maps/map-core.js' %}"></script>
+<script src="{% static 'maps/kumbh-data.js' %}"></script>
+
+{% endblock %}

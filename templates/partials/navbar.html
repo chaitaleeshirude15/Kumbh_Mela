@@ -1,0 +1,148 @@
+{% load static %}
+<!-- =====================================================
+     NAVBAR (single reusable copy for every page)
+     Every link is resolved by Django's url tag, so nothing here
+     points at a separate server or a hard-coded host and port.
+
+     Visual refresh only: the routes, order and Bootstrap
+     collapse/dropdown behaviour are unchanged.
+===================================================== -->
+
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="{% url 'home' %}">
+            <span class="kb-brand-mark" aria-hidden="true">
+                <i class="fa-solid fa-om"></i>
+            </span>
+            <span class="kb-brand-text">
+                <span class="kb-brand-name">KumbhYatra</span>
+                <span class="kb-brand-sub">AI Travel Assistant</span>
+            </span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}"
+                       href="{% url 'home' %}">
+                        <i class="fa-solid fa-house"></i> Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'trip_planner' %}active{% endif %}"
+                       href="{% url 'trip_planner' %}">
+                        <i class="fa-solid fa-route"></i> Trip Planner
+                    </a>
+                </li>
+
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle" href="#" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fa-solid fa-compass"></i> Services
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="{% url 'hotel' %}"><i class="fa-solid fa-hotel"></i> Hotels</a></li>
+                        <li><a class="dropdown-item" href="{% url 'restaurant' %}"><i class="fa-solid fa-utensils"></i> Restaurants</a></li>
+                        <li><a class="dropdown-item" href="{% url 'places' %}"><i class="fa-solid fa-landmark-dome"></i> Tourist Places</a></li>
+                        <li><a class="dropdown-item" href="{% url 'travel' %}"><i class="fa-solid fa-indian-rupee-sign"></i> Travel Cost</a></li>
+                        <li><a class="dropdown-item" href="{% url 'emergency' %}"><i class="fa-solid fa-truck-medical"></i> Emergency Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="{% url 'map' %}"><i class="fa-solid fa-map-location-dot"></i> Live Map</a></li>
+                        <li><a class="dropdown-item" href="{% url 'chatbot' %}"><i class="fa-solid fa-robot"></i> AI Assistant</a></li>
+                    </ul>
+
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'map' %}active{% endif %}"
+                       href="{% url 'map' %}">
+                        <i class="fa-solid fa-map-location-dot"></i> Map
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}"
+                       href="{% url 'about' %}">
+                        <i class="fa-solid fa-circle-info"></i> About
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}"
+                       href="{% url 'contact' %}">
+                        <i class="fa-solid fa-envelope"></i> Contact
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {% if request.resolver_match.url_name == 'feedback' %}active{% endif %}"
+                       href="{% url 'feedback' %}">
+                        <i class="fa-solid fa-comment-dots"></i> Feedback
+                    </a>
+                </li>
+
+                {% if user.is_authenticated %}
+
+                    <li class="nav-item dropdown ms-lg-2">
+
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa-solid fa-circle-user"></i> {{ user.username }}
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="{% url 'my_trips' %}"><i class="fa-solid fa-suitcase-rolling"></i> My Trips</a></li>
+                            <li><a class="dropdown-item" href="{% url 'saved_places' %}"><i class="fa-regular fa-bookmark"></i> Saved Places</a></li>
+                            <li><a class="dropdown-item" href="{% url 'profile' %}"><i class="fa-regular fa-id-badge"></i> My Profile</a></li>
+                            {% if user.is_staff %}
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="/admin/"><i class="fa-solid fa-gauge-high"></i> Admin Dashboard</a></li>
+                            {% endif %}
+                            <li><hr class="dropdown-divider"></li>
+                            <li>
+                                <form method="post" action="{% url 'logout' %}" class="px-3 py-1">
+                                    {% csrf_token %}
+                                    <button type="submit" class="btn btn-sm btn-outline-accent w-100">
+                                        Logout
+                                    </button>
+                                </form>
+                            </li>
+                        </ul>
+
+                    </li>
+
+                {% else %}
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'login' %}">
+                            <i class="fa-solid fa-right-to-bracket"></i> Login
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn register-btn" href="{% url 'register' %}">Register</a>
+                    </li>
+
+                {% endif %}
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>

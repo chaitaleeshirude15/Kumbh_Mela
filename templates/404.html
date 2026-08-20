@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Page not found | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="empty-state" style="padding-top:40px">
+
+            <i class="fa-solid fa-compass"></i>
+
+            <h1 class="kb-display" style="font-size:76px;color:var(--kb-maroon);margin-bottom:8px">
+                404
+            </h1>
+
+            <h2 style="font-size:24px;font-weight:600;color:var(--kb-ink);margin-bottom:12px">
+                This page took a wrong turn
+            </h2>
+
+            <p>
+                The page you're looking for doesn't exist, or it has moved.
+            </p>
+
+            <div class="mt-4">
+                <a href="{% url 'home' %}" class="btn btn-accent">Go home</a>
+                <a href="{% url 'trip_planner' %}" class="btn btn-outline-accent ms-2">
+                    Plan a trip
+                </a>
+                <a href="{% url 'map' %}" class="btn btn-outline-accent ms-2">
+                    Open the map
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

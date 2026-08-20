@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Login | AI Travel Assistant{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="kb-auth">
+
+    <div class="moving-bg" aria-hidden="true"></div>
+
+    <div class="login-box">
+
+        <span class="kb-auth-mark" aria-hidden="true">
+            <i class="fa-solid fa-om"></i>
+        </span>
+
+        <h2>Welcome Back</h2>
+
+        <p>Login to continue your journey.</p>
+
+        <form method="post" novalidate>
+
+            {% csrf_token %}
+
+            {% if form.non_field_errors %}
+                <div class="field-error mb-3">
+                    {% for error in form.non_field_errors %}{{ error }}{% endfor %}
+                </div>
+            {% endif %}
+
+            <div class="mb-3">
+                <label for="{{ form.username.id_for_label }}">Username</label>
+                {{ form.username }}
+                {% for error in form.username.errors %}
+                    <div class="field-error">{{ error }}</div>
+                {% endfor %}
+            </div>
+
+            <div class="mb-3">
+                <label for="{{ form.password.id_for_label }}">Password</label>
+                {{ form.password }}
+                {% for error in form.password.errors %}
+                    <div class="field-error">{{ error }}</div>
+                {% endfor %}
+            </div>
+
+            <button type="submit" class="btn login-btn w-100">
+                <i class="fa-solid fa-right-to-bracket"></i> Login
+            </button>
+
+            <p class="text-center mt-3">
+                Don't have an account?
+                <a href="{% url 'register' %}">Register</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

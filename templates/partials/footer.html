@@ -1,0 +1,95 @@
+<!-- =====================================================
+     FOOTER (reusable)
+     Visual refresh only - every link resolves to the same
+     route it did before.
+===================================================== -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <div class="col-lg-4">
+
+                <div class="kb-footer-brand">
+                    <span class="kb-brand-mark" aria-hidden="true">
+                        <i class="fa-solid fa-om"></i>
+                    </span>
+                    <span>
+                        <h5>KumbhYatra</h5>
+                        <span>AI Travel Assistant</span>
+                    </span>
+                </div>
+
+                <p>
+                    Plan your Kumbh Mela journey with real data: hotels,
+                    restaurants, temples, emergency services, live maps and
+                    an AI assistant that answers from verified information.
+                </p>
+
+                <ul class="kb-footer-contact">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Nashik &middot; Haridwar &middot; Prayagraj &middot; Ujjain</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-truck-medical"></i>
+                        <span>Ambulance 108 &middot; Police 100 &middot; Fire 101</span>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-2 col-6">
+                <h6>Plan</h6>
+                <ul>
+                    <li><a href="{% url 'trip_planner' %}"><i class="fa-solid fa-route"></i> Trip Planner</a></li>
+                    <li><a href="{% url 'travel' %}"><i class="fa-solid fa-indian-rupee-sign"></i> Travel Cost</a></li>
+                    <li><a href="{% url 'map' %}"><i class="fa-solid fa-map-location-dot"></i> Live Map</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-6">
+                <h6>Discover</h6>
+                <ul>
+                    <li><a href="{% url 'hotel' %}"><i class="fa-solid fa-hotel"></i> Hotels</a></li>
+                    <li><a href="{% url 'restaurant' %}"><i class="fa-solid fa-utensils"></i> Restaurants</a></li>
+                    <li><a href="{% url 'places' %}"><i class="fa-solid fa-landmark-dome"></i> Tourist Places</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-6">
+                <h6>Support</h6>
+                <ul>
+                    <li><a href="{% url 'emergency' %}"><i class="fa-solid fa-kit-medical"></i> Emergency</a></li>
+                    <li><a href="{% url 'contact' %}"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li><a href="{% url 'feedback' %}"><i class="fa-solid fa-comment-dots"></i> Feedback</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-6">
+                <h6>Account</h6>
+                <ul>
+                    {% if user.is_authenticated %}
+                        <li><a href="{% url 'my_trips' %}"><i class="fa-solid fa-suitcase-rolling"></i> My Trips</a></li>
+                        <li><a href="{% url 'saved_places' %}"><i class="fa-regular fa-bookmark"></i> Saved Places</a></li>
+                        <li><a href="{% url 'profile' %}"><i class="fa-regular fa-id-badge"></i> Profile</a></li>
+                    {% else %}
+                        <li><a href="{% url 'login' %}"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+                        <li><a href="{% url 'register' %}"><i class="fa-solid fa-user-plus"></i> Register</a></li>
+                    {% endif %}
+                    <li><a href="{% url 'chatbot' %}"><i class="fa-solid fa-robot"></i> AI Assistant</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; KumbhYatra &middot; Kumbh Mela Travel Assistant</span>
+            <span>Map data &copy; OpenStreetMap contributors</span>
+        </div>
+
+    </div>
+
+</footer>

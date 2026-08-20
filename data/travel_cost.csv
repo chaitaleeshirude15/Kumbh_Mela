@@ -1,0 +1,1004 @@
+source,destination,transport,distance,time,cost
+Mumbai,Nashik,Bus,170,4 Hours,500
+Mumbai,Nashik,Train,170,3 Hours 20 Minutes,350
+Mumbai,Nashik,Car,170,3 Hours,1800
+Mumbai,Nashik,Taxi,170,3 Hours,3500
+
+Pune,Nashik,Bus,210,5 Hours,600
+Pune,Nashik,Train,210,4 Hours 30 Minutes,400
+Pune,Nashik,Car,210,4 Hours,2200
+Pune,Nashik,Taxi,210,4 Hours,4000
+
+Nagpur,Nashik,Bus,700,13 Hours,1500
+Nagpur,Nashik,Train,700,11 Hours,1200
+Nagpur,Nashik,Car,700,10 Hours,6500
+Nagpur,Nashik,Taxi,700,10 Hours,12000
+
+Aurangabad,Nashik,Bus,180,4 Hours,450
+Aurangabad,Nashik,Train,180,3 Hours 30 Minutes,350
+Aurangabad,Nashik,Car,180,3 Hours,1900
+Aurangabad,Nashik,Taxi,180,3 Hours,3200
+
+Shirdi,Nashik,Bus,90,2 Hours,250
+Shirdi,Nashik,Train,90,1 Hour 30 Minutes,180
+Shirdi,Nashik,Car,90,1 Hour 30 Minutes,1200
+Shirdi,Nashik,Taxi,90,1 Hour 30 Minutes,2200
+
+Thane,Nashik,Bus,160,4 Hours,450
+Thane,Nashik,Train,160,3 Hours 30 Minutes,300
+Thane,Nashik,Car,160,3 Hours,1700
+Thane,Nashik,Taxi,160,3 Hours,3200
+
+Navi Mumbai,Nashik,Bus,175,4 Hours 30 Minutes,500
+Navi Mumbai,Nashik,Train,175,4 Hours,350
+Navi Mumbai,Nashik,Car,175,3 Hours 30 Minutes,1900
+Navi Mumbai,Nashik,Taxi,175,3 Hours 30 Minutes,3600
+
+Ahmednagar,Nashik,Bus,160,4 Hours,450
+Ahmednagar,Nashik,Train,160,3 Hours 30 Minutes,320
+Ahmednagar,Nashik,Car,160,3 Hours,1800
+Ahmednagar,Nashik,Taxi,160,3 Hours,3300
+
+Jalgaon,Nashik,Bus,260,6 Hours,700
+Jalgaon,Nashik,Train,260,5 Hours,500
+Jalgaon,Nashik,Car,260,4 Hours 30 Minutes,2800
+Jalgaon,Nashik,Taxi,260,4 Hours 30 Minutes,5000
+
+Dhule,Nashik,Bus,155,3 Hours 30 Minutes,400
+Dhule,Nashik,Train,155,3 Hours,300
+Dhule,Nashik,Car,155,2 Hours 30 Minutes,1700
+Dhule,Nashik,Taxi,155,2 Hours 30 Minutes,3000
+
+Malegaon,Nashik,Bus,110,2 Hours 30 Minutes,250
+Malegaon,Nashik,Train,110,2 Hours,200
+Malegaon,Nashik,Car,110,2 Hours,1300
+Malegaon,Nashik,Taxi,110,2 Hours,2300
+
+Manmad,Nashik,Bus,75,1 Hour 30 Minutes,150
+Manmad,Nashik,Train,75,1 Hour,120
+Manmad,Nashik,Car,75,1 Hour,900
+Manmad,Nashik,Taxi,75,1 Hour,1800
+
+Sinnar,Nashik,Bus,30,45 Minutes,60
+Sinnar,Nashik,Train,30,40 Minutes,50
+Sinnar,Nashik,Car,30,35 Minutes,450
+Sinnar,Nashik,Taxi,30,35 Minutes,900
+
+Igatpuri,Nashik,Bus,45,1 Hour,100
+Igatpuri,Nashik,Train,45,45 Minutes,80
+Igatpuri,Nashik,Car,45,40 Minutes,600
+Igatpuri,Nashik,Taxi,45,40 Minutes,1200
+
+Trimbakeshwar,Nashik,Bus,30,45 Minutes,60
+Trimbakeshwar,Nashik,Car,30,35 Minutes,500
+Trimbakeshwar,Nashik,Taxi,30,35 Minutes,800
+
+Surat,Nashik,Bus,235,6 Hours,700
+Surat,Nashik,Train,235,5 Hours,450
+Surat,Nashik,Car,235,4 Hours 30 Minutes,2600
+Surat,Nashik,Taxi,235,4 Hours 30 Minutes,4800
+
+Vadodara,Nashik,Bus,330,8 Hours,900
+Vadodara,Nashik,Train,330,7 Hours,650
+Vadodara,Nashik,Car,330,6 Hours,3600
+Vadodara,Nashik,Taxi,330,6 Hours,6500
+
+Ahmedabad,Nashik,Bus,510,10 Hours,1100
+Ahmedabad,Nashik,Train,510,9 Hours,750
+Ahmedabad,Nashik,Car,510,8 Hours,5200
+Ahmedabad,Nashik,Taxi,510,8 Hours,9000
+
+Indore,Nashik,Bus,420,9 Hours,1200
+Indore,Nashik,Train,420,8 Hours,850
+Indore,Nashik,Car,420,7 Hours,4500
+Indore,Nashik,Taxi,420,7 Hours,8000
+
+Bhopal,Nashik,Bus,600,12 Hours,1300
+Bhopal,Nashik,Train,600,11 Hours,900
+Bhopal,Nashik,Car,600,9 Hours,6200
+Bhopal,Nashik,Taxi,600,9 Hours,11000
+
+Ujjain,Nashik,Bus,500,10 Hours,1200
+Ujjain,Nashik,Train,500,9 Hours,800
+Ujjain,Nashik,Car,500,8 Hours,5400
+Ujjain,Nashik,Taxi,500,8 Hours,9500
+
+Hyderabad,Nashik,Bus,620,13 Hours,1700
+Hyderabad,Nashik,Train,620,11 Hours,1200
+Hyderabad,Nashik,Car,620,10 Hours,6500
+Hyderabad,Nashik,Taxi,620,10 Hours,11000
+
+Bengaluru,Nashik,Bus,1030,20 Hours,2200
+Bengaluru,Nashik,Train,1030,18 Hours,1500
+Bengaluru,Nashik,Car,1030,16 Hours,9500
+Bengaluru,Nashik,Taxi,1030,16 Hours,18000
+
+Chennai,Nashik,Bus,1280,25 Hours,2600
+Chennai,Nashik,Train,1280,23 Hours,1900
+Chennai,Nashik,Car,1280,20 Hours,12500
+Chennai,Nashik,Taxi,1280,20 Hours,23000
+
+Goa,Nashik,Bus,620,13 Hours,1400
+Goa,Nashik,Train,620,12 Hours,950
+Goa,Nashik,Car,620,10 Hours,6500
+Goa,Nashik,Taxi,620,10 Hours,11500
+
+Jaipur,Nashik,Bus,1080,20 Hours,2400
+Jaipur,Nashik,Train,1080,18 Hours,1650
+Jaipur,Nashik,Car,1080,17 Hours,10500
+Jaipur,Nashik,Taxi,1080,17 Hours,19500
+
+Kolkata,Nashik,Bus,1680,32 Hours,3200
+Kolkata,Nashik,Train,1680,29 Hours,2300
+Kolkata,Nashik,Car,1680,25 Hours,15500
+Kolkata,Nashik,Taxi,1680,25 Hours,28000
+
+Haridwar,Nashik,Train,1280,22 Hours,1800
+Haridwar,Nashik,Bus,1280,24 Hours,2500
+Haridwar,Nashik,Car,1280,19 Hours,11800
+Haridwar,Nashik,Taxi,1280,19 Hours,21000
+
+Prayagraj,Nashik,Train,1180,20 Hours,1700
+Prayagraj,Nashik,Bus,1180,22 Hours,2400
+Prayagraj,Nashik,Car,1180,18 Hours,11000
+Prayagraj,Nashik,Taxi,1180,18 Hours,20000
+
+Kanpur,Nashik,Train,1120,19 Hours,1650
+Kanpur,Nashik,Bus,1120,21 Hours,2300
+Kanpur,Nashik,Car,1120,17 Hours,10500
+Kanpur,Nashik,Taxi,1120,17 Hours,19000
+
+Lucknow,Nashik,Train,1260,21 Hours,1800
+Lucknow,Nashik,Bus,1260,23 Hours,2500
+Lucknow,Nashik,Car,1260,18 Hours,11800
+Lucknow,Nashik,Taxi,1260,18 Hours,21000
+
+Varanasi,Nashik,Train,1380,23 Hours,1950
+Varanasi,Nashik,Bus,1380,25 Hours,2700
+Varanasi,Nashik,Car,1380,20 Hours,12800
+Varanasi,Nashik,Taxi,1380,20 Hours,22500
+
+Patna,Nashik,Train,1500,25 Hours,2100
+Patna,Nashik,Bus,1500,27 Hours,3000
+Patna,Nashik,Car,1500,22 Hours,13800
+Patna,Nashik,Taxi,1500,22 Hours,24500
+
+Ranchi,Nashik,Train,1450,24 Hours,2050
+Ranchi,Nashik,Bus,1450,26 Hours,2900
+Ranchi,Nashik,Car,1450,21 Hours,13500
+Ranchi,Nashik,Taxi,1450,21 Hours,24000
+
+Bhubaneswar,Nashik,Train,1620,28 Hours,2300
+Bhubaneswar,Nashik,Bus,1620,30 Hours,3400
+Bhubaneswar,Nashik,Car,1620,24 Hours,15000
+Bhubaneswar,Nashik,Taxi,1620,24 Hours,27000
+
+Raipur,Nashik,Train,920,16 Hours,1350
+Raipur,Nashik,Bus,920,18 Hours,1800
+Raipur,Nashik,Car,920,14 Hours,8600
+Raipur,Nashik,Taxi,920,14 Hours,15500
+
+Chandigarh,Nashik,Train,1480,25 Hours,2100
+Chandigarh,Nashik,Bus,1480,27 Hours,3100
+Chandigarh,Nashik,Car,1480,22 Hours,14000
+Chandigarh,Nashik,Taxi,1480,22 Hours,25000
+
+Jammu,Nashik,Train,1820,31 Hours,2600
+Jammu,Nashik,Bus,1820,34 Hours,3900
+Jammu,Nashik,Car,1820,27 Hours,17500
+Jammu,Nashik,Taxi,1820,27 Hours,31000
+
+Kochi,Nashik,Train,1360,25 Hours,2000
+Kochi,Nashik,Bus,1360,27 Hours,2900
+Kochi,Nashik,Car,1360,21 Hours,13200
+Kochi,Nashik,Taxi,1360,21 Hours,23500
+
+Visakhapatnam,Nashik,Train,1250,22 Hours,1850
+Visakhapatnam,Nashik,Bus,1250,24 Hours,2600
+Visakhapatnam,Nashik,Car,1250,19 Hours,12000
+Visakhapatnam,Nashik,Taxi,1250,19 Hours,21500
+
+Mysuru,Nashik,Train,1120,20 Hours,1650
+Mysuru,Nashik,Bus,1120,22 Hours,2400
+Mysuru,Nashik,Car,1120,17 Hours,10800
+Mysuru,Nashik,Taxi,1120,17 Hours,19500
+
+Srinagar,Nashik,Train,2200,38 Hours,3200
+Srinagar,Nashik,Bus,2200,40 Hours,4700
+Srinagar,Nashik,Car,2200,33 Hours,22000
+Srinagar,Nashik,Taxi,2200,33 Hours,39000
+
+Kochi,Nashik,Train,1360,25 Hours,2000
+Kochi,Nashik,Bus,1360,27 Hours,2900
+Kochi,Nashik,Car,1360,21 Hours,13200
+Kochi,Nashik,Taxi,1360,21 Hours,23500
+
+Coimbatore,Nashik,Train,1250,23 Hours,1800
+Coimbatore,Nashik,Bus,1250,25 Hours,2700
+Coimbatore,Nashik,Car,1250,20 Hours,12500
+Coimbatore,Nashik,Taxi,1250,20 Hours,23000
+
+Amritsar,Nashik,Train,1650,28 Hours,2400
+Amritsar,Nashik,Bus,1650,30 Hours,3500
+Amritsar,Nashik,Car,1650,25 Hours,16000
+Amritsar,Nashik,Taxi,1650,25 Hours,29000
+
+Dehradun,Nashik,Train,1500,26 Hours,2200
+Dehradun,Nashik,Bus,1500,28 Hours,3200
+Dehradun,Nashik,Car,1500,22 Hours,14500
+Dehradun,Nashik,Taxi,1500,22 Hours,26000
+
+Gwalior,Nashik,Train,900,15 Hours,1300
+Gwalior,Nashik,Bus,900,17 Hours,2000
+Gwalior,Nashik,Car,900,13 Hours,8500
+Gwalior,Nashik,Taxi,900,13 Hours,15000
+
+Jodhpur,Nashik,Train,900,16 Hours,1400
+Jodhpur,Nashik,Bus,900,18 Hours,2200
+Jodhpur,Nashik,Car,900,14 Hours,9000
+Jodhpur,Nashik,Taxi,900,14 Hours,16000
+
+Kota,Nashik,Train,750,12 Hours,1000
+Kota,Nashik,Bus,750,14 Hours,1600
+Kota,Nashik,Car,750,11 Hours,7000
+Kota,Nashik,Taxi,750,11 Hours,13000
+
+Rajkot,Nashik,Train,650,11 Hours,900
+Rajkot,Nashik,Bus,650,13 Hours,1400
+Rajkot,Nashik,Car,650,10 Hours,6000
+Rajkot,Nashik,Taxi,650,10 Hours,11000
+
+Mumbai,Prayagraj,Train,1415,21 Hours,1950
+Mumbai,Prayagraj,Bus,1415,25 Hours,2800
+Mumbai,Prayagraj,Car,1415,22 Hours,13500
+Mumbai,Prayagraj,Taxi,1415,22 Hours,24500
+
+Pune,Prayagraj,Train,1350,24 Hours,1900
+Pune,Prayagraj,Bus,1350,26 Hours,2900
+Pune,Prayagraj,Car,1350,21 Hours,13000
+Pune,Prayagraj,Taxi,1350,21 Hours,24000
+
+Nagpur,Prayagraj,Train,850,15 Hours,1200
+Nagpur,Prayagraj,Bus,850,17 Hours,1800
+Nagpur,Prayagraj,Car,850,13 Hours,8000
+Nagpur,Prayagraj,Taxi,850,13 Hours,15000
+
+Nashik,Prayagraj,Train,1180,20 Hours,1700
+Nashik,Prayagraj,Bus,1180,22 Hours,2400
+Nashik,Prayagraj,Car,1180,18 Hours,11000
+Nashik,Prayagraj,Taxi,1180,18 Hours,20000
+
+Delhi,Prayagraj,Train,635,8 Hours 45 Minutes,650
+Delhi,Prayagraj,Bus,635,11 Hours,1200
+Delhi,Prayagraj,Car,635,9 Hours,6200
+Delhi,Prayagraj,Taxi,635,9 Hours,11000
+
+Lucknow,Prayagraj,Train,200,3 Hours,250
+Lucknow,Prayagraj,Bus,200,4 Hours,400
+Lucknow,Prayagraj,Car,200,3 Hours,1800
+Lucknow,Prayagraj,Taxi,200,3 Hours,3500
+
+Kanpur,Prayagraj,Train,200,3 Hours 30 Minutes,250
+Kanpur,Prayagraj,Bus,200,4 Hours,450
+Kanpur,Prayagraj,Car,200,3 Hours 30 Minutes,1900
+Kanpur,Prayagraj,Taxi,200,3 Hours 30 Minutes,3600
+
+Varanasi,Prayagraj,Train,120,2 Hours,150
+Varanasi,Prayagraj,Bus,120,3 Hours,250
+Varanasi,Prayagraj,Car,120,2 Hours 30 Minutes,1100
+Varanasi,Prayagraj,Taxi,120,2 Hours 30 Minutes,2200
+
+Patna,Prayagraj,Train,350,7 Hours,500
+Patna,Prayagraj,Bus,350,8 Hours,700
+Patna,Prayagraj,Car,350,6 Hours,3000
+Patna,Prayagraj,Taxi,350,6 Hours,5500
+
+Bhopal,Prayagraj,Train,650,12 Hours,900
+Bhopal,Prayagraj,Bus,650,14 Hours,1300
+Bhopal,Prayagraj,Car,650,11 Hours,6500
+Bhopal,Prayagraj,Taxi,650,11 Hours,12000
+
+Ahmedabad,Prayagraj,Train,1050,18 Hours,1500
+Ahmedabad,Prayagraj,Bus,1050,20 Hours,2200
+Ahmedabad,Prayagraj,Car,1050,16 Hours,9500
+Ahmedabad,Prayagraj,Taxi,1050,16 Hours,17000
+
+Jaipur,Prayagraj,Train,850,14 Hours,1200
+Jaipur,Prayagraj,Bus,850,16 Hours,1800
+Jaipur,Prayagraj,Car,850,13 Hours,8000
+Jaipur,Prayagraj,Taxi,850,13 Hours,15000
+
+Indore,Prayagraj,Train,700,13 Hours,1000
+Indore,Prayagraj,Bus,700,15 Hours,1600
+Indore,Prayagraj,Car,700,12 Hours,7000
+Indore,Prayagraj,Taxi,700,12 Hours,13000
+
+Hyderabad,Prayagraj,Train,1080,18 Hours,1600
+Hyderabad,Prayagraj,Bus,1080,20 Hours,2400
+Hyderabad,Prayagraj,Car,1080,16 Hours,10200
+Hyderabad,Prayagraj,Taxi,1080,16 Hours,18500
+
+Bengaluru,Prayagraj,Train,1600,30 Hours,2200
+Bengaluru,Prayagraj,Bus,1600,34 Hours,3500
+Bengaluru,Prayagraj,Car,1600,26 Hours,15000
+Bengaluru,Prayagraj,Taxi,1600,26 Hours,27000
+
+Chennai,Prayagraj,Train,1550,28 Hours,2100
+Chennai,Prayagraj,Bus,1550,32 Hours,3300
+Chennai,Prayagraj,Car,1550,25 Hours,14500
+Chennai,Prayagraj,Taxi,1550,25 Hours,26000
+
+Kolkata,Prayagraj,Train,800,14 Hours,1100
+Kolkata,Prayagraj,Bus,800,16 Hours,1800
+Kolkata,Prayagraj,Car,800,13 Hours,7500
+Kolkata,Prayagraj,Taxi,800,13 Hours,14000
+
+Ranchi,Prayagraj,Train,600,11 Hours,850
+Ranchi,Prayagraj,Bus,600,13 Hours,1400
+Ranchi,Prayagraj,Car,600,10 Hours,6000
+Ranchi,Prayagraj,Taxi,600,10 Hours,11000
+
+Raipur,Prayagraj,Train,700,13 Hours,1000
+Raipur,Prayagraj,Bus,700,15 Hours,1600
+Raipur,Prayagraj,Car,700,12 Hours,7200
+Raipur,Prayagraj,Taxi,700,12 Hours,13000
+
+Chandigarh,Prayagraj,Train,1050,18 Hours,1500
+Chandigarh,Prayagraj,Bus,1050,21 Hours,2300
+Chandigarh,Prayagraj,Car,1050,17 Hours,10000
+Chandigarh,Prayagraj,Taxi,1050,17 Hours,18000
+
+Haridwar,Prayagraj,Train,1050,18 Hours,1500
+Haridwar,Prayagraj,Bus,1050,21 Hours,2300
+Haridwar,Prayagraj,Car,1050,17 Hours,10000
+Haridwar,Prayagraj,Taxi,1050,17 Hours,18000
+
+Ujjain,Prayagraj,Train,900,16 Hours,1300
+Ujjain,Prayagraj,Bus,900,18 Hours,2000
+Ujjain,Prayagraj,Car,900,14 Hours,8500
+Ujjain,Prayagraj,Taxi,900,14 Hours,15000
+
+Surat,Prayagraj,Train,1250,22 Hours,1700
+Surat,Prayagraj,Bus,1250,24 Hours,2600
+Surat,Prayagraj,Car,1250,20 Hours,12000
+Surat,Prayagraj,Taxi,1250,20 Hours,22000
+
+Vadodara,Prayagraj,Train,1100,20 Hours,1600
+Vadodara,Prayagraj,Bus,1100,22 Hours,2400
+Vadodara,Prayagraj,Car,1100,18 Hours,10500
+Vadodara,Prayagraj,Taxi,1100,18 Hours,19000
+
+Goa,Prayagraj,Train,1600,30 Hours,2300
+Goa,Prayagraj,Bus,1600,34 Hours,3500
+Goa,Prayagraj,Car,1600,27 Hours,15000
+Goa,Prayagraj,Taxi,1600,27 Hours,27000
+
+Mysuru,Prayagraj,Train,1700,32 Hours,2400
+Mysuru,Prayagraj,Bus,1700,36 Hours,3800
+Mysuru,Prayagraj,Car,1700,28 Hours,16000
+Mysuru,Prayagraj,Taxi,1700,28 Hours,29000
+
+Kochi,Prayagraj,Train,2100,38 Hours,2900
+Kochi,Prayagraj,Bus,2100,42 Hours,4500
+Kochi,Prayagraj,Car,2100,34 Hours,20000
+Kochi,Prayagraj,Taxi,2100,34 Hours,36000
+
+Visakhapatnam,Prayagraj,Train,1200,22 Hours,1700
+Visakhapatnam,Prayagraj,Bus,1200,25 Hours,2800
+Visakhapatnam,Prayagraj,Car,1200,20 Hours,11500
+Visakhapatnam,Prayagraj,Taxi,1200,20 Hours,21000
+
+Bhubaneswar,Prayagraj,Train,1100,20 Hours,1600
+Bhubaneswar,Prayagraj,Bus,1100,23 Hours,2600
+Bhubaneswar,Prayagraj,Car,1100,19 Hours,10500
+Bhubaneswar,Prayagraj,Taxi,1100,19 Hours,19000
+
+Amritsar,Prayagraj,Train,1200,21 Hours,1700
+Amritsar,Prayagraj,Bus,1200,24 Hours,2700
+Amritsar,Prayagraj,Car,1200,20 Hours,11500
+Amritsar,Prayagraj,Taxi,1200,20 Hours,21000
+
+Jammu,Prayagraj,Train,1500,28 Hours,2200
+Jammu,Prayagraj,Bus,1500,32 Hours,3500
+Jammu,Prayagraj,Car,1500,26 Hours,16000
+Jammu,Prayagraj,Taxi,1500,26 Hours,29000
+
+Srinagar,Prayagraj,Train,1900,35 Hours,2800
+Srinagar,Prayagraj,Bus,1900,40 Hours,4500
+Srinagar,Prayagraj,Car,1900,32 Hours,21000
+Srinagar,Prayagraj,Taxi,1900,32 Hours,38000
+
+Dehradun,Prayagraj,Train,950,17 Hours,1400
+Dehradun,Prayagraj,Bus,950,20 Hours,2200
+Dehradun,Prayagraj,Car,950,15 Hours,9000
+Dehradun,Prayagraj,Taxi,950,15 Hours,16000
+
+Gwalior,Prayagraj,Train,450,8 Hours,600
+Gwalior,Prayagraj,Bus,450,10 Hours,900
+Gwalior,Prayagraj,Car,450,7 Hours,4000
+Gwalior,Prayagraj,Taxi,450,7 Hours,7500
+
+Jodhpur,Prayagraj,Train,1100,20 Hours,1600
+Jodhpur,Prayagraj,Bus,1100,22 Hours,2400
+Jodhpur,Prayagraj,Car,1100,18 Hours,11000
+Jodhpur,Prayagraj,Taxi,1100,18 Hours,20000
+
+Kota,Prayagraj,Train,650,11 Hours,900
+Kota,Prayagraj,Bus,650,13 Hours,1400
+Kota,Prayagraj,Car,650,10 Hours,6000
+Kota,Prayagraj,Taxi,650,10 Hours,11000
+
+Rajkot,Prayagraj,Train,1300,23 Hours,1800
+Rajkot,Prayagraj,Bus,1300,26 Hours,2800
+Rajkot,Prayagraj,Car,1300,21 Hours,12500
+Rajkot,Prayagraj,Taxi,1300,21 Hours,23000
+
+Coimbatore,Prayagraj,Train,1800,34 Hours,2500
+Coimbatore,Prayagraj,Bus,1800,38 Hours,4200
+Coimbatore,Prayagraj,Car,1800,30 Hours,17000
+Coimbatore,Prayagraj,Taxi,1800,30 Hours,31000
+
+Madurai,Prayagraj,Train,2000,38 Hours,2800
+Madurai,Prayagraj,Bus,2000,42 Hours,4500
+Madurai,Prayagraj,Car,2000,34 Hours,19000
+Madurai,Prayagraj,Taxi,2000,34 Hours,35000
+
+Bengaluru,Prayagraj,Train,1600,30 Hours,2200
+Bengaluru,Prayagraj,Bus,1600,34 Hours,3500
+Bengaluru,Prayagraj,Car,1600,26 Hours,15000
+Bengaluru,Prayagraj,Taxi,1600,26 Hours,27000
+
+Ahmednagar,Prayagraj,Train,1250,22 Hours,1800
+Ahmednagar,Prayagraj,Bus,1250,24 Hours,2600
+Ahmednagar,Prayagraj,Car,1250,20 Hours,12000
+Ahmednagar,Prayagraj,Taxi,1250,20 Hours,22000
+
+Jalgaon,Prayagraj,Train,1350,24 Hours,1900
+Jalgaon,Prayagraj,Bus,1350,27 Hours,2900
+Jalgaon,Prayagraj,Car,1350,22 Hours,13000
+Jalgaon,Prayagraj,Taxi,1350,22 Hours,24000
+
+Dhule,Prayagraj,Train,1300,23 Hours,1800
+Dhule,Prayagraj,Bus,1300,25 Hours,2800
+Dhule,Prayagraj,Car,1300,21 Hours,12500
+Dhule,Prayagraj,Taxi,1300,21 Hours,23000
+
+Malegaon,Prayagraj,Train,1200,21 Hours,1700
+Malegaon,Prayagraj,Bus,1200,23 Hours,2500
+Malegaon,Prayagraj,Car,1200,19 Hours,11500
+Malegaon,Prayagraj,Taxi,1200,19 Hours,21000
+
+Manmad,Prayagraj,Train,1150,20 Hours,1650
+Manmad,Prayagraj,Bus,1150,22 Hours,2400
+Manmad,Prayagraj,Car,1150,18 Hours,11000
+Manmad,Prayagraj,Taxi,1150,18 Hours,20000
+
+Surat,Prayagraj,Train,1250,22 Hours,1700
+Surat,Prayagraj,Bus,1250,24 Hours,2600
+Surat,Prayagraj,Car,1250,20 Hours,12000
+Surat,Prayagraj,Taxi,1250,20 Hours,22000
+
+Vadodara,Prayagraj,Train,1150,21 Hours,1650
+Vadodara,Prayagraj,Bus,1150,23 Hours,2500
+Vadodara,Prayagraj,Car,1150,19 Hours,11000
+Vadodara,Prayagraj,Taxi,1150,19 Hours,20000
+
+Mangalore,Prayagraj,Train,1800,34 Hours,2500
+Mangalore,Prayagraj,Bus,1800,38 Hours,4200
+Mangalore,Prayagraj,Car,1800,30 Hours,17000
+Mangalore,Prayagraj,Taxi,1800,30 Hours,31000
+
+Navi Mumbai,Prayagraj,Train,1400,22 Hours,1900
+Navi Mumbai,Prayagraj,Bus,1400,26 Hours,2900
+Navi Mumbai,Prayagraj,Car,1400,22 Hours,13500
+Navi Mumbai,Prayagraj,Taxi,1400,22 Hours,24500
+
+Thane,Prayagraj,Train,1400,22 Hours,1900
+Thane,Prayagraj,Bus,1400,26 Hours,2900
+Thane,Prayagraj,Car,1400,22 Hours,13500
+Thane,Prayagraj,Taxi,1400,22 Hours,24500
+
+Mumbai,Haridwar,Train,1630,25 Hours,2200
+Mumbai,Haridwar,Bus,1630,28 Hours,3200
+Mumbai,Haridwar,Car,1630,24 Hours,15500
+Mumbai,Haridwar,Taxi,1630,24 Hours,28000
+
+Pune,Haridwar,Train,1700,30 Hours,2400
+Pune,Haridwar,Bus,1700,34 Hours,3600
+Pune,Haridwar,Car,1700,27 Hours,16000
+Pune,Haridwar,Taxi,1700,27 Hours,29000
+
+Nagpur,Haridwar,Train,1200,22 Hours,1700
+Nagpur,Haridwar,Bus,1200,25 Hours,2800
+Nagpur,Haridwar,Car,1200,19 Hours,12000
+Nagpur,Haridwar,Taxi,1200,19 Hours,22000
+
+Nashik,Haridwar,Train,1280,22 Hours,1800
+Nashik,Haridwar,Bus,1280,24 Hours,2500
+Nashik,Haridwar,Car,1280,19 Hours,11800
+Nashik,Haridwar,Taxi,1280,19 Hours,21000
+
+Delhi,Haridwar,Train,220,4 Hours 30 Minutes,250
+Delhi,Haridwar,Bus,220,5 Hours,500
+Delhi,Haridwar,Car,220,4 Hours,2200
+Delhi,Haridwar,Taxi,220,4 Hours,4500
+
+Jaipur,Haridwar,Train,510,8 Hours,700
+Jaipur,Haridwar,Bus,510,10 Hours,1000
+Jaipur,Haridwar,Car,510,8 Hours,5000
+Jaipur,Haridwar,Taxi,510,8 Hours,9000
+
+Ahmedabad,Haridwar,Train,1050,18 Hours,1500
+Ahmedabad,Haridwar,Bus,1050,22 Hours,2400
+Ahmedabad,Haridwar,Car,1050,17 Hours,10000
+Ahmedabad,Haridwar,Taxi,1050,17 Hours,18000
+
+Lucknow,Haridwar,Train,750,12 Hours,1100
+Lucknow,Haridwar,Bus,750,15 Hours,1600
+Lucknow,Haridwar,Car,750,11 Hours,7000
+Lucknow,Haridwar,Taxi,750,11 Hours,13000
+
+Kanpur,Haridwar,Train,700,12 Hours,1000
+Kanpur,Haridwar,Bus,700,14 Hours,1500
+Kanpur,Haridwar,Car,700,11 Hours,6500
+Kanpur,Haridwar,Taxi,700,11 Hours,12000
+
+Chandigarh,Haridwar,Train,200,4 Hours,250
+Chandigarh,Haridwar,Bus,200,5 Hours,450
+Chandigarh,Haridwar,Car,200,4 Hours,2000
+Chandigarh,Haridwar,Taxi,200,4 Hours,4000
+
+Indore,Haridwar,Train,1050,18 Hours,1500
+Indore,Haridwar,Bus,1050,21 Hours,2300
+Indore,Haridwar,Car,1050,17 Hours,10000
+Indore,Haridwar,Taxi,1050,17 Hours,18000
+
+Bhopal,Haridwar,Train,900,16 Hours,1300
+Bhopal,Haridwar,Bus,900,19 Hours,2100
+Bhopal,Haridwar,Car,900,14 Hours,8500
+Bhopal,Haridwar,Taxi,900,14 Hours,16000
+
+Ujjain,Haridwar,Train,1100,19 Hours,1600
+Ujjain,Haridwar,Bus,1100,22 Hours,2400
+Ujjain,Haridwar,Car,1100,17 Hours,10500
+Ujjain,Haridwar,Taxi,1100,17 Hours,19000
+
+Surat,Haridwar,Train,1350,24 Hours,1900
+Surat,Haridwar,Bus,1350,27 Hours,3000
+Surat,Haridwar,Car,1350,22 Hours,13000
+Surat,Haridwar,Taxi,1350,22 Hours,24000
+
+Vadodara,Haridwar,Train,1250,22 Hours,1800
+Vadodara,Haridwar,Bus,1250,25 Hours,2800
+Vadodara,Haridwar,Car,1250,20 Hours,12000
+Vadodara,Haridwar,Taxi,1250,20 Hours,22000
+
+Hyderabad,Haridwar,Train,1600,30 Hours,2300
+Hyderabad,Haridwar,Bus,1600,34 Hours,3600
+Hyderabad,Haridwar,Car,1600,27 Hours,16000
+Hyderabad,Haridwar,Taxi,1600,27 Hours,29000
+
+Bengaluru,Haridwar,Train,2200,40 Hours,3000
+Bengaluru,Haridwar,Bus,2200,45 Hours,5000
+Bengaluru,Haridwar,Car,2200,34 Hours,21000
+Bengaluru,Haridwar,Taxi,2200,34 Hours,38000
+
+Chennai,Haridwar,Train,2400,45 Hours,3300
+Chennai,Haridwar,Bus,2400,50 Hours,5500
+Chennai,Haridwar,Car,2400,38 Hours,23000
+Chennai,Haridwar,Taxi,2400,38 Hours,42000
+
+Kolkata,Haridwar,Train,1500,28 Hours,2100
+Kolkata,Haridwar,Bus,1500,32 Hours,3500
+Kolkata,Haridwar,Car,1500,25 Hours,15000
+Kolkata,Haridwar,Taxi,1500,25 Hours,28000
+
+Patna,Haridwar,Train,1100,20 Hours,1600
+Patna,Haridwar,Bus,1100,23 Hours,2500
+Patna,Haridwar,Car,1100,18 Hours,11000
+Patna,Haridwar,Taxi,1100,18 Hours,20000  
+
+Raipur,Haridwar,Train,1050,19 Hours,1500
+Raipur,Haridwar,Bus,1050,22 Hours,2400
+Raipur,Haridwar,Car,1050,17 Hours,9800
+Raipur,Haridwar,Taxi,1050,17 Hours,18000
+
+Ranchi,Haridwar,Train,1250,22 Hours,1800
+Ranchi,Haridwar,Bus,1250,25 Hours,2800
+Ranchi,Haridwar,Car,1250,20 Hours,11800
+Ranchi,Haridwar,Taxi,1250,20 Hours,21500
+
+Bhubaneswar,Haridwar,Train,1600,29 Hours,2300
+Bhubaneswar,Haridwar,Bus,1600,33 Hours,3500
+Bhubaneswar,Haridwar,Car,1600,26 Hours,15500
+Bhubaneswar,Haridwar,Taxi,1600,26 Hours,28500
+
+Goa,Haridwar,Train,1850,34 Hours,2600
+Goa,Haridwar,Bus,1850,38 Hours,4200
+Goa,Haridwar,Car,1850,30 Hours,17500
+Goa,Haridwar,Taxi,1850,30 Hours,32000
+
+Kochi,Haridwar,Train,2600,46 Hours,3600
+Kochi,Haridwar,Bus,2600,52 Hours,6200
+Kochi,Haridwar,Car,2600,40 Hours,25000
+Kochi,Haridwar,Taxi,2600,40 Hours,46000
+
+Mysuru,Haridwar,Train,2300,41 Hours,3200
+Mysuru,Haridwar,Bus,2300,46 Hours,5400
+Mysuru,Haridwar,Car,2300,36 Hours,22000
+Mysuru,Haridwar,Taxi,2300,36 Hours,40000
+
+Visakhapatnam,Haridwar,Train,1800,32 Hours,2600
+Visakhapatnam,Haridwar,Bus,1800,36 Hours,3900
+Visakhapatnam,Haridwar,Car,1800,29 Hours,17500
+Visakhapatnam,Haridwar,Taxi,1800,29 Hours,32000
+
+Amritsar,Haridwar,Train,380,6 Hours,450
+Amritsar,Haridwar,Bus,380,8 Hours,800
+Amritsar,Haridwar,Car,380,6 Hours,3600
+Amritsar,Haridwar,Taxi,380,6 Hours,7000
+
+Dehradun,Haridwar,Train,55,1 Hour,80
+Dehradun,Haridwar,Bus,55,1 Hour 30 Minutes,120
+Dehradun,Haridwar,Car,55,1 Hour,600
+Dehradun,Haridwar,Taxi,55,1 Hour,1200
+
+Jammu,Haridwar,Train,500,9 Hours,700
+Jammu,Haridwar,Bus,500,11 Hours,1200
+Jammu,Haridwar,Car,500,8 Hours,4800
+Jammu,Haridwar,Taxi,500,8 Hours,9000
+
+Srinagar,Haridwar,Train,620,11 Hours,850
+Srinagar,Haridwar,Bus,620,13 Hours,1400
+Srinagar,Haridwar,Car,620,10 Hours,6000
+Srinagar,Haridwar,Taxi,620,10 Hours,11000
+
+Ahmednagar,Haridwar,Train,1350,24 Hours,1900
+Ahmednagar,Haridwar,Bus,1350,27 Hours,3000
+Ahmednagar,Haridwar,Car,1350,22 Hours,13000
+Ahmednagar,Haridwar,Taxi,1350,22 Hours,24000
+
+Jalgaon,Haridwar,Train,1450,26 Hours,2000
+Jalgaon,Haridwar,Bus,1450,29 Hours,3200
+Jalgaon,Haridwar,Car,1450,23 Hours,14000
+Jalgaon,Haridwar,Taxi,1450,23 Hours,25500
+
+Dhule,Haridwar,Train,1400,25 Hours,1950
+Dhule,Haridwar,Bus,1400,28 Hours,3100
+Dhule,Haridwar,Car,1400,22 Hours,13500
+Dhule,Haridwar,Taxi,1400,22 Hours,24500
+
+Malegaon,Haridwar,Train,1320,23 Hours,1850
+Malegaon,Haridwar,Bus,1320,26 Hours,2900
+Malegaon,Haridwar,Car,1320,21 Hours,12600
+Malegaon,Haridwar,Taxi,1320,21 Hours,23000
+
+Manmad,Haridwar,Train,1300,23 Hours,1800
+Manmad,Haridwar,Bus,1300,25 Hours,2800
+Manmad,Haridwar,Car,1300,21 Hours,12400
+Manmad,Haridwar,Taxi,1300,21 Hours,22500
+
+Thane,Haridwar,Train,1620,25 Hours,2200
+Thane,Haridwar,Bus,1620,28 Hours,3200
+Thane,Haridwar,Car,1620,24 Hours,15500
+Thane,Haridwar,Taxi,1620,24 Hours,28000
+
+Navi Mumbai,Haridwar,Train,1635,25 Hours 30 Minutes,2250
+Navi Mumbai,Haridwar,Bus,1635,29 Hours,3250
+Navi Mumbai,Haridwar,Car,1635,24 Hours,15600
+Navi Mumbai,Haridwar,Taxi,1635,24 Hours,28200
+
+Gwalior,Haridwar,Train,430,7 Hours,600
+Gwalior,Haridwar,Bus,430,9 Hours,900
+Gwalior,Haridwar,Car,430,6 Hours 30 Minutes,4200
+Gwalior,Haridwar,Taxi,430,6 Hours 30 Minutes,7800
+
+Kota,Haridwar,Train,650,11 Hours,900
+Kota,Haridwar,Bus,650,13 Hours,1400
+Kota,Haridwar,Car,650,10 Hours,6200
+Kota,Haridwar,Taxi,650,10 Hours,11500
+
+Jodhpur,Haridwar,Train,780,13 Hours,1100
+Jodhpur,Haridwar,Bus,780,15 Hours,1700
+Jodhpur,Haridwar,Car,780,12 Hours,7400
+Jodhpur,Haridwar,Taxi,780,12 Hours,13500
+
+Rajkot,Haridwar,Train,1250,22 Hours,1750
+Rajkot,Haridwar,Bus,1250,25 Hours,2700
+Rajkot,Haridwar,Car,1250,20 Hours,12000
+Rajkot,Haridwar,Taxi,1250,20 Hours,22000
+
+Coimbatore,Haridwar,Train,2450,44 Hours,3400
+Coimbatore,Haridwar,Bus,2450,49 Hours,5800
+Coimbatore,Haridwar,Car,2450,38 Hours,23500
+Coimbatore,Haridwar,Taxi,2450,38 Hours,43000
+
+Madurai,Haridwar,Train,2700,48 Hours,3800
+Madurai,Haridwar,Bus,2700,54 Hours,6500
+Madurai,Haridwar,Car,2700,42 Hours,26000
+Madurai,Haridwar,Taxi,2700,42 Hours,47000
+
+Mangalore,Haridwar,Train,2350,42 Hours,3300
+Mangalore,Haridwar,Bus,2350,47 Hours,5600
+Mangalore,Haridwar,Car,2350,37 Hours,22500
+Mangalore,Haridwar,Taxi,2350,37 Hours,41000
+
+Agra,Haridwar,Train,380,6 Hours,500
+Agra,Haridwar,Bus,380,7 Hours,800
+Agra,Haridwar,Car,380,5 Hours 30 Minutes,3600
+Agra,Haridwar,Taxi,380,5 Hours 30 Minutes,7000
+
+Meerut,Haridwar,Train,165,2 Hours 30 Minutes,180
+Meerut,Haridwar,Bus,165,3 Hours,300
+Meerut,Haridwar,Car,165,2 Hours 30 Minutes,1600
+Meerut,Haridwar,Taxi,165,2 Hours 30 Minutes,3200
+
+Noida,Haridwar,Train,240,4 Hours,300
+Noida,Haridwar,Bus,240,5 Hours,550
+Noida,Haridwar,Car,240,4 Hours,2400
+Noida,Haridwar,Taxi,240,4 Hours,4700
+
+Ghaziabad,Haridwar,Train,230,4 Hours,280
+Ghaziabad,Haridwar,Bus,230,5 Hours,520
+Ghaziabad,Haridwar,Car,230,4 Hours,2300
+Ghaziabad,Haridwar,Taxi,230,4 Hours,4600
+
+Faridabad,Haridwar,Train,260,4 Hours 30 Minutes,320
+Faridabad,Haridwar,Bus,260,5 Hours 30 Minutes,600
+Faridabad,Haridwar,Car,260,4 Hours 30 Minutes,2600
+Faridabad,Haridwar,Taxi,260,4 Hours 30 Minutes,5000
+
+
+Mumbai,Ujjain,Train,655,10 Hours,850
+Mumbai,Ujjain,Bus,655,12 Hours,1200
+Mumbai,Ujjain,Car,655,9 Hours,6200
+Mumbai,Ujjain,Taxi,655,9 Hours,11500
+
+Pune,Ujjain,Train,560,9 Hours,750
+Pune,Ujjain,Bus,560,10 Hours,1100
+Pune,Ujjain,Car,560,8 Hours,5200
+Pune,Ujjain,Taxi,560,8 Hours,9500
+
+Nagpur,Ujjain,Train,500,9 Hours,700
+Nagpur,Ujjain,Bus,500,10 Hours,1000
+Nagpur,Ujjain,Car,500,8 Hours,4800
+Nagpur,Ujjain,Taxi,500,8 Hours,9000
+
+Nashik,Ujjain,Train,500,9 Hours,800
+Nashik,Ujjain,Bus,500,10 Hours,1200
+Nashik,Ujjain,Car,500,8 Hours,5400
+Nashik,Ujjain,Taxi,500,8 Hours,9500
+
+Delhi,Ujjain,Train,780,12 Hours,1100
+Delhi,Ujjain,Bus,780,14 Hours,1700
+Delhi,Ujjain,Car,780,11 Hours,7600
+Delhi,Ujjain,Taxi,780,11 Hours,13500
+
+Ahmedabad,Ujjain,Train,400,7 Hours,600
+Ahmedabad,Ujjain,Bus,400,8 Hours,900
+Ahmedabad,Ujjain,Car,400,6 Hours,3800
+Ahmedabad,Ujjain,Taxi,400,6 Hours,7200
+
+Indore,Ujjain,Train,55,45 Minutes,80
+Indore,Ujjain,Bus,55,1 Hour 15 Minutes,120
+Indore,Ujjain,Car,55,50 Minutes,500
+Indore,Ujjain,Taxi,55,50 Minutes,1200
+
+Bhopal,Ujjain,Train,190,3 Hours 30 Minutes,250
+Bhopal,Ujjain,Bus,190,4 Hours,450
+Bhopal,Ujjain,Car,190,3 Hours,1800
+Bhopal,Ujjain,Taxi,190,3 Hours,3500
+
+Jaipur,Ujjain,Train,500,8 Hours,700
+Jaipur,Ujjain,Bus,500,10 Hours,1100
+Jaipur,Ujjain,Car,500,8 Hours,5000
+Jaipur,Ujjain,Taxi,500,8 Hours,9000
+
+Surat,Ujjain,Train,450,8 Hours,650
+Surat,Ujjain,Bus,450,9 Hours,1000
+Surat,Ujjain,Car,450,7 Hours,4200
+Surat,Ujjain,Taxi,450,7 Hours,7800
+
+
+Vadodara,Ujjain,Train,300,5 Hours 30 Minutes,500
+Vadodara,Ujjain,Bus,300,6 Hours 30 Minutes,700
+Vadodara,Ujjain,Car,300,5 Hours,2800
+Vadodara,Ujjain,Taxi,300,5 Hours,5500
+
+Rajkot,Ujjain,Train,550,10 Hours,850
+Rajkot,Ujjain,Bus,550,11 Hours,1200
+Rajkot,Ujjain,Car,550,9 Hours,5200
+Rajkot,Ujjain,Taxi,550,9 Hours,9800
+
+Hyderabad,Ujjain,Train,850,15 Hours,1300
+Hyderabad,Ujjain,Bus,850,17 Hours,1800
+Hyderabad,Ujjain,Car,850,13 Hours,8200
+Hyderabad,Ujjain,Taxi,850,13 Hours,15000
+
+Bengaluru,Ujjain,Train,1400,25 Hours,2000
+Bengaluru,Ujjain,Bus,1400,28 Hours,3000
+Bengaluru,Ujjain,Car,1400,22 Hours,13500
+Bengaluru,Ujjain,Taxi,1400,22 Hours,24500
+
+Chennai,Ujjain,Train,1650,30 Hours,2300
+Chennai,Ujjain,Bus,1650,34 Hours,3500
+Chennai,Ujjain,Car,1650,26 Hours,16000
+Chennai,Ujjain,Taxi,1650,26 Hours,29000
+
+Kolkata,Ujjain,Train,1450,26 Hours,2100
+Kolkata,Ujjain,Bus,1450,29 Hours,3200
+Kolkata,Ujjain,Car,1450,23 Hours,14000
+Kolkata,Ujjain,Taxi,1450,23 Hours,25500
+
+Patna,Ujjain,Train,1100,20 Hours,1700
+Patna,Ujjain,Bus,1100,22 Hours,2400
+Patna,Ujjain,Car,1100,18 Hours,10800
+Patna,Ujjain,Taxi,1100,18 Hours,19500
+
+Lucknow,Ujjain,Train,850,15 Hours,1300
+Lucknow,Ujjain,Bus,850,17 Hours,1800
+Lucknow,Ujjain,Car,850,13 Hours,8200
+Lucknow,Ujjain,Taxi,850,13 Hours,15000
+
+Kanpur,Ujjain,Train,800,14 Hours,1200
+Kanpur,Ujjain,Bus,800,16 Hours,1700
+Kanpur,Ujjain,Car,800,12 Hours,7600
+Kanpur,Ujjain,Taxi,800,12 Hours,14000
+
+Varanasi,Ujjain,Train,1050,19 Hours,1600
+Varanasi,Ujjain,Bus,1050,21 Hours,2200
+Varanasi,Ujjain,Car,1050,17 Hours,10000
+Varanasi,Ujjain,Taxi,1050,17 Hours,18000
+
+
+Haridwar,Ujjain,Train,1100,19 Hours,1600
+Haridwar,Ujjain,Bus,1100,22 Hours,2400
+Haridwar,Ujjain,Car,1100,17 Hours,10500
+Haridwar,Ujjain,Taxi,1100,17 Hours,19000
+
+Prayagraj,Ujjain,Train,900,16 Hours,1300
+Prayagraj,Ujjain,Bus,900,18 Hours,2000
+Prayagraj,Ujjain,Car,900,14 Hours,8500
+Prayagraj,Ujjain,Taxi,900,14 Hours,15000
+
+Raipur,Ujjain,Train,850,15 Hours,1250
+Raipur,Ujjain,Bus,850,17 Hours,1800
+Raipur,Ujjain,Car,850,13 Hours,8000
+Raipur,Ujjain,Taxi,850,13 Hours,14500
+
+Ranchi,Ujjain,Train,1150,21 Hours,1700
+Ranchi,Ujjain,Bus,1150,24 Hours,2600
+Ranchi,Ujjain,Car,1150,18 Hours,11200
+Ranchi,Ujjain,Taxi,1150,18 Hours,20000
+
+Bhubaneswar,Ujjain,Train,1350,24 Hours,2000
+Bhubaneswar,Ujjain,Bus,1350,27 Hours,3000
+Bhubaneswar,Ujjain,Car,1350,21 Hours,13000
+Bhubaneswar,Ujjain,Taxi,1350,21 Hours,23500
+
+Goa,Ujjain,Train,980,17 Hours,1450
+Goa,Ujjain,Bus,980,19 Hours,2100
+Goa,Ujjain,Car,980,15 Hours,9400
+Goa,Ujjain,Taxi,980,15 Hours,17000
+
+Kochi,Ujjain,Train,1750,32 Hours,2500
+Kochi,Ujjain,Bus,1750,36 Hours,3900
+Kochi,Ujjain,Car,1750,28 Hours,17000
+Kochi,Ujjain,Taxi,1750,28 Hours,30500
+
+Mysuru,Ujjain,Train,1450,26 Hours,2100
+Mysuru,Ujjain,Bus,1450,29 Hours,3200
+Mysuru,Ujjain,Car,1450,23 Hours,14000
+Mysuru,Ujjain,Taxi,1450,23 Hours,25500
+
+Visakhapatnam,Ujjain,Train,1250,22 Hours,1850
+Visakhapatnam,Ujjain,Bus,1250,25 Hours,2700
+Visakhapatnam,Ujjain,Car,1250,20 Hours,12000
+Visakhapatnam,Ujjain,Taxi,1250,20 Hours,22000
+
+Chandigarh,Ujjain,Train,950,16 Hours,1400
+Chandigarh,Ujjain,Bus,950,18 Hours,2000
+Chandigarh,Ujjain,Car,950,15 Hours,9000
+Chandigarh,Ujjain,Taxi,950,15 Hours,16500
+
+
+Jammu,Ujjain,Train,1250,22 Hours,1800
+Jammu,Ujjain,Bus,1250,25 Hours,2700
+Jammu,Ujjain,Car,1250,20 Hours,12000
+Jammu,Ujjain,Taxi,1250,20 Hours,22000
+
+Srinagar,Ujjain,Train,1600,29 Hours,2400
+Srinagar,Ujjain,Bus,1600,33 Hours,3600
+Srinagar,Ujjain,Car,1600,26 Hours,15500
+Srinagar,Ujjain,Taxi,1600,26 Hours,28500
+
+Dehradun,Ujjain,Train,950,17 Hours,1400
+Dehradun,Ujjain,Bus,950,19 Hours,2000
+Dehradun,Ujjain,Car,950,15 Hours,9000
+Dehradun,Ujjain,Taxi,950,15 Hours,16500
+
+Gwalior,Ujjain,Train,450,7 Hours,600
+Gwalior,Ujjain,Bus,450,8 Hours,900
+Gwalior,Ujjain,Car,450,6 Hours,4000
+Gwalior,Ujjain,Taxi,450,6 Hours,7500
+
+Jodhpur,Ujjain,Train,650,11 Hours,950
+Jodhpur,Ujjain,Bus,650,13 Hours,1400
+Jodhpur,Ujjain,Car,650,10 Hours,6200
+Jodhpur,Ujjain,Taxi,650,10 Hours,11500
+
+Kota,Ujjain,Train,320,5 Hours,450
+Kota,Ujjain,Bus,320,6 Hours,700
+Kota,Ujjain,Car,320,5 Hours,3000
+Kota,Ujjain,Taxi,320,5 Hours,5800
+
+Ahmednagar,Ujjain,Train,480,8 Hours,700
+Ahmednagar,Ujjain,Bus,480,9 Hours,1100
+Ahmednagar,Ujjain,Car,480,7 Hours,4600
+Ahmednagar,Ujjain,Taxi,480,7 Hours,8600
+
+Jalgaon,Ujjain,Train,350,6 Hours,500
+Jalgaon,Ujjain,Bus,350,7 Hours,800
+Jalgaon,Ujjain,Car,350,5 Hours 30 Minutes,3400
+Jalgaon,Ujjain,Taxi,350,5 Hours 30 Minutes,6500
+
+Dhule,Ujjain,Train,300,5 Hours 30 Minutes,450
+Dhule,Ujjain,Bus,300,6 Hours,700
+Dhule,Ujjain,Car,300,5 Hours,2900
+Dhule,Ujjain,Taxi,300,5 Hours,5600
+
+Malegaon,Ujjain,Train,260,4 Hours 30 Minutes,400
+Malegaon,Ujjain,Bus,260,5 Hours,600
+Malegaon,Ujjain,Car,260,4 Hours 30 Minutes,2500
+Malegaon,Ujjain,Taxi,260,4 Hours 30 Minutes,5000
+
+
+Manmad,Ujjain,Train,290,5 Hours,420
+Manmad,Ujjain,Bus,290,6 Hours,650
+Manmad,Ujjain,Car,290,5 Hours,2800
+Manmad,Ujjain,Taxi,290,5 Hours,5400
+
+Thane,Ujjain,Train,670,10 Hours 30 Minutes,900
+Thane,Ujjain,Bus,670,12 Hours,1300
+Thane,Ujjain,Car,670,9 Hours 30 Minutes,6400
+Thane,Ujjain,Taxi,670,9 Hours 30 Minutes,11800
+
+Navi Mumbai,Ujjain,Train,680,10 Hours 45 Minutes,920
+Navi Mumbai,Ujjain,Bus,680,12 Hours 15 Minutes,1350
+Navi Mumbai,Ujjain,Car,680,9 Hours 30 Minutes,6500
+Navi Mumbai,Ujjain,Taxi,680,9 Hours 30 Minutes,12000
+
+Agra,Ujjain,Train,620,10 Hours,900
+Agra,Ujjain,Bus,620,12 Hours,1400
+Agra,Ujjain,Car,620,9 Hours,6000
+Agra,Ujjain,Taxi,620,9 Hours,11200
+
+Meerut,Ujjain,Train,850,14 Hours,1250
+Meerut,Ujjain,Bus,850,16 Hours,1800
+Meerut,Ujjain,Car,850,13 Hours,8200
+Meerut,Ujjain,Taxi,850,13 Hours,15000
+
+Noida,Ujjain,Train,820,13 Hours 30 Minutes,1200
+Noida,Ujjain,Bus,820,15 Hours,1700
+Noida,Ujjain,Car,820,12 Hours 30 Minutes,7900
+Noida,Ujjain,Taxi,820,12 Hours 30 Minutes,14500
+
+Ghaziabad,Ujjain,Train,810,13 Hours,1180
+Ghaziabad,Ujjain,Bus,810,15 Hours,1650
+Ghaziabad,Ujjain,Car,810,12 Hours,7800
+Ghaziabad,Ujjain,Taxi,810,12 Hours,14200
+
+Faridabad,Ujjain,Train,790,12 Hours 30 Minutes,1150
+Faridabad,Ujjain,Bus,790,14 Hours,1600
+Faridabad,Ujjain,Car,790,12 Hours,7600
+Faridabad,Ujjain,Taxi,790,12 Hours,14000
+
+Aurangabad,Ujjain,Train,420,7 Hours,600
+Aurangabad,Ujjain,Bus,420,8 Hours,900
+Aurangabad,Ujjain,Car,420,6 Hours 30 Minutes,4000
+Aurangabad,Ujjain,Taxi,420,6 Hours 30 Minutes,7600
+
+Sinnar,Ujjain,Train,340,5 Hours 30 Minutes,480
+Sinnar,Ujjain,Bus,340,6 Hours 30 Minutes,750
+Sinnar,Ujjain,Car,340,5 Hours,3200
+Sinnar,Ujjain,Taxi,340,5 Hours,6100

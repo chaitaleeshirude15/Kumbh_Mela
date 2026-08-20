@@ -1,0 +1,320 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ trip.source }} to {{ trip.destination }} | Trip Plan{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/result.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner city-{{ trip.destination|slugify }}">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Your AI travel plan</span>
+            <h1>{{ trip.source }} &rarr; <span>{{ trip.destination }}</span></h1>
+            <p>
+                {{ trip.days }} day{{ trip.days|pluralize }} &middot;
+                {{ trip.people }} traveller{{ trip.people|pluralize }} &middot;
+                by {{ trip.transport }}
+                {% if trip.start_date %}
+                    &middot; {{ trip.start_date|date:"d M Y" }} to {{ trip.end_date|date:"d M Y" }}
+                {% endif %}
+            </p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+
+        <!-- BUDGET STATUS -->
+        <div class="budget-banner {% if trip.budget_status == 'within' %}budget-within{% else %}budget-exceeded{% endif %}">
+            {% if trip.budget_status == 'within' %}
+                <i class="fa-solid fa-circle-check"></i>
+                <span>
+                    Trip is within budget &mdash; Rs.{{ trip.remaining_budget }} left over
+                    from Rs.{{ trip.budget }}.
+                </span>
+            {% else %}
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>
+                    Budget exceeded by Rs.{{ trip.remaining_budget|slice:"1:" }}.
+                    Estimated cost is Rs.{{ trip.total_cost }} against a budget of
+                    Rs.{{ trip.budget }}.
+                </span>
+            {% endif %}
+        </div>
+
+
+        <!-- ROUTE STRIP -->
+        <div class="kb-route-strip">
+
+            <div class="kb-route-node">
+                <span class="kb-route-label">From</span>
+                <strong>{{ trip.source }}</strong>
+            </div>
+
+            <div class="kb-route-line">
+                {% include "partials/icon_transport.html" with t=trip.transport %}
+            </div>
+
+            <div class="kb-route-node">
+                <span class="kb-route-label">To</span>
+                <strong>{{ trip.destination }}</strong>
+            </div>
+
+        </div>
+
+
+        <!-- COSTS AT A GLANCE -->
+        <div class="summary-grid">
+
+            <div class="summary-tile">
+                <i class="fa-solid fa-road"></i>
+                <div class="label">Distance</div>
+                <div class="value">
+                    {% if trip.distance_km %}{{ trip.distance_km }} km{% else %}N/A{% endif %}
+                </div>
+            </div>
+
+            <div class="summary-tile">
+                <i class="fa-regular fa-clock"></i>
+                <div class="label">Travel time</div>
+                <div class="value" style="font-size:18px">
+                    {{ trip.travel_time|default:"N/A" }}
+                </div>
+            </div>
+
+            <div class="summary-tile">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <div class="label">Total cost</div>
+                <div class="value">Rs.{{ trip.total_cost }}</div>
+            </div>
+
+            <div class="summary-tile">
+                <i class="fa-solid fa-wallet"></i>
+                <div class="label">Your budget</div>
+                <div class="value">Rs.{{ trip.budget }}</div>
+            </div>
+
+        </div>
+
+
+        <div class="row gy-4">
+
+            <!-- COST BREAKDOWN -->
+            <div class="col-lg-5">
+
+                <div class="panel">
+
+                    <h3 class="mb-4">Cost breakdown</h3>
+
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        {% include "partials/icon_transport.html" with t=trip.transport %}
+                                        Travel ({{ trip.people }} &times; {{ trip.transport }})
+                                    </td>
+                                    <td><strong>Rs.{{ trip.travel_cost }}</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <i class="fa-solid fa-hotel"></i>
+                                        Hotel ({{ trip.days }} night{{ trip.days|pluralize }})
+                                    </td>
+                                    <td><strong>Rs.{{ trip.hotel_cost }}</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <i class="fa-solid fa-utensils"></i>
+                                        Food ({{ trip.people }} &times; {{ trip.days }} day{{ trip.days|pluralize }})
+                                    </td>
+                                    <td><strong>Rs.{{ trip.food_cost }}</strong></td>
+                                </tr>
+                                <tr class="highlight">
+                                    <td>Total</td>
+                                    <td>Rs.{{ trip.total_cost }}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    {% if trip.ai_suggestion %}
+                    <div class="notice mt-4">
+                        <strong><i class="fa-solid fa-wand-magic-sparkles"></i> AI suggestion</strong><br>
+                        {{ trip.ai_suggestion }}
+                    </div>
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- RECOMMENDATIONS -->
+            <div class="col-lg-7">
+
+                <div class="row gy-3">
+
+                    <div class="col-md-6">
+                        <div class="result-card kb-k-hotel h-100">
+
+                            <div class="kb-card-crown">
+                                <span class="kb-card-kind">Recommended hotel</span>
+                                <span class="kb-card-icon"><i class="fa-solid fa-hotel"></i></span>
+                            </div>
+
+                            <div class="kb-card-body">
+                            {% if trip.recommended_hotel %}
+                                <h3>{{ trip.recommended_hotel.name }}</h3>
+                                <span class="rating-pill">
+                                    <i class="fa-solid fa-star"></i>
+                                    {{ trip.recommended_hotel.rating }}
+                                </span>
+                                <div class="result-price">
+                                    Rs.{{ trip.recommended_hotel.price }}<small> / night</small>
+                                </div>
+                                <div class="result-meta">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>{{ trip.recommended_hotel.location }}</span>
+                                </div>
+                                {% if trip.recommended_hotel.contact %}
+                                <div class="card-actions">
+                                    <a class="kb-call" href="tel:{{ trip.recommended_hotel.contact }}">
+                                        <i class="fa-solid fa-phone"></i> Call
+                                    </a>
+                                </div>
+                                {% endif %}
+                            {% else %}
+                                <p class="text-muted">
+                                    No hotel in the database for {{ trip.destination }}.
+                                </p>
+                            {% endif %}
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="result-card kb-k-restaurant h-100">
+
+                            <div class="kb-card-crown">
+                                <span class="kb-card-kind">Recommended restaurant</span>
+                                <span class="kb-card-icon"><i class="fa-solid fa-utensils"></i></span>
+                            </div>
+
+                            <div class="kb-card-body">
+                            {% if trip.recommended_restaurant %}
+                                <h3>{{ trip.recommended_restaurant.name }}</h3>
+                                <span class="rating-pill">
+                                    <i class="fa-solid fa-star"></i>
+                                    {{ trip.recommended_restaurant.rating }}
+                                </span>
+                                <div class="result-price">
+                                    Rs.{{ trip.recommended_restaurant.price }}<small> for two</small>
+                                </div>
+                                <div class="result-meta">
+                                    <i class="fa-solid fa-utensils"></i>
+                                    <span>{{ trip.recommended_restaurant.cuisine }}</span>
+                                </div>
+                                {% if trip.recommended_restaurant.contact %}
+                                <div class="card-actions">
+                                    <a class="kb-call" href="tel:{{ trip.recommended_restaurant.contact }}">
+                                        <i class="fa-solid fa-phone"></i> Call
+                                    </a>
+                                </div>
+                                {% endif %}
+                            {% else %}
+                                <p class="text-muted">
+                                    No restaurant in the database for {{ trip.destination }}.
+                                </p>
+                            {% endif %}
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ITINERARY -->
+        <div class="kb-group-head">
+            <span class="kb-crest"><i class="fa-solid fa-calendar-days"></i></span>
+            <span>Day-by-day itinerary</span>
+        </div>
+
+        {% if trip.itinerary %}
+
+            <div class="kb-itinerary">
+
+                {% for day in trip.itinerary %}
+                <div class="day-card">
+
+                    <div class="day-number">{{ day.day }}</div>
+
+                    <div class="day-body">
+                        <strong>{{ day.place }}</strong>
+                        <span>
+                            {{ day.date }}
+                            {% if day.best_time %} &middot; Best time: {{ day.best_time }}{% endif %}
+                            {% if day.duration %} &middot; {{ day.duration }}{% endif %}
+                            {% if day.rating and day.rating != "N/A" %} &middot; Rating {{ day.rating }}{% endif %}
+                        </span>
+                    </div>
+
+                </div>
+                {% endfor %}
+
+            </div>
+
+        {% else %}
+            <p class="text-muted">No itinerary was generated for this trip.</p>
+        {% endif %}
+
+
+        <!-- ACTIONS -->
+        <div class="text-center mt-5">
+
+            {% if is_owner %}
+            <form method="post" action="{% url 'save_trip' trip.pk %}"
+                  style="display:inline-block">
+                {% csrf_token %}
+                <input type="hidden" name="next" value="{{ request.path }}">
+                <button type="submit" class="btn {% if trip.is_saved %}btn-outline-accent{% else %}btn-accent{% endif %}">
+                    {% if trip.is_saved %}
+                        <i class="fa-solid fa-bookmark"></i> Saved &mdash; click to unsave
+                    {% else %}
+                        <i class="fa-regular fa-bookmark"></i> Save this trip
+                    {% endif %}
+                </button>
+            </form>
+            {% endif %}
+
+            <a href="{% url 'my_trips' %}" class="btn btn-outline-accent ms-2">
+                <i class="fa-solid fa-suitcase-rolling"></i> My trips
+            </a>
+
+            <a href="{% url 'map' %}?city={{ trip.destination|urlencode }}"
+               class="btn btn-outline-accent ms-2">
+                <i class="fa-solid fa-map-location-dot"></i> View {{ trip.destination }} on the map
+            </a>
+
+            <a href="{% url 'trip_planner' %}" class="btn btn-accent ms-2">
+                <i class="fa-solid fa-route"></i> Plan another trip
+            </a>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

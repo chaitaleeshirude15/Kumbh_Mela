@@ -1,0 +1,7 @@
+{% comment %}Category icon for an emergency service. Presentation only.{% endcomment %}
+{% if t == "Hospital" %}<i class="fa-solid fa-hospital"></i>
+{% elif t == "Police Station" %}<i class="fa-solid fa-shield-halved"></i>
+{% elif t == "Women Police Station" %}<i class="fa-solid fa-user-shield"></i>
+{% elif t == "Traffic Police" %}<i class="fa-solid fa-traffic-light"></i>
+{% elif t == "Emergency Helpline" %}<i class="fa-solid fa-phone-volume"></i>
+{% else %}<i class="fa-solid fa-kit-medical"></i>{% endif %}

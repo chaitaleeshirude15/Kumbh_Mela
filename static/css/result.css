@@ -1,0 +1,493 @@
+/* ==========================
+   Result Page CSS
+========================== */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Poppins', sans-serif;
+    background:#fff8f0;
+    color:#333;
+
+}
+
+
+
+/* Navbar */
+
+.navbar{
+
+    background:white;
+    padding:15px 0;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.navbar-brand{
+
+    font-size:25px;
+    font-weight:700;
+    color:#F57C00;
+
+}
+
+
+.navbar .btn{
+
+    background:#F57C00;
+    color:white;
+    border-radius:25px;
+    padding:10px 25px;
+
+}
+
+
+
+/* Hero */
+
+.result-hero{
+
+    margin-top:70px;
+    padding:80px 20px;
+    text-align:center;
+
+    background:linear-gradient(
+    135deg,
+    #ff9800,
+    #ffb74d
+    );
+
+    color:white;
+
+}
+
+
+
+.result-hero h1{
+
+    font-size:45px;
+    font-weight:700;
+
+}
+
+
+.result-hero p{
+
+    font-size:18px;
+
+}
+
+
+
+/* Summary */
+
+
+.summary{
+
+    margin-top:40px;
+
+}
+
+
+.summary-box{
+
+    background:white;
+    padding:35px;
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.1);
+
+}
+
+
+.summary-box h2{
+
+    color:#F57C00;
+    margin-bottom:25px;
+
+}
+
+
+.summary-box h5{
+
+    color:#777;
+
+}
+
+
+
+.summary-box p{
+
+    font-size:20px;
+    font-weight:600;
+
+}
+
+
+
+
+
+/* Section Title */
+
+
+.section-title{
+
+    margin:50px 0 30px;
+    color:#F57C00;
+    font-weight:700;
+
+}
+
+
+
+/* Recommendation Cards */
+
+
+.recommend-card{
+
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+
+    height:100%;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.1);
+
+    transition:.3s;
+
+}
+
+
+
+.recommend-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.recommend-card i{
+
+    font-size:45px;
+    color:#F57C00;
+    margin-bottom:20px;
+
+}
+
+
+
+.recommend-card h3{
+
+    font-weight:600;
+
+}
+
+
+
+.recommend-card button{
+
+    border:none;
+    background:#F57C00;
+    color:white;
+
+    padding:10px 25px;
+
+    border-radius:25px;
+
+}
+
+
+
+
+
+/* Info Cards */
+
+
+.info-card{
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.1);
+
+}
+
+
+
+.info-card h3{
+
+    color:#F57C00;
+
+}
+
+
+
+.emergency h3{
+
+    color:#d32f2f;
+
+}
+
+
+
+
+/* Feedback */
+
+
+.feedback{
+
+    margin-top:60px;
+
+    padding:50px 20px;
+
+    text-align:center;
+
+    background:#111;
+
+    color:white;
+
+}
+
+
+
+.feedback h2{
+
+    color:#F57C00;
+
+}
+
+
+
+.feedback a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#F57C00;
+
+    color:white;
+
+    padding:12px 30px;
+
+    border-radius:25px;
+
+    text-decoration:none;
+
+}
+
+
+
+/* Mobile */
+
+
+@media(max-width:768px){
+
+
+.result-hero h1{
+
+    font-size:32px;
+
+}
+
+
+.summary-box{
+
+    padding:20px;
+
+}
+
+
+}
+/* ==========================
+   AI Chatbot css
+========================== */
+
+
+.chatbot-container{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+z-index:999;
+
+}
+
+
+
+.chat-icon{
+
+width:65px;
+
+height:65px;
+
+border-radius:50%;
+
+border:none;
+
+background:#F57C00;
+
+color:white;
+
+font-size:30px;
+
+cursor:pointer;
+
+}
+
+
+
+.chatbot-box{
+
+display:none;
+
+width:330px;
+
+height:430px;
+
+background:white;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+overflow:hidden;
+
+margin-bottom:15px;
+
+}
+
+
+
+
+.chat-header{
+
+background:#F57C00;
+
+color:white;
+
+padding:15px;
+
+font-weight:600;
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+
+
+
+.chat-body{
+
+height:310px;
+
+padding:15px;
+
+overflow-y:auto;
+
+background:#fff8f0;
+
+}
+
+
+
+.bot-message,
+.user-message{
+
+padding:10px 15px;
+
+border-radius:15px;
+
+margin-bottom:10px;
+
+max-width:80%;
+
+}
+
+
+
+.bot-message{
+
+background:#ffe0b2;
+
+}
+
+
+
+
+.user-message{
+
+background:#F57C00;
+
+color:white;
+
+margin-left:auto;
+
+}
+
+
+
+
+
+.chat-input{
+
+display:flex;
+
+padding:10px;
+
+}
+
+
+
+.chat-input input{
+
+flex:1;
+
+padding:10px;
+
+border:1px solid #ddd;
+
+border-radius:20px;
+
+}
+
+
+
+.chat-input button{
+
+margin-left:5px;
+
+background:#F57C00;
+
+color:white;
+
+border:none;
+
+padding:10px 15px;
+
+border-radius:20px;
+
+}

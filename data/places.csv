@@ -1,0 +1,84 @@
+city,place,rating,best_time,duration
+Nashik,Trimbakeshwar Temple,4.8,Morning,2 Hours
+Nashik,Ram Kund,4.7,Evening,1 Hour
+Nashik,Panchavati,4.6,Morning,2 Hours
+Nashik,Sita Gufa,4.5,Afternoon,1 Hour
+Nashik,Kalaram Temple,4.7,Morning,1 Hour
+Nashik,Muktidham Temple,4.6,Morning,1 Hour
+Nashik,Pandavleni Caves,4.5,Morning,2 Hours
+Nashik,Sula Vineyards,4.4,Afternoon,3 Hours
+Nashik,Anjaneri Hills,4.6,Morning,3 Hours
+Nashik,Gangapur Dam,4.3,Evening,2 Hours
+Nashik,Kapaleshwar Temple,4.5,Morning,1 Hour
+Nashik,Naroshankar Temple,4.4,Morning,1 Hour
+Nashik,Someshwar Temple,4.5,Evening,1 Hour
+Nashik,Goraram Temple,4.3,Morning,1 Hour
+Nashik,Tapovan,4.4,Morning,2 Hours
+Nashik,Dudhsagar Falls,4.2,Monsoon,2 Hours
+Nashik,Deolali,4.2,Afternoon,2 Hours
+Nashik,Navshya Ganpati Temple,4.5,Morning,1 Hour
+Nashik,Godavari Ghat,4.6,Evening,1 Hour
+Nashik,Someshwar Waterfall,4.3,Monsoon,2 Hours
+
+Ujjain,Mahakaleshwar Temple,4.9,Morning,3 Hours
+Ujjain,Ram Ghat,4.7,Evening,2 Hours
+Ujjain,Kal Bhairav Temple,4.6,Afternoon,1 Hour
+Ujjain,Harsiddhi Temple,4.7,Evening,1 Hour
+Ujjain,Mangalnath Temple,4.6,Morning,1 Hour
+Ujjain,Sandipani Ashram,4.5,Morning,1 Hour
+Ujjain,Vedh Shala,4.4,Afternoon,1 Hour
+Ujjain,Bade Ganeshji Temple,4.6,Morning,1 Hour
+Ujjain,Gadkalika Temple,4.5,Morning,1 Hour
+Ujjain,Chintaman Ganesh Temple,4.5,Morning,1 Hour
+Ujjain,Kaliadeh Palace,4.3,Afternoon,2 Hours
+Ujjain,Bhartrihari Caves,4.4,Afternoon,1 Hour
+Ujjain,Pir Matsyendranath,4.2,Afternoon,1 Hour
+Ujjain,Gopal Mandir,4.4,Morning,1 Hour
+Ujjain,ISKCON Temple Ujjain,4.5,Evening,1 Hour
+Ujjain,Maa Gadkalika Temple,4.5,Morning,1 Hour
+Ujjain,Nagchandreshwar Temple,4.6,Morning,1 Hour
+Ujjain,Triveni Museum,4.3,Afternoon,2 Hours
+Ujjain,Kalidasa Academy,4.2,Afternoon,1 Hour
+Ujjain,Durgadas Ki Chhatri,4.1,Evening,1 Hour
+
+Prayagraj,Triveni Sangam,4.9,Sunrise,3 Hours
+Prayagraj,Hanuman Mandir,4.7,Morning,1 Hour
+Prayagraj,Allahabad Fort,4.5,Afternoon,2 Hours
+Prayagraj,Akshay Vat,4.6,Morning,1 Hour
+Prayagraj,Anand Bhavan,4.7,Morning,2 Hours
+Prayagraj,Swaraj Bhavan,4.5,Morning,1 Hour
+Prayagraj,All Saints Cathedral,4.4,Afternoon,1 Hour
+Prayagraj,Khusro Bagh,4.5,Morning,2 Hours
+Prayagraj,Chandra Shekhar Azad Park,4.4,Evening,2 Hours
+Prayagraj,Allahabad Museum,4.5,Afternoon,2 Hours
+Prayagraj,Jawahar Planetarium,4.3,Afternoon,2 Hours
+Prayagraj,Mankameshwar Temple,4.5,Morning,1 Hour
+Prayagraj,Veni Madhav Temple,4.4,Morning,1 Hour
+Prayagraj,Lalita Devi Temple,4.3,Morning,1 Hour
+Prayagraj,Bade Hanuman Temple,4.7,Morning,1 Hour
+Prayagraj,Alopi Devi Temple,4.4,Morning,1 Hour
+Prayagraj,Company Garden,4.2,Evening,2 Hours
+Prayagraj,New Yamuna Bridge,4.3,Evening,1 Hour
+Prayagraj,Prayagraj Junction Heritage Area,4.1,Afternoon,1 Hour
+Prayagraj,Naini Bridge,4.1,Evening,1 Hour
+
+Haridwar,Har Ki Pauri,4.9,Evening,2 Hours
+Haridwar,Mansa Devi Temple,4.7,Morning,2 Hours
+Haridwar,Chandi Devi Temple,4.6,Morning,2 Hours
+Haridwar,Ganga Aarti,4.9,Evening,2 Hours
+Haridwar,Bharat Mata Temple,4.4,Afternoon,1 Hour
+Haridwar,Maya Devi Temple,4.5,Morning,1 Hour
+Haridwar,Daksheswar Mahadev Temple,4.5,Morning,1 Hour
+Haridwar,Pawan Dham,4.3,Afternoon,1 Hour
+Haridwar,Bilkeshwar Mahadev Temple,4.4,Morning,1 Hour
+Haridwar,Sapt Rishi Ashram,4.4,Morning,2 Hours
+Haridwar,Shantikunj,4.5,Morning,2 Hours
+Haridwar,Patanjali Yogpeeth,4.3,Afternoon,2 Hours
+Haridwar,Ranipur Wildlife Sanctuary,4.2,Morning,3 Hours
+Haridwar,Parad Shivling,4.2,Afternoon,1 Hour
+Haridwar,Vaishno Devi Temple Haridwar,4.4,Morning,2 Hours
+Haridwar,Kankhal,4.4,Morning,2 Hours
+Haridwar,Gau Ghat,4.3,Evening,1 Hour
+Haridwar,Vishnu Ghat,4.3,Evening,1 Hour
+Haridwar,Subhash Ghat,4.2,Evening,1 Hour
+Haridwar,Birla Ghat,4.2,Evening,1 Hour

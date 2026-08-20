@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}AI Trip Planner | AI Travel Assistant{% endblock %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'css/planner.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="page-head">
+            <h1>AI <span>Trip Planner</span></h1>
+            <p>
+                Tell us where you're going and what you can spend. We build a
+                day-by-day itinerary with a real hotel, a real restaurant and
+                a full cost breakdown — then save it so you can come back to it.
+            </p>
+        </div>
+
+        <div class="panel" style="max-width:820px;margin:0 auto">
+
+            <form method="post" novalidate id="tripForm">
+
+                {% csrf_token %}
+
+                {% if form.non_field_errors %}
+                    <div class="field-error mb-3">
+                        {% for error in form.non_field_errors %}
+                            <div>{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label" for="{{ form.source.id_for_label }}">
+                            Source city
+                        </label>
+                        {{ form.source }}
+                        {% for error in form.source.errors %}
+                            <div class="field-error">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label" for="{{ form.destination.id_for_label }}">
+                            Destination
+                        </label>
+                        {{ form.destination }}
+                        {% for error in form.destination.errors %}
+                            <div class="field-error">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label" for="{{ form.start_date.id_for_label }}">
+                            Start date
+                        </label>
+                        {{ form.start_date }}
+                        {% for error in form.start_date.errors %}
+                            <div class="field-error">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label" for="{{ form.end_date.id_for_label }}">
+                            End date
+                        </label>
+                        {{ form.end_date }}
+                        {% for error in form.end_date.errors %}
+                            <div class="field-error">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                    <div class="col-12 mb-3">
+                        <div class="notice" id="daysNotice" style="display:none">
+                            Trip length: <strong><span id="daysCount">0</span> day(s)</strong>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label" for="{{ form.budget.id_for_label }}">
+                            Total budget (Rs.)
+                        </label>
+                        {{ form.budget }}
+                        {% for error in form.budget.errors %}
+                            <div class="field-error">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label" for="{{ form.people.id_for_label }}">
+                            Number of people
+                        </label>
+                        {{ form.people }}
+                        {% for error in form.people.errors %}
+                            <div class="field-error">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <label class="form-label" for="{{ form.transport.id_for_label }}">
+                            Transport
+                        </label>
+                        {{ form.transport }}
+                        {% for error in form.transport.errors %}
+                            <div class="field-error">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                </div>
+
+                <button type="submit" class="btn btn-accent w-100">
+                    Generate AI travel plan
+                </button>
+
+                {% if not user.is_authenticated %}
+                <p class="text-center text-muted mt-3" style="font-size:13px">
+                    Your plan is saved to this browser.
+                    <a href="{% url 'login' %}">Log in</a> to keep it on your account.
+                </p>
+                {% endif %}
+
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
+
+{% block page_js %}
+<script>
+// Live day count -- the same helper the original planner page had, fixed
+// to use the real element ids.
+(function () {
+    const start = document.getElementById("{{ form.start_date.id_for_label }}");
+    const end   = document.getElementById("{{ form.end_date.id_for_label }}");
+    const box   = document.getElementById("daysNotice");
+    const count = document.getElementById("daysCount");
+
+    function update() {
+        if (!start || !end || !start.value || !end.value) {
+            if (box) box.style.display = "none";
+            return;
+        }
+
+        const days = Math.round(
+            (new Date(end.value) - new Date(start.value)) / 86400000
+        ) + 1;
+
+        if (days > 0) {
+            count.textContent = days;
+            box.style.display = "block";
+        } else {
+            box.style.display = "none";
+        }
+    }
+
+    if (start) start.addEventListener("change", update);
+    if (end)   end.addEventListener("change", update);
+    update();
+})();
+</script>
+{% endblock %}

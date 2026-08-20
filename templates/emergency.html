@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Emergency Services | AI Travel Assistant{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Safety</span>
+            <h1>Emergency <span>help</span></h1>
+            <p>Hospitals, police stations and other services, exactly as listed in our verified dataset.</p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="kb-emergency-bar">
+
+            <span class="kb-eyebrow kb-eyebrow-start">
+                National helplines &middot; available everywhere in India
+            </span>
+
+            <div class="kb-helplines">
+                {% for label, number in national_numbers %}
+                <a class="kb-helpline" href="tel:{{ number }}">
+                    <span class="kb-hl-label">{{ label }}</span>
+                    <span class="kb-hl-number">{{ number }}</span>
+                </a>
+                {% endfor %}
+            </div>
+
+        </div>
+
+        <div class="panel panel-narrow">
+
+            <form method="post" novalidate>
+
+                {% csrf_token %}
+
+                <div class="mb-4">
+                    <label class="form-label" for="{{ form.city.id_for_label }}">City</label>
+                    {{ form.city }}
+                    {% for error in form.city.errors %}
+                        <div class="field-error">{{ error }}</div>
+                    {% endfor %}
+                </div>
+
+                <button type="submit" class="btn btn-accent w-100">
+                    Find services
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

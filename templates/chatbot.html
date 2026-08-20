@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}AI Assistant | KumbhYatra{% endblock %}
+
+{% block body_class %}chatbot-page{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Ask anything</span>
+            <h1>AI <span>Travel Assistant</span></h1>
+            <p>
+                Ask about the Kumbh Mela, hotels, food, temples, travel costs
+                or emergency help. Answers come from our verified database
+                wherever possible.
+            </p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        <div class="chat-page-window">
+
+            <div class="chat-header">
+                <span class="chat-title">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>
+                        KumbhYatra AI
+                        <span class="kb-chat-status">Online</span>
+                    </span>
+                </span>
+                <span class="chat-header-actions">
+                    <button type="button" id="chatClearBtn" title="Clear conversation"
+                            aria-label="Clear conversation">
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </button>
+                </span>
+            </div>
+
+            <div class="chat-body" id="chatBody">
+                {% if history %}
+                    {% for message in history %}
+                    <div class="{% if message.role == 'user' %}user-message{% else %}bot-message{% if not message.used_ai %} bot-message-fallback{% endif %}{% endif %}">{{ message.content }}</div>
+                    {% endfor %}
+                {% else %}
+                    <div class="bot-message">{% spaceless %}<span>Namaste! Ask me about hotels, food, temples, travel costs or emergency help in Nashik, Haridwar, Prayagraj or Ujjain.</span>{% endspaceless %}</div>
+                {% endif %}
+            </div>
+
+            <div class="kb-chat-chips" aria-label="Quick questions">
+                <button type="button" onclick="kbAsk('Best hotels in Nashik')">Hotels in Nashik</button>
+                <button type="button" onclick="kbAsk('Where can I eat in Ujjain?')">Food in Ujjain</button>
+                <button type="button" onclick="kbAsk('Temples to visit in Haridwar')">Temples in Haridwar</button>
+                <button type="button" onclick="kbAsk('Nearest hospital in Prayagraj')">Emergency help</button>
+                <button type="button" onclick="kbAsk('Bus fare from Nashik to Ujjain')">Travel cost</button>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="userMessage" autocomplete="off"
+                       placeholder="Type your question and press Enter...">
+                <button type="button" id="chatSendBtn" onclick="sendMessage()"
+                        aria-label="Send message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+
+        </div>
+
+        <p class="text-center text-muted mt-4" style="font-size:13px">
+            Conversations are stored so you can pick up where you left off.
+        </p>
+
+    </div>
+</div>
+
+{% endblock %}
+
+{% block page_js %}
+<script>
+    // The floating widget is not rendered on this page, so the endpoints
+    // and the chatbot script are wired up here instead. Same urls, same
+    // file, same behaviour.
+    window.CHATBOT_ENDPOINTS = {
+        send:    "{% url 'chatbot_api' %}",
+        history: "{% url 'chatbot_history_api' %}",
+        clear:   "{% url 'chatbot_clear_api' %}"
+    };
+    window.CSRF_TOKEN = "{{ csrf_token }}";
+</script>
+
+<script src="{% static 'js/chatbot.js' %}"></script>
+
+<script>
+    window.kbAsk = function (text) {
+        var input = document.getElementById("userMessage");
+        if (!input || typeof window.sendMessage !== "function") return;
+        input.value = text;
+        window.sendMessage();
+    };
+</script>
+{% endblock %}

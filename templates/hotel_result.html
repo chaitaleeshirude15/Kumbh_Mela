@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Hotels in {{ city }} | KumbhYatra{% endblock %}
+
+{% block content %}
+
+<section class="kb-banner city-{{ city|slugify }}">
+    <div class="container">
+        <div class="page-head">
+            <span class="kb-eyebrow kb-eyebrow-start">Where to stay</span>
+            <h1>Hotels in <span>{{ city }}</span></h1>
+            <p>
+                Budget Rs.{{ budget }} per night &middot;
+                {{ hotels|length }} result{{ hotels|length|pluralize }} from our dataset
+            </p>
+        </div>
+    </div>
+</section>
+
+<div class="page-shell">
+    <div class="container">
+
+        {% if over_budget %}
+        <div class="notice notice-warn">
+            <strong>Nothing in {{ city }} matched Rs.{{ budget }} per night.</strong>
+            These are the best-rated hotels in the city instead, so you can
+            see how far off the budget is.
+        </div>
+        {% endif %}
+
+        {% if hotels %}
+
+        <div class="result-grid">
+
+            {% for hotel in hotels %}
+
+            <div class="result-card kb-reveal kb-k-hotel">
+
+                <div class="kb-card-crown">
+                    <span class="kb-card-kind">{{ hotel.hotel_type|default:"Hotel" }}</span>
+                    <span class="kb-card-icon">
+                        {% include "partials/icon_hotel.html" with t=hotel.hotel_type %}
+                    </span>
+                </div>
+
+                <div class="kb-card-body">
+
+                    <h3>{{ hotel.name }}</h3>
+
+                    {% if hotel.rating %}
+                    <span class="rating-pill">
+                        <i class="fa-solid fa-star"></i> {{ hotel.rating }}
+                    </span>
+                    {% endif %}
+
+                    <div class="result-price">
+                        Rs.{{ hotel.price }}<small> / night</small>
+                    </div>
+
+                    {% if hotel.location %}
+                    <div class="result-meta">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>{{ hotel.location }}</span>
+                    </div>
+                    {% endif %}
+
+                    {% if hotel.contact %}
+                    <div class="result-meta">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>{{ hotel.contact }}</span>
+                    </div>
+                    {% endif %}
+
+                    <div class="kb-tags">
+                        {% if hotel.parking %}<span class="tag-pill"><i class="fa-solid fa-square-parking"></i> Parking: {{ hotel.parking }}</span>{% endif %}
+                        {% if hotel.wifi %}<span class="tag-pill"><i class="fa-solid fa-wifi"></i> WiFi: {{ hotel.wifi }}</span>{% endif %}
+                    </div>
+
+                    <div class="card-actions">
+                        <a class="primary" href="{% url 'map' %}?city={{ hotel.city|urlencode }}&category=hotel">
+                            <i class="fa-solid fa-map-location-dot"></i> Show on map
+                        </a>
+                        {% if hotel.contact %}
+                        <a class="kb-call" href="tel:{{ hotel.contact }}">
+                            <i class="fa-solid fa-phone"></i> Call
+                        </a>
+                        {% endif %}
+                    </div>
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            <i class="fa-solid fa-bed"></i>
+            <p>No hotels in the database for {{ city }} yet.</p>
+        </div>
+
+        {% endif %}
+
+        <div class="text-center mt-5">
+            <a href="{% url 'hotel' %}" class="btn btn-outline-accent">
+                <i class="fa-solid fa-magnifying-glass"></i> New search
+            </a>
+            <a href="{% url 'trip_planner' %}" class="btn btn-accent ms-2">
+                <i class="fa-solid fa-route"></i> Plan a full trip
+            </a>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

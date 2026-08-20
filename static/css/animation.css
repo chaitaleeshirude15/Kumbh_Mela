@@ -1,0 +1,53 @@
+/* ==========================
+   Common Background Animation
+========================== */
+
+
+.moving-bg{
+
+    background-image:
+    linear-gradient(
+        rgba(255,152,0,0.65),
+        rgba(255,183,77,0.65)
+    ),
+    url("../images/background.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+    animation:zoomBackground 15s infinite alternate;
+
+}
+
+
+
+
+@keyframes zoomBackground{
+
+    from{
+
+        background-size:100%;
+
+    }
+
+
+    to{
+
+        background-size:110%;
+
+    }
+
+}
+body{
+
+background-image:url("../images/back.jpeg");
+
+background-size:cover;
+
+background-attachment:fixed;
+
+}

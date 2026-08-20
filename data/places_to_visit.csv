@@ -1,0 +1,38 @@
+city,place_name,type,rating,entry_fee,timing,address
+Nashik,Ramkund,Religious,4.8,Free,5:00 AM - 10:00 PM,Panchavati Nashik
+Nashik,Kalaram Temple,Temple,4.7,Free,5:00 AM - 10:00 PM,Panchavati Nashik
+Nashik,Sita Gufa,Religious,4.5,Free,6:00 AM - 8:00 PM,Panchavati Nashik
+Nashik,Panchavati,Historical,4.6,Free,Open 24 Hours,Panchavati Nashik
+Nashik,Godavari Ghat,Ghat,4.8,Free,Open 24 Hours,Ramkund Nashik
+Nashik,Trimbakeshwar Temple,Temple,4.9,Free,5:30 AM - 9:00 PM,Trimbak Nashik
+Nashik,Brahmagiri Hills,Nature,4.7,Free,6:00 AM - 6:00 PM,Trimbak Nashik
+Nashik,Sula Vineyards,Winery,4.7,800,11:00 AM - 10:00 PM,Gangapur Road Nashik
+Nashik,Coin Museum,Museum,4.3,20,9:00 AM - 5:00 PM,Anjneri Nashik
+Nashik,Pandavleni Caves,Historical,4.6,25,8:00 AM - 6:00 PM,Mumbai Agra Highway Nashik
+
+Prayagraj,Triveni Sangam,Religious,4.9,Free,Open 24 Hours,Prayagraj
+Prayagraj,Allahabad Fort,Historical,4.5,50,9:00 AM - 5:00 PM,Prayagraj
+Prayagraj,Anand Bhavan,Museum,4.6,30,9:30 AM - 5:00 PM,Prayagraj
+Prayagraj,Hanuman Mandir,Temple,4.8,Free,6:00 AM - 9:00 PM,Civil Lines Prayagraj
+Prayagraj,Alopi Devi Temple,Temple,4.7,Free,5:00 AM - 9:00 PM,Prayagraj
+Prayagraj,Khusro Bagh,Historical,4.5,Free,6:00 AM - 6:00 PM,Prayagraj
+Prayagraj,Swaraj Bhavan,Museum,4.4,30,10:00 AM - 5:00 PM,Prayagraj
+Prayagraj,Company Garden,Park,4.3,20,7:00 AM - 7:00 PM,Prayagraj
+
+Haridwar,Har Ki Pauri,Ghat,4.9,Free,Open 24 Hours,Haridwar
+Haridwar,Mansa Devi Temple,Temple,4.8,Free,5:00 AM - 8:00 PM,Haridwar
+Haridwar,Chandi Devi Temple,Temple,4.7,Free,5:00 AM - 8:00 PM,Haridwar
+Haridwar,Bharat Mata Mandir,Temple,4.5,Free,8:00 AM - 6:00 PM,Haridwar
+Haridwar,Shantikunj,Ashram,4.6,Free,6:00 AM - 8:00 PM,Haridwar
+Haridwar,Daksha Mahadev Temple,Temple,4.6,Free,6:00 AM - 8:00 PM,Kankhal Haridwar
+Haridwar,Rajaji National Park,Nature,4.6,150,6:00 AM - 5:00 PM,Haridwar
+Haridwar,Ganga Aarti,Religious,4.9,Free,6:30 PM Daily,Har Ki Pauri
+
+Ujjain,Mahakaleshwar Temple,Temple,4.9,Free,4:00 AM - 11:00 PM,Ujjain
+Ujjain,Kal Bhairav Temple,Temple,4.8,Free,5:00 AM - 9:00 PM,Ujjain
+Ujjain,Ram Ghat,Ghat,4.7,Free,Open 24 Hours,Ujjain
+Ujjain,Harsiddhi Temple,Temple,4.8,Free,5:00 AM - 10:00 PM,Ujjain
+Ujjain,Sandipani Ashram,Ashram,4.6,Free,6:00 AM - 7:00 PM,Ujjain
+Ujjain,ISKCON Temple,Temple,4.7,Free,5:00 AM - 9:00 PM,Ujjain
+Ujjain,Jantar Mantar,Historical,4.4,25,9:00 AM - 6:00 PM,Ujjain
+Ujjain,Bhartrihari Caves,Historical,4.5,Free,7:00 AM - 6:00 PM,Ujjain

@@ -1,0 +1,130 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3A0E10">
+    <meta name="description"
+          content="KumbhYatra - AI powered Kumbh Mela travel assistant. Plan a trip, find hotels and restaurants, compare travel costs, explore temples and ghats, and reach emergency services in Nashik, Haridwar, Prayagraj and Ujjain.">
+
+    <title>{% block title %}AI Powered Smart Kumbhmela Travel Assistant{% endblock %}</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Google Fonts: Poppins for the interface, Playfair Display for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Shared animation helpers -->
+    <link rel="stylesheet" href="{% static 'css/animation.css' %}">
+
+    <!-- Page-specific stylesheet (the original per-page CSS files) -->
+    {% block page_css %}{% endblock %}
+
+    <!-- Chatbot + map widget -->
+    <link rel="stylesheet" href="{% static 'css/chatbot.css' %}">
+    <link rel="stylesheet" href="{% static 'css/site.css' %}">
+
+    <!-- KumbhYatra presentation layer: loaded after everything above -->
+    <link rel="stylesheet" href="{% static 'css/theme.css' %}">
+
+    {% block extra_head %}{% endblock %}
+
+    <script>document.documentElement.classList.remove("no-js");</script>
+
+</head>
+
+
+<body class="{% block body_class %}{% endblock %}">
+
+
+{% include "partials/navbar.html" %}
+
+
+{# Django messages, styled to match the site accent #}
+{% if messages %}
+<div class="message-stack">
+    {% for message in messages %}
+    <div class="site-message site-message-{{ message.tags|default:'info' }}">
+        <span>{{ message }}</span>
+        <button type="button" onclick="this.parentElement.remove()"
+                aria-label="Dismiss">&times;</button>
+    </div>
+    {% endfor %}
+</div>
+{% endif %}
+
+
+{% block content %}{% endblock %}
+
+
+{% include "partials/footer.html" %}
+
+{% comment %}
+The full-page chat view already renders a chat window using the same
+element ids, so the floating copy is skipped there to keep those ids
+unique. Everywhere else the widget behaves exactly as before.
+{% endcomment %}
+{% if not hide_chat_widget and request.resolver_match.url_name != 'chatbot' %}
+    {% include "partials/chatbot_widget.html" %}
+{% endif %}
+
+
+<!-- Bootstrap bundle: needed for the navbar toggle and the Services dropdown -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Presentation-only helpers: navbar shading on scroll and scroll reveals.
+     Nothing here touches forms, routes or data. -->
+<script>
+(function () {
+    var nav = document.querySelector(".custom-navbar");
+
+    if (nav) {
+        var shade = function () {
+            nav.classList.toggle("kb-scrolled", window.scrollY > 24);
+        };
+        shade();
+        window.addEventListener("scroll", shade, { passive: true });
+    }
+
+    var reveals = document.querySelectorAll(".kb-reveal");
+
+    if (!reveals.length) return;
+
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (reduced || !("IntersectionObserver" in window)) {
+        reveals.forEach(function (el) { el.classList.add("kb-in"); });
+        return;
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("kb-in");
+            io.unobserve(entry.target);
+        });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+
+    reveals.forEach(function (el, i) {
+        el.style.transitionDelay = Math.min(i % 8, 5) * 60 + "ms";
+        io.observe(el);
+    });
+})();
+</script>
+
+{% block page_js %}{% endblock %}
+
+</body>
+
+</html>

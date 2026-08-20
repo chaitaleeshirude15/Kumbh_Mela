@@ -1,0 +1,261 @@
+/* ==========================
+   Feedback Page CSS
+========================== */
+
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("../images/back.jpeg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+}
+
+
+/* Navbar */
+
+
+.navbar{
+
+background:white;
+
+padding:15px 0;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+
+.navbar-brand{
+
+font-size:25px;
+
+font-weight:700;
+
+color:#F57C00;
+
+}
+
+
+
+.navbar .btn{
+
+background:#F57C00;
+
+color:white;
+
+border-radius:25px;
+
+padding:10px 25px;
+
+}
+
+
+
+
+
+/* Feedback Section */
+
+
+.feedback-section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("../images/back.jpeg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+
+.feedback-card{
+
+    background:rgba(255,255,255,0.85);
+
+    backdrop-filter:blur(10px);
+
+    width:100%;
+
+    max-width:550px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+}
+
+
+
+
+.feedback-card h1{
+
+text-align:center;
+
+color:#F57C00;
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+
+
+.feedback-card p{
+
+text-align:center;
+
+color:#777;
+
+margin-bottom:30px;
+
+}
+
+
+
+
+
+/* Labels */
+
+
+.feedback-card label{
+
+font-weight:600;
+
+margin-top:15px;
+
+margin-bottom:8px;
+
+}
+
+
+
+
+
+/* Inputs */
+
+
+.form-control{
+
+border-radius:12px;
+
+padding:12px;
+
+border:1px solid #ddd;
+
+}
+
+
+
+.form-control:focus{
+
+border-color:#F57C00;
+
+box-shadow:none;
+
+}
+
+
+
+
+
+/* Button */
+
+
+.feedback-btn{
+
+width:100%;
+
+margin-top:25px;
+
+padding:14px;
+
+border:none;
+
+border-radius:30px;
+
+background:#F57C00;
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+
+
+.feedback-btn:hover{
+
+background:#E65100;
+
+transform:translateY(-3px);
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:600px){
+
+
+.feedback-card{
+
+padding:25px;
+
+}
+
+
+.feedback-card h1{
+
+font-size:28px;
+
+}
+
+
+}
